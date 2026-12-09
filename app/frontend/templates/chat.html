@@ -163,7 +163,7 @@
   }
 
   // 4. Append message to chat DOM
-  function appendMessage(sender, text, audioBase64 = null) {
+  function appendMessage(sender, text, audioBase64 = null, shouldSpeak = true) {
     const bubble = document.createElement('div');
     bubble.className = `chat-bubble ${sender}`;
 
@@ -194,6 +194,7 @@
       bubble.appendChild(header);
 
       const content = document.createElement('div');
+      content.className = 'chat-msg-text';
       content.textContent = text;
       bubble.appendChild(content);
     } else {
@@ -203,7 +204,7 @@
     chatMessages.appendChild(bubble);
     chatMessages.scrollTop = chatMessages.scrollHeight;
 
-    if (sender === 'bot') {
+    if (sender === 'bot' && shouldSpeak) {
       speakText(text, audioBase64);
     }
   }
@@ -270,9 +271,14 @@
   // 6. Persistence & Clear History
   function saveChatHistory() {
     const bubbles = Array.from(chatMessages.querySelectorAll('.chat-bubble')).map(el => {
+      const isUser = el.classList.contains('user');
+      const msgEl = el.querySelector('.chat-msg-text');
+      const text = isUser
+        ? el.textContent.trim()
+        : (msgEl ? msgEl.textContent.trim() : el.innerText.replace(/^SmartCrop Assistant:\s*/i, '').trim());
       return {
-        sender: el.classList.contains('user') ? 'user' : 'bot',
-        text: el.innerText
+        sender: isUser ? 'user' : 'bot',
+        text
       };
     });
     localStorage.setItem('smartcrop_chat_bubbles', JSON.stringify(bubbles));
@@ -285,10 +291,10 @@
         chatMessages.innerHTML = '';
         saved.forEach(item => {
           if (item.sender === 'user') {
-            appendMessage('user', item.text);
+            appendMessage('user', item.text, null, false);
           } else {
-            const cleanText = item.text.replace('SmartCrop Assistant:\n', '');
-            appendMessage('bot', cleanText);
+            const cleanText = item.text.replace(/^SmartCrop Assistant:\s*/i, '');
+            appendMessage('bot', cleanText, null, false);
           }
         });
       }

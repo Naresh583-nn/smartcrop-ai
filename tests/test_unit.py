@@ -237,6 +237,40 @@ class TestMLServicesDirect:
         reply = res.response_text.lower()
         assert "onion" in reply or "price" in reply or "1,850" in reply
 
+    def test_chat_service_potato_early_blight_and_bollworm(self):
+        blight_res = process_chat_message(
+            SmartChatRequest(message="How to treat potato early blight?", language="en", is_voice=False)
+        )
+        assert "potato early blight" in blight_res.response_text.lower()
+        assert blight_res.intent == "disease_treatment"
+
+        pest_res = process_chat_message(
+            SmartChatRequest(message="How to control bollworm in cotton?", language="en", is_voice=False)
+        )
+        assert "bollworm" in pest_res.response_text.lower()
+        assert pest_res.intent == "pest_control"
+
+    def test_chat_service_live_market_and_weather_routing(self):
+        rice_res = process_chat_message(
+            SmartChatRequest(message="What is the mandi price of rice?", language="en", is_voice=False)
+        )
+        assert "rice" in rice_res.response_text.lower()
+        assert rice_res.intent == "market_price"
+
+        weather_res = process_chat_message(
+            SmartChatRequest(message="Weather forecast in Pune today", language="en", is_voice=False)
+        )
+        assert "pune" in weather_res.response_text.lower()
+        assert "°c" in weather_res.response_text.lower()
+        assert weather_res.intent == "weather_query"
+
+        hi_res = process_chat_message(
+            SmartChatRequest(message="hi", language="en", is_voice=False)
+        )
+        assert hi_res.intent == "greeting"
+        assert "welcome" in hi_res.response_text.lower()
+        assert "npk" not in hi_res.response_text.lower()
+
 
 class TestLocalization:
     """Tests 22 Indian languages and translation retrieval."""

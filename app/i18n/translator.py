@@ -79,6 +79,54 @@ def get_all_strings(lang: str = "en") -> Dict[str, str]:
     merged.update(target_dict)
     return merged
 
+def _resolve_gt_lang(lang: str) -> str:
+    """Maps regional/dialect language codes to GoogleTranslator supported codes."""
+    if lang in ['doi', 'mni', 'brx', 'sat', 'mai', 'kok']:
+        return 'hi'
+    return lang
+
+
+def _google_translate(text: str, source_lang: str, target_lang: str) -> str:
+    """Translates text via GoogleTranslator with memory caching and timeout fallback."""
+    if not text:
+        return text
+
+    cache_bucket = _DYNAMIC_CACHE.setdefault(f"{source_lang}->{target_lang}", {})
+    if text in cache_bucket:
+        return cache_bucket[text]
+
+    try:
+        import concurrent.futures
+        from deep_translator import GoogleTranslator
+
+        src = 'auto' if source_lang == 'auto' else _resolve_gt_lang(source_lang)
+        tgt = _resolve_gt_lang(target_lang)
+
+        def _do_translate():
+            return GoogleTranslator(source=src, target=tgt).translate(text)
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=1) as executor:
+            future = executor.submit(_do_translate)
+            translated = future.result(timeout=1.5)
+
+        if translated:
+            cache_bucket[text] = translated
+            return translated
+    except Exception as e:
+        logger.debug(f"Translation fallback for '{text[:20]}...' ({source_lang}->{target_lang}): {e}")
+
+    return text
+
+
+def translate_to_english(text: str, source_lang: str = "auto") -> str:
+    """Translates non-English user input to English for NLU/KB matching."""
+    if not text:
+        return text
+    if source_lang == "en" and text.isascii():
+        return text
+    return _google_translate(text, source_lang=source_lang or "auto", target_lang="en")
+
+
 def translate_text(text: str, target_lang: str = "en") -> str:
     """
     Translates text to target language.
@@ -127,26 +175,6 @@ def translate_text(text: str, target_lang: str = "en") -> str:
         _DYNAMIC_CACHE[target_lang][text] = translated
         return translated
 
-    try:
-        import concurrent.futures
-        from deep_translator import GoogleTranslator
-        # Map some dialect codes to GoogleTranslator supported codes
-        gt_lang = target_lang
-        if target_lang in ['doi', 'mni', 'brx', 'sat', 'mai', 'kok']:
-            gt_lang = 'hi'  # Fallback dialect mapping
-        elif target_lang == 'or':
-            gt_lang = 'or'  # Odia
-
-        def _do_translate():
-            return GoogleTranslator(source='auto', target=gt_lang).translate(text)
-
-        with concurrent.futures.ThreadPoolExecutor(max_workers=1) as executor:
-            future = executor.submit(_do_translate)
-            translated = future.result(timeout=1.5)
-
-        _DYNAMIC_CACHE[target_lang][text] = translated
-        return translated
-    except Exception as e:
-        # Graceful fallback to original text without hanging
-        logger.debug(f"Translation fallback for '{text[:20]}...' to {target_lang}: {e}")
-        return text
+    translated = _google_translate(text, source_lang="auto", target_lang=target_lang)
+    _DYNAMIC_CACHE[target_lang][text] = translated
+    return translated
