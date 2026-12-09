@@ -95,16 +95,6 @@ Access the application at `http://localhost:8000`.
 
 ---
 
-## Documentation
-
-- [System Architecture](docs/architecture.md): 3-tier architecture, data flow, and directory structure.
-- [Model Cards](docs/model-cards.md): Detailed model cards for all 11 models with datasets, metrics, and architectures.
-- [Test Cases Matrix](docs/test-cases.md): Formal verification report for UTC-01 through UTC-25.
-- [Presentation & Viva Voce Guide](docs/presentation-and-viva.md): Project presentation slide deck and 20+ technical viva voce Q&A.
-- [Dataset Plan](docs/dataset-plan.md): Specification of datasets, sources, sizes, and cleaning procedures.
-
----
-
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
