@@ -1,0 +1,27 @@
+# Local environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Vercel local state
+.vercel/
+
+# Python caches & virtual environments
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Runtime SQLite databases & logs
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+*.log
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db

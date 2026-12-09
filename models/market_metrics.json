@@ -1,0 +1,34 @@
+{
+  "Wheat": {
+    "mape_percent": 0.59,
+    "last_recorded_price": 2372.23
+  },
+  "Rice": {
+    "mape_percent": 0.68,
+    "last_recorded_price": 2945.31
+  },
+  "Onion": {
+    "mape_percent": 3.04,
+    "last_recorded_price": 2001.82
+  },
+  "Tomato": {
+    "mape_percent": 2.88,
+    "last_recorded_price": 2218.02
+  },
+  "Potato": {
+    "mape_percent": 1.45,
+    "last_recorded_price": 1442.32
+  },
+  "Cotton": {
+    "mape_percent": 0.39,
+    "last_recorded_price": 7254.83
+  },
+  "Maize": {
+    "mape_percent": 0.82,
+    "last_recorded_price": 2211.62
+  },
+  "Soybean": {
+    "mape_percent": 0.71,
+    "last_recorded_price": 4848.34
+  }
+}

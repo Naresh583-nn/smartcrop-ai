@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - Pest & Weed Control Classifier{% endblock %}
+
+{% block content %}
+<div class="app-card">
+  <h1 class="page-title"><i class="fa-solid fa-bug"></i> <span data-i18n="nav_pest">Pest & Weed Control</span></h1>
+  <p class="page-subtitle" data-i18n="pest_subtitle">Identify destructive field insects and invasive agricultural weed species. Receive instant integrated pest management (IPM) controls and biological remediation.</p>
+
+  <form id="pestWeedForm" enctype="multipart/form-data">
+    <div class="upload-dropzone" id="pestDropzone">
+      <i class="fa-solid fa-cloud-arrow-up" style="font-size: 2.8rem; color: var(--primary-color); margin-bottom: 12px;"></i>
+      <h3 style="margin-bottom: 6px;" data-i18n="upload_pest_title">Upload Pest or Weed Photo</h3>
+      <p style="color: var(--text-muted); font-size: 0.9rem;" data-i18n="upload_hint_generic">Drag and drop specimen photo or click to browse (JPG, PNG, WEBP max 10MB)</p>
+      <input type="file" id="pestImageInput" name="file" accept="image/jpeg,image/png,image/webp,image/jpg" style="display: none;">
+    </div>
+
+    <div class="field-error-msg" id="fileError" style="margin-bottom: 14px;" data-i18n="error_invalid_file">
+      Please select a valid image file (JPG, PNG, WEBP).
+    </div>
+
+    <!-- Image Preview (UTC-19) -->
+    <div class="preview-container" id="imagePreviewContainer">
+      <img id="pestPreviewImg" src="" alt="Selected pest/weed preview">
+    </div>
+
+    <button type="submit" class="btn btn-primary" id="btnClassify" disabled>
+      <i class="fa-solid fa-crosshairs"></i> <span data-i18n="btn_identify_pest">Identify Pest / Weed</span>
+    </button>
+  </form>
+
+  <!-- Result Card (UTC-08, UTC-25) -->
+  <div class="result-card" id="resultCard">
+    <div class="result-header">
+      <div>
+        <div style="font-size: 0.88rem; color: var(--text-muted);" id="resType" data-i18n="pest_res_heading">Identified Organism</div>
+        <div class="result-title" id="resName">Aphids</div>
+      </div>
+      <div class="result-badge" id="resConfidence">95.2% Confidence</div>
+    </div>
+
+    <div class="result-body">
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-dna"></i> <span data-i18n="pest_res_sci">Scientific Nomenclature</span>:</strong>
+        <span id="resScientificName" style="font-style: italic; margin-left: 8px; font-weight: 600;">Aphidoidea</span>
+      </div>
+
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-triangle-exclamation"></i> <span data-i18n="pest_res_symptoms">Field Damage Symptoms</span>:</strong>
+        <p id="resSymptoms" style="margin-top: 4px; color: var(--text-secondary);"></p>
+      </div>
+
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-shield-halved"></i> <span data-i18n="pest_res_controls">Integrated Pest Management (IPM) Controls</span>:</strong>
+        <ul id="resControls" style="margin-top: 6px; padding-left: 20px; color: var(--text-secondary); line-height: 1.6;">
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts_extra %}
+<script>
+  SmartCrop.setupImageUpload(
+    'pestImageInput',
+    'imagePreviewContainer',
+    'pestDropzone',
+    'btnClassify',
+    'fileError'
+  );
+
+  function renderResult(data) {
+    document.getElementById('resType').textContent = `${data.type} Classification`;
+    document.getElementById('resName').textContent = data.name;
+    document.getElementById('resConfidence').textContent = `${(data.confidence * 100).toFixed(1)}% Confidence`;
+    document.getElementById('resScientificName').textContent = data.scientific_name;
+    document.getElementById('resSymptoms').textContent = data.damage_symptoms;
+
+    const list = document.getElementById('resControls');
+    list.innerHTML = '';
+    (data.control_methods || []).forEach(method => {
+      const li = document.createElement('li');
+      li.textContent = method;
+      list.appendChild(li);
+    });
+  }
+
+  // Restore saved result if any (UTC-25)
+  const saved = localStorage.getItem('smartcrop_pest_res');
+  if (saved) {
+    try {
+      const data = JSON.parse(saved);
+      renderResult(data);
+      document.getElementById('resultCard').classList.add('visible');
+    } catch (e) {}
+  }
+
+  const form = document.getElementById('pestWeedForm');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const fileInput = document.getElementById('pestImageInput');
+    if (!fileInput.files || fileInput.files.length === 0) return;
+
+    const formData = new FormData();
+    formData.append('file', fileInput.files[0]);
+
+    const submitBtn = document.getElementById('btnClassify');
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>${SmartCrop.t('status_loading', 'Analyzing...')}</span>`;
+
+    try {
+      const res = await fetch('/api/pest-weed', {
+        method: 'POST',
+        body: formData
+      });
+
+      if (!res.ok) throw new Error(await res.text());
+      const data = await res.json();
+
+      renderResult(data);
+      document.getElementById('resultCard').classList.add('visible');
+      localStorage.setItem('smartcrop_pest_res', JSON.stringify(data));
+    } catch (err) {
+      alert("Error identifying pest or weed: " + err.message);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = `<i class="fa-solid fa-crosshairs"></i> <span data-i18n="btn_identify_pest">${SmartCrop.t('btn_identify_pest', 'Identify Pest / Weed')}</span>`;
+    }
+  });
+</script>
+{% endblock %}

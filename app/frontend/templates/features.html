@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - All Agriculture Features{% endblock %}
+
+{% block content %}
+<div class="app-card">
+  <h1 class="page-title"><i class="fa-solid fa-table-cells-large"></i> <span data-i18n="features_title">All Agricultural AI Tools</span></h1>
+  <p class="page-subtitle" data-i18n="features_subtitle">Access our suite of 11 machine learning and computer vision tools built exclusively on real, public agricultural datasets.</p>
+
+  <div class="features-grid">
+    <a href="/crop-recommendation" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-wheat-awn"></i></div>
+      <div class="card-title" data-i18n="feat_1_title">1. Crop Recommendation</div>
+      <div class="card-desc" data-i18n="feat_1_desc">Matches optimal crops using soil NPK, pH, and local weather patterns.</div>
+      <span class="btn btn-outline" style="align-self: flex-start; margin-top: auto;" data-i18n="btn_open_tool">Open Tool</span>
+    </a>
+
+    <a href="/disease-detection" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-virus"></i></div>
+      <div class="card-title" data-i18n="feat_2_title">2. Plant Disease Detection</div>
+      <div class="card-desc" data-i18n="feat_2_desc">Deep learning diagnosis with Grad-CAM heatmaps and cure prescriptions.</div>
+      <span class="btn btn-outline" style="align-self: flex-start; margin-top: auto;" data-i18n="btn_open_tool">Open Tool</span>
+    </a>
+
+    <a href="/market-intelligence" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+      <div class="card-title" data-i18n="feat_3_title">3. Market Price Intelligence</div>
+      <div class="card-desc" data-i18n="feat_3_desc">Time series mandi forecasts and distance-optimized net price rankings.</div>
+      <span class="btn btn-outline" style="align-self: flex-start; margin-top: auto;" data-i18n="btn_open_tool">Open Tool</span>
+    </a>
+
+    <a href="/weather" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-cloud-sun-rain"></i></div>
+      <div class="card-title" data-i18n="feat_4_title">4. Weather Forecasting</div>
+      <div class="card-desc" data-i18n="feat_4_desc">7-day agricultural forecasts with rainfall probability and temperature.</div>
+      <span class="btn btn-outline" style="align-self: flex-start; margin-top: auto;" data-i18n="btn_open_tool">Open Tool</span>
+    </a>
+
+    <a href="/smart-irrigation" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-droplet"></i></div>
+      <div class="card-title" data-i18n="feat_5_title">5. Smart Irrigation</div>
+      <div class="card-desc" data-i18n="feat_5_desc">FAO-56 evapotranspiration calculations and exact watering duration.</div>
+      <span class="btn btn-outline" style="align-self: flex-start; margin-top: auto;" data-i18n="btn_open_tool">Open Tool</span>
+    </a>
+
+    <a href="/fertilizer-recommendation" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-flask"></i></div>
+      <div class="card-title" data-i18n="feat_6_title">6. Fertilizer Recommendation</div>
+      <div class="card-desc" data-i18n="feat_6_desc">Nutrient deficit analysis and tailored commercial fertilizer dosages.</div>
+      <span class="btn btn-outline" style="align-self: flex-start; margin-top: auto;" data-i18n="btn_open_tool">Open Tool</span>
+    </a>
+
+    <a href="/crop-yield-prediction" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-weight-scale"></i></div>
+      <div class="card-title" data-i18n="feat_7_title">7. Crop Yield Prediction</div>
+      <div class="card-desc" data-i18n="feat_7_desc">Predicts harvest tonnage per acre with 90% confidence intervals.</div>
+      <span class="btn btn-outline" style="align-self: flex-start; margin-top: auto;" data-i18n="btn_open_tool">Open Tool</span>
+    </a>
+
+    <a href="/pest-weed-control" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-bug"></i></div>
+      <div class="card-title" data-i18n="feat_8_title">8. Pest & Weed Control</div>
+      <div class="card-desc" data-i18n="feat_8_desc">Identifies insect pests and noxious weeds with IPM management.</div>
+      <span class="btn btn-outline" style="align-self: flex-start; margin-top: auto;" data-i18n="btn_open_tool">Open Tool</span>
+    </a>
+
+    <a href="/plant-id" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-leaf"></i></div>
+      <div class="card-title" data-i18n="feat_9_title">9. Plant Species ID</div>
+      <div class="card-desc" data-i18n="feat_9_desc">Botanical classification, family, and description from flower and foliage images.</div>
+      <span class="btn btn-outline" style="align-self: flex-start; margin-top: auto;" data-i18n="btn_open_tool">Open Tool</span>
+    </a>
+
+    <a href="/crop-health-monitor" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+      <div class="card-title" data-i18n="feat_10_title">10. Crop Health Monitor</div>
+      <div class="card-desc" data-i18n="feat_10_desc">Calibrated foliar vitality scoring (0-100) and maintenance tips.</div>
+      <span class="btn btn-outline" style="align-self: flex-start; margin-top: auto;" data-i18n="btn_open_tool">Open Tool</span>
+    </a>
+
+    <a href="/finance-assist" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+      <div class="card-title" data-i18n="feat_11_title">11. Farm Finance & ROI</div>
+      <div class="card-desc" data-i18n="feat_11_desc">Expense tracking, net profit, ROI %, and financial counsel.</div>
+      <span class="btn btn-outline" style="align-self: flex-start; margin-top: auto;" data-i18n="btn_open_tool">Open Tool</span>
+    </a>
+
+    <a href="/smart-chat" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-comments"></i></div>
+      <div class="card-title" data-i18n="feat_12_title">12. Smart Chat Assistant</div>
+      <div class="card-desc" data-i18n="feat_12_desc">Multilingual conversational AI with speech-to-text and audio reply.</div>
+      <span class="btn btn-outline" style="align-self: flex-start; margin-top: auto;" data-i18n="btn_open_tool">Open Tool</span>
+    </a>
+  </div>
+</div>
+{% endblock %}

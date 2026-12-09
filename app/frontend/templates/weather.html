@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - Agricultural Weather Intelligence{% endblock %}
+
+{% block content %}
+<div class="app-card">
+  <h1 class="page-title"><i class="fa-solid fa-cloud-sun"></i> <span data-i18n="nav_weather">Agricultural Weather Intelligence</span></h1>
+  <p class="page-subtitle" data-i18n="weather_subtitle">Hyper-local precipitation radar, temperature, humidity, and 7-day forecast for scheduling spraying, sowing, and irrigation.</p>
+
+  <form id="weatherSearchForm" style="display: flex; flex-wrap: wrap; gap: 12px; max-width: 540px; margin-bottom: 24px;">
+    <input type="text" id="weatherCityInput" name="city" class="form-input" style="flex: 1 1 220px;" placeholder="Enter city or district (e.g. Pune, Mumbai, Ludhiana)" data-i18n-placeholder="weather_placeholder" value="Pune" required>
+    <button type="submit" class="btn btn-primary" id="btnSearchWeather">
+      <i class="fa-solid fa-magnifying-glass"></i> <span data-i18n="btn_submit">Search</span>
+    </button>
+  </form>
+
+  <!-- Weather Display Card (UTC-21) -->
+  <div class="result-card visible" id="weatherCard" style="border-left-color: #3b82f6;">
+    <div class="result-header">
+      <div>
+        <div style="font-size: 0.88rem; color: var(--text-muted);" data-i18n="weather_current_cond">Current Conditions</div>
+        <h2 class="result-title" id="weatherCityTitle" style="color: var(--primary-color);">Pune</h2>
+      </div>
+      <div class="result-badge" id="weatherConditionBadge" style="background: #dbeafe; color: #1e40af;">Clear Sunny</div>
+    </div>
+
+    <div class="result-body">
+      <!-- Current Metrics Grid -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 12px 0;">
+        <div style="background: var(--bg-color); padding: 16px; border-radius: var(--radius-md); text-align: center;">
+          <div style="font-size: 0.85rem; color: var(--text-muted);" data-i18n="weather_temp">Temperature</div>
+          <div style="font-size: 2rem; font-weight: 700; color: var(--primary-color);" id="currentTemp">28.5°C</div>
+        </div>
+
+        <div style="background: var(--bg-color); padding: 16px; border-radius: var(--radius-md); text-align: center;">
+          <div style="font-size: 0.85rem; color: var(--text-muted);" data-i18n="weather_humidity">Relative Humidity</div>
+          <div style="font-size: 2rem; font-weight: 700; color: #0284c7;" id="currentHumidity">62%</div>
+        </div>
+
+        <div style="background: var(--bg-color); padding: 16px; border-radius: var(--radius-md); text-align: center;">
+          <div style="font-size: 0.85rem; color: var(--text-muted);" data-i18n="weather_wind">Wind Velocity</div>
+          <div style="font-size: 2rem; font-weight: 700; color: var(--text-primary);" id="currentWind">10 km/h</div>
+        </div>
+
+        <div style="background: var(--bg-color); padding: 16px; border-radius: var(--radius-md); text-align: center;">
+          <div style="font-size: 0.85rem; color: var(--text-muted);" data-i18n="weather_rain_prob">Rainfall Probability</div>
+          <div style="font-size: 2rem; font-weight: 700; color: #7c3aed;" id="currentRainProb">10%</div>
+        </div>
+      </div>
+
+      <!-- 7-Day Forecast Row -->
+      <div style="margin-top: 20px;">
+        <h3 style="color: var(--primary-color); font-size: 1.2rem; margin-bottom: 12px;"><i class="fa-solid fa-calendar-days"></i> <span data-i18n="weather_forecast_7day">7-Day Agricultural Forecast</span></h3>
+        <div id="forecastRow" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px;">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts_extra %}
+<script>
+  async function fetchWeatherData(city) {
+    const btn = document.getElementById('btnSearchWeather');
+    btn.disabled = true;
+    btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i>';
+
+    try {
+      const res = await fetch(`/api/weather?city=${encodeURIComponent(city)}`);
+      if (!res.ok) throw new Error(await res.text());
+      const data = await res.json();
+
+      // Update Card (UTC-21)
+      document.getElementById('weatherCityTitle').textContent = data.city;
+      document.getElementById('weatherConditionBadge').textContent = data.condition;
+      document.getElementById('currentTemp').textContent = `${data.current_temp}°C`;
+      document.getElementById('currentHumidity').textContent = `${data.humidity}%`;
+      document.getElementById('currentWind').textContent = `${data.wind_kmh} km/h`;
+      document.getElementById('currentRainProb').textContent = `${data.rainfall_prob}%`;
+
+      const row = document.getElementById('forecastRow');
+      row.innerHTML = '';
+      (data.forecast_7day || []).forEach(d => {
+        const item = document.createElement('div');
+        item.className = 'forecast-day-card';
+
+        const iconClass = d.condition.includes('Rain') ? 'fa-cloud-rain' : (d.condition.includes('Sun') ? 'fa-sun' : 'fa-cloud');
+        const iconColor = d.condition.includes('Rain') ? '#0284c7' : '#E6AF2E';
+
+        item.innerHTML = `
+          <div style="font-weight: 700; font-size: 0.95rem;">${d.day}</div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 6px;">${d.date}</div>
+          <div style="font-size: 1.5rem; color: ${iconColor}; margin: 4px 0;"><i class="fa-solid ${iconClass}"></i></div>
+          <div style="font-weight: 700; font-size: 0.95rem;">${d.temp_max}°</div>
+          <div style="font-size: 0.8rem; color: var(--text-muted);">${d.temp_min}°</div>
+          <div style="font-size: 0.78rem; color: #0284c7; margin-top: 4px;">💧 ${d.rain_prob}%</div>
+        `;
+        row.appendChild(item);
+      });
+    } catch (err) {
+      alert("Error loading weather data: " + err.message);
+    } finally {
+      btn.disabled = false;
+      btn.innerHTML = `<i class="fa-solid fa-magnifying-glass"></i> <span data-i18n="btn_submit">${SmartCrop.t('btn_submit', 'Search')}</span>`;
+    }
+  }
+
+  const form = document.getElementById('weatherSearchForm');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const city = document.getElementById('weatherCityInput').value;
+    if (city) fetchWeatherData(city);
+  });
+
+  // Initial fetch for default city
+  fetchWeatherData("Pune");
+</script>
+{% endblock %}

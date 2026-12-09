@@ -1,0 +1,201 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - Market Price Intelligence & Forecast{% endblock %}
+
+{% block head_extra %}
+<!-- Chart.js for smooth interactive forecast charting -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+{% endblock %}
+
+{% block content %}
+<div class="app-card">
+  <h1 class="page-title"><i class="fa-solid fa-chart-line"></i> <span data-i18n="nav_market">Market Price Intelligence</span></h1>
+  <p class="page-subtitle" data-i18n="market_subtitle">Historical APMC mandi time series forecasting, 6-month price trends, and regional wholesale market ranking net of transport costs.</p>
+
+  <form id="marketForm">
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="marketCrop" data-i18n="label_crop_name">Commodity / Crop</label>
+        <select id="marketCrop" name="crop" class="form-select" required>
+          <option value="Wheat" data-i18n="crop_wheat">Wheat</option>
+          <option value="Rice" data-i18n="crop_rice">Rice</option>
+          <option value="Onion" data-i18n="crop_onion">Onion</option>
+          <option value="Tomato" data-i18n="crop_tomato">Tomato</option>
+          <option value="Potato" data-i18n="crop_potato">Potato</option>
+          <option value="Cotton" data-i18n="crop_cotton">Cotton</option>
+          <option value="Maize" data-i18n="crop_maize">Maize</option>
+          <option value="Soybean" data-i18n="crop_soybean">Soybean</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="marketLocation" data-i18n="label_location">Farmer Location</label>
+        <input type="text" id="marketLocation" name="location" class="form-input" placeholder="e.g. Pune, India" required>
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary" id="btnForecastMarket">
+      <i class="fa-solid fa-arrow-trend-up"></i> <span data-i18n="btn_forecast">Forecast Trend</span>
+    </button>
+  </form>
+
+  <!-- Result Card (UTC-03, UTC-25) -->
+  <div class="result-card" id="resultCard">
+    <div class="result-header">
+      <div>
+        <div style="font-size: 0.9rem; color: var(--text-muted);" data-i18n="market_res_heading">Current Mandi Benchmark</div>
+        <div class="result-title" id="resPriceTitle">₹2,372 / Quintal</div>
+      </div>
+      <div class="result-badge" id="resTrendBadge">Upward trend</div>
+    </div>
+
+    <div class="result-body">
+      <!-- 6-Month Forecast Chart Canvas -->
+      <div style="margin: 16px 0;">
+        <h4 style="color: var(--primary-color); margin-bottom: 8px;"><i class="fa-solid fa-chart-area"></i> <span data-i18n="market_chart_title">6-Month Projected Mandi Price Trend</span></h4>
+        <div style="height: 320px; width: 100%;">
+          <canvas id="marketForecastChart"></canvas>
+        </div>
+      </div>
+
+      <!-- Regional Mandis Net Profit Comparison Table -->
+      <div style="margin-top: 14px;">
+        <h4 style="color: var(--primary-color); margin-bottom: 8px;"><i class="fa-solid fa-truck"></i> <span data-i18n="market_mandis_title">Best Regional Mandis (Ranked Net of Distance)</span></h4>
+        <div style="overflow-x: auto;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th data-i18n="th_mandi">Mandi Center</th>
+                <th data-i18n="th_state">State</th>
+                <th data-i18n="th_distance">Distance</th>
+                <th data-i18n="th_modal_price">Modal Price</th>
+                <th data-i18n="th_net_return">Net Return (After Transport)</th>
+              </tr>
+            </thead>
+            <tbody id="mandiTableBody">
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts_extra %}
+<script>
+  let chartInstance = null;
+
+  const defaultMarket = {
+    crop: "Wheat",
+    location: "Pune, India"
+  };
+
+  SmartCrop.initFormPersistence('marketForm', defaultMarket, 'smartcrop_market');
+
+  function renderResult(data) {
+    document.getElementById('resPriceTitle').textContent = `₹${data.current_price.toLocaleString('en-IN')} / Quintal`;
+    const trendEl = document.getElementById('resTrendBadge');
+    trendEl.textContent = data.trend;
+
+    if (data.trend.includes('Upward')) {
+      trendEl.style.background = 'var(--success-light)';
+      trendEl.style.color = 'var(--success-color)';
+    } else if (data.trend.includes('Downward')) {
+      trendEl.style.background = 'var(--danger-light)';
+      trendEl.style.color = 'var(--danger-color)';
+    } else {
+      trendEl.style.background = '#fef3c7';
+      trendEl.style.color = '#b45309';
+    }
+
+    // Render Chart
+    const labels = (data.forecast_6month || []).map(p => p.date);
+    const prices = (data.forecast_6month || []).map(p => p.price);
+
+    const ctx = document.getElementById('marketForecastChart').getContext('2d');
+    if (chartInstance) chartInstance.destroy();
+
+    chartInstance = new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels: labels,
+        datasets: [{
+          label: `${data.crop} Projected Price (₹/Quintal)`,
+          data: prices,
+          borderColor: '#386641',
+          backgroundColor: 'rgba(56, 102, 65, 0.1)',
+          fill: true,
+          tension: 0.35,
+          borderWidth: 3,
+          pointRadius: 4,
+          pointBackgroundColor: '#E6AF2E'
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        scales: {
+          y: {
+            ticks: { callback: v => `₹${v}` },
+            grid: { color: 'rgba(0,0,0,0.05)' }
+          },
+          x: {
+            grid: { display: false }
+          }
+        }
+      }
+    });
+
+    // Render Mandi Table
+    const tbody = document.getElementById('mandiTableBody');
+    tbody.innerHTML = '';
+    (data.best_mandis || []).forEach(m => {
+      const tr = document.createElement('tr');
+      tr.style.borderBottom = '1px solid var(--border-color)';
+      tr.innerHTML = `
+        <td style="padding: 10px; font-weight: 600;">${m.mandi}</td>
+        <td style="padding: 10px;">${m.state}</td>
+        <td style="padding: 10px;">${m.distance_km} km</td>
+        <td style="padding: 10px;">₹${m.modal_price}</td>
+        <td style="padding: 10px; font-weight: 700; color: var(--primary-color);">₹${m.net_price} / qtl</td>
+      `;
+      tbody.appendChild(tr);
+    });
+  }
+
+  const form = document.getElementById('marketForm');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const payload = {
+      crop: document.getElementById('marketCrop').value,
+      location: document.getElementById('marketLocation').value
+    };
+
+    const submitBtn = document.getElementById('btnForecastMarket');
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>${SmartCrop.t('status_loading', 'Analyzing...')}</span>`;
+
+    try {
+      const res = await fetch('/api/market-intelligence', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+
+      if (!res.ok) throw new Error(await res.text());
+      const data = await res.json();
+
+      renderResult(data);
+      document.getElementById('resultCard').classList.add('visible');
+      SmartCrop.saveResultState('smartcrop_market', data);
+    } catch (err) {
+      alert("Error generating forecast: " + err.message);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = `<i class="fa-solid fa-arrow-trend-up"></i> <span data-i18n="btn_forecast">${SmartCrop.t('btn_forecast', 'Forecast Trend')}</span>`;
+    }
+  });
+</script>
+{% endblock %}

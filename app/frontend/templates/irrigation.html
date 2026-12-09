@@ -1,0 +1,155 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - FAO-56 Smart Irrigation Scheduling{% endblock %}
+
+{% block content %}
+<div class="app-card">
+  <h1 class="page-title"><i class="fa-solid fa-droplet"></i> <span data-i18n="nav_irrigation">Smart Irrigation Schedule</span></h1>
+  <p class="page-subtitle" data-i18n="irrig_subtitle">Precision irrigation timing powered by FAO-56 Penman-Monteith crop coefficients (Kc), ambient evapotranspiration, and real-time soil moisture sensors.</p>
+
+  <form id="irrigationForm">
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="irrigCrop" data-i18n="label_crop_name">Select Crop</label>
+        <select id="irrigCrop" name="crop" class="form-select" required>
+          <option value="Tomato" data-i18n="crop_tomato">Tomato</option>
+          <option value="Wheat" data-i18n="crop_wheat">Wheat</option>
+          <option value="Rice" data-i18n="crop_rice">Rice</option>
+          <option value="Cotton" data-i18n="crop_cotton">Cotton</option>
+          <option value="Maize" data-i18n="crop_maize">Maize</option>
+          <option value="Potato" data-i18n="crop_potato">Potato</option>
+          <option value="Sugarcane" data-i18n="crop_sugarcane">Sugarcane</option>
+          <option value="Onion" data-i18n="crop_onion">Onion</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="irrigWeather" data-i18n="label_weather">Ambient Weather & Temp</label>
+        <input type="text" id="irrigWeather" name="weather" class="form-input" placeholder="e.g. Sunny, 35°C" required>
+      </div>
+
+      <div class="form-group">
+        <label for="soilMoisture" data-i18n="label_soil_moisture">Soil Moisture Percentage (%)</label>
+        <input type="number" id="soilMoisture" name="soil_moisture" class="form-input" placeholder="e.g. 40" min="0" max="100" step="any" required>
+        <div class="field-error-msg" id="moistError" data-i18n="error_invalid_moisture">Soil moisture must be between 0% and 100%.</div>
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary" id="btnSubmitIrrig">
+      <i class="fa-solid fa-droplet"></i> <span data-i18n="btn_irrig_advice">Get Irrigation Advice</span>
+    </button>
+  </form>
+
+  <!-- Result Card (UTC-09, UTC-25) -->
+  <div class="result-card" id="resultCard" style="border-left-color: #0284c7;">
+    <div class="result-header">
+      <div>
+        <div style="font-size: 0.88rem; color: var(--text-muted);" data-i18n="irrig_res_heading">Scheduling Advisory</div>
+        <div class="result-title" id="resIrrigAction" style="color: #0369a1;">Irrigate now</div>
+      </div>
+      <div class="result-badge" id="resDurationBadge" style="background: #e0f2fe; color: #0369a1;">45 mins recommended</div>
+    </div>
+
+    <div class="result-body">
+      <div>
+        <strong style="color: #0284c7;"><i class="fa-solid fa-calculator"></i> <span data-i18n="irrig_res_reasoning">Agronomic & FAO-56 Reasoning</span>:</strong>
+        <p id="resReasoning" style="margin-top: 4px; color: var(--text-secondary);"></p>
+      </div>
+
+      <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-top: 10px;">
+        <div style="background: var(--bg-color); padding: 12px 18px; border-radius: var(--radius-md);">
+          <div style="font-size: 0.82rem; color: var(--text-muted);" data-i18n="irrig_res_kc">Crop Coefficient (Kc)</div>
+          <div style="font-size: 1.3rem; font-weight: 700; color: var(--primary-color);" id="resKc">0.85</div>
+        </div>
+
+        <div style="background: var(--bg-color); padding: 12px 18px; border-radius: var(--radius-md);">
+          <div style="font-size: 0.82rem; color: var(--text-muted);" data-i18n="irrig_res_etc">Daily Evapotranspiration (ETc)</div>
+          <div style="font-size: 1.3rem; font-weight: 700; color: #0284c7;" id="resEtc">4.2 mm/day</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts_extra %}
+<script>
+  const defaultIrrig = {
+    crop: "Tomato",
+    weather: "Sunny, 35°C",
+    soil_moisture: 40
+  };
+
+  SmartCrop.initFormPersistence('irrigationForm', defaultIrrig, 'smartcrop_irrig');
+
+  function renderResult(data) {
+    const actionEl = document.getElementById('resIrrigAction');
+    const badgeEl = document.getElementById('resDurationBadge');
+
+    actionEl.textContent = data.recommendation;
+    if (data.recommendation === "Irrigate now") {
+      actionEl.style.color = '#0284c7';
+      badgeEl.textContent = `${data.duration_minutes} mins duration`;
+      badgeEl.style.background = '#e0f2fe';
+      badgeEl.style.color = '#0369a1';
+    } else {
+      actionEl.style.color = '#16a34a';
+      badgeEl.textContent = 'Adequate Moisture';
+      badgeEl.style.background = '#dcfce7';
+      badgeEl.style.color = '#15803d';
+    }
+
+    document.getElementById('resReasoning').textContent = data.reasoning;
+    document.getElementById('resKc').textContent = data.crop_kc;
+    document.getElementById('resEtc').textContent = `${data.evapotranspiration_etc} mm/day`;
+  }
+
+  const form = document.getElementById('irrigationForm');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const moistInput = document.getElementById('soilMoisture');
+    const moistVal = parseFloat(moistInput.value);
+    const errEl = document.getElementById('moistError');
+
+    if (isNaN(moistVal) || moistVal < 0 || moistVal > 100) {
+      moistInput.classList.add('is-invalid');
+      errEl.classList.add('visible');
+      return;
+    } else {
+      moistInput.classList.remove('is-invalid');
+      errEl.classList.remove('visible');
+    }
+
+    const payload = {
+      crop: document.getElementById('irrigCrop').value,
+      weather: document.getElementById('irrigWeather').value,
+      soil_moisture: moistVal
+    };
+
+    const submitBtn = document.getElementById('btnSubmitIrrig');
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>${SmartCrop.t('status_loading', 'Analyzing...')}</span>`;
+
+    try {
+      const res = await fetch('/api/smart-irrigation', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+
+      if (!res.ok) throw new Error(await res.text());
+      const data = await res.json();
+
+      renderResult(data);
+      document.getElementById('resultCard').classList.add('visible');
+      SmartCrop.saveResultState('smartcrop_irrig', data);
+    } catch (err) {
+      alert("Error scheduling irrigation: " + err.message);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = `<i class="fa-solid fa-droplet"></i> <span data-i18n="btn_irrig_advice">${SmartCrop.t('btn_irrig_advice', 'Get Irrigation Advice')}</span>`;
+    }
+  });
+</script>
+{% endblock %}

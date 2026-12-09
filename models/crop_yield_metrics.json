@@ -1,0 +1,8 @@
+{
+  "model_name": "GradientBoosting_Yield_Regressor",
+  "mae": 0.22335275853089956,
+  "rmse": 0.2756342298742882,
+  "r2_score": 0.9966880229044335,
+  "confidence_level": "90%",
+  "training_date": "2026-10-27T07:18:19.635858"
+}

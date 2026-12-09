@@ -1,0 +1,338 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - Farm Finance, ROI Calculator & Expense Tracker{% endblock %}
+
+{% block content %}
+<div class="app-card">
+  <h1 class="page-title"><i class="fa-solid fa-indian-rupee-sign"></i> <span data-i18n="nav_finance">Farm Finance & ROI Advisory</span></h1>
+  <p class="page-subtitle" data-i18n="finance_subtitle">Simulate seasonal cashflows, compute expected Return on Investment (ROI), determine your break-even commodity price, and maintain an audit log of farm expenditures.</p>
+
+  <form id="financeForm">
+    <div class="form-grid-3">
+      <div class="form-group">
+        <label class="form-label" for="crop" data-i18n="th_crop">Crop Name</label>
+        <input type="text" id="crop" name="crop" class="form-control" value="Wheat" required>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="area_acres" data-i18n="label_area_acres">Cultivated Land Area (Acres)</label>
+        <input type="number" id="area_acres" name="area_acres" class="form-control" step="0.1" min="0.1" value="5.0" required>
+        <div class="field-error-msg" id="areaError" data-i18n="error_invalid_area">Area must be greater than 0.</div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="expected_yield_quintal_per_acre" data-i18n="finance_exp_yield">Expected Yield (Quintals/Acre)</label>
+        <input type="number" id="expected_yield_quintal_per_acre" name="expected_yield_quintal_per_acre" class="form-control" step="0.1" min="0.1" value="22.5" required>
+      </div>
+    </div>
+
+    <div class="form-grid-3">
+      <div class="form-group">
+        <label class="form-label" for="expected_price_per_quintal" data-i18n="finance_exp_price">Expected Market Price (Rs./Quintal)</label>
+        <input type="number" id="expected_price_per_quintal" name="expected_price_per_quintal" class="form-control" step="10" min="0" value="2275" required>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="seed_cost" data-i18n="label_seed_cost">Seed & Seedling Cost (Rs.)</label>
+        <input type="number" id="seed_cost" name="seed_cost" class="form-control" step="100" min="0" value="6500" required>
+        <div class="field-error-msg" id="seedError" data-i18n="error_non_negative">Must be non-negative.</div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="fertilizer_cost" data-i18n="label_fert_cost">Fertilizer & Manure Cost (Rs.)</label>
+        <input type="number" id="fertilizer_cost" name="fertilizer_cost" class="form-control" step="100" min="0" value="12000" required>
+        <div class="field-error-msg" id="fertCostError" data-i18n="error_non_negative">Must be non-negative.</div>
+      </div>
+    </div>
+
+    <div class="form-grid-3">
+      <div class="form-group">
+        <label class="form-label" for="pesticide_cost" data-i18n="finance_pest_cost">Pesticides & Crop Protection (Rs.)</label>
+        <input type="number" id="pesticide_cost" name="pesticide_cost" class="form-control" step="100" min="0" value="4500" required>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="labor_cost" data-i18n="label_labor_cost">Labor & Sowing / Harvest Wages (Rs.)</label>
+        <input type="number" id="labor_cost" name="labor_cost" class="form-control" step="100" min="0" value="16000" required>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="machinery_cost" data-i18n="label_machinery_cost">Tractor, Fuel & Irrigation Cost (Rs.)</label>
+        <input type="number" id="machinery_cost" name="machinery_cost" class="form-control" step="100" min="0" value="8500" required>
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary" id="btnCalcROI">
+      <i class="fa-solid fa-calculator"></i> <span data-i18n="btn_calculate">Calculate Financial ROI</span>
+    </button>
+  </form>
+
+  <!-- Result Card (UTC-11, UTC-25) -->
+  <div class="result-card" id="resultCard">
+    <div class="result-header">
+      <div>
+        <div style="font-size: 0.88rem; color: var(--text-muted);" data-i18n="finance_res_heading">Economic Viability & ROI</div>
+        <div class="result-title" id="resNetProfit">Net Profit: Rs. 208,437</div>
+      </div>
+      <div class="result-badge" id="resROIBadge">438.8% ROI</div>
+    </div>
+
+    <div class="result-body">
+      <div class="form-grid-3" style="margin-bottom: 16px;">
+        <div style="background: rgba(56, 102, 65, 0.06); padding: 12px; border-radius: var(--radius-md);">
+          <small style="color: var(--text-muted);" data-i18n="finance_res_cost">Total Cultivation Cost</small>
+          <div style="font-size: 1.25rem; font-weight: 700; color: #e63946;" id="resTotalCost">Rs. 47,500</div>
+        </div>
+        <div style="background: rgba(56, 102, 65, 0.06); padding: 12px; border-radius: var(--radius-md);">
+          <small style="color: var(--text-muted);" data-i18n="finance_res_rev">Gross Commodity Revenue</small>
+          <div style="font-size: 1.25rem; font-weight: 700; color: var(--primary-color);" id="resGrossRev">Rs. 255,937</div>
+        </div>
+        <div style="background: rgba(56, 102, 65, 0.06); padding: 12px; border-radius: var(--radius-md);">
+          <small style="color: var(--text-muted);" data-i18n="finance_res_breakeven">Break-Even Mandi Price</small>
+          <div style="font-size: 1.25rem; font-weight: 700; color: var(--text-primary);" id="resBreakEven">Rs. 422 / quintal</div>
+        </div>
+      </div>
+
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-lightbulb"></i> <span data-i18n="finance_res_advice">Financial Counsel & Risk Mitigation</span>:</strong>
+        <ul id="resAdvice" style="margin-top: 6px; padding-left: 20px; color: var(--text-secondary); line-height: 1.6;">
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <hr style="margin: 36px 0; border: none; border-top: 1px solid rgba(0,0,0,0.08);">
+
+  <!-- Farm Expense Tracker Section -->
+  <h2 style="font-size: 1.4rem; color: var(--primary-color); margin-bottom: 8px;">
+    <i class="fa-solid fa-receipt"></i> <span data-i18n="finance_ledger_title">Farm Expense Ledger</span>
+  </h2>
+  <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 16px;" data-i18n="finance_ledger_desc">
+    Track actual seasonal farm disbursements in real-time. Entries persist directly into your local database.
+  </p>
+
+  <form id="expenseEntryForm" style="margin-bottom: 24px;">
+    <div class="form-grid-3">
+      <div class="form-group">
+        <label class="form-label" for="expCrop" data-i18n="th_crop">Crop</label>
+        <input type="text" id="expCrop" name="crop" class="form-control" value="Wheat" required>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="expCategory" data-i18n="th_category">Expense Category</label>
+        <select id="expCategory" name="category" class="form-control" required>
+          <option value="Seeds" data-i18n="cat_seeds">Seeds & Seedlings</option>
+          <option value="Fertilizers" data-i18n="cat_fertilizers">Fertilizers & Soil Amendments</option>
+          <option value="Pesticides" data-i18n="cat_pesticides">Pesticides & Bio-control</option>
+          <option value="Labor" data-i18n="cat_labor">Labor & Wages</option>
+          <option value="Machinery" data-i18n="cat_machinery">Fuel & Machinery Rental</option>
+          <option value="Irrigation" data-i18n="cat_irrigation">Irrigation & Power</option>
+          <option value="Other" data-i18n="cat_other">Other Miscellaneous</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="expAmount" data-i18n="th_amount">Amount (Rs.)</label>
+        <input type="number" id="expAmount" name="amount" class="form-control" step="10" min="1" value="2500" required>
+      </div>
+    </div>
+
+    <div class="form-grid-2">
+      <div class="form-group">
+        <label class="form-label" for="expDate" data-i18n="th_date">Date</label>
+        <input type="date" id="expDate" name="date" class="form-control" required>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="expNotes" data-i18n="th_notes">Notes / Vendor</label>
+        <input type="text" id="expNotes" name="notes" class="form-control" placeholder="e.g. Purchased Urea from Agro Seva Kendra">
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary" id="btnAddExpense" style="width: auto; padding: 10px 22px;">
+      <i class="fa-solid fa-plus"></i> <span data-i18n="btn_record_expense">Record Expense</span>
+    </button>
+  </form>
+
+  <div style="overflow-x: auto;">
+    <table class="data-table" id="expenseTable">
+      <thead>
+        <tr>
+          <th data-i18n="th_date">Date</th>
+          <th data-i18n="th_crop">Crop</th>
+          <th data-i18n="th_category">Category</th>
+          <th data-i18n="th_notes">Notes</th>
+          <th data-i18n="th_amount">Amount (Rs.)</th>
+        </tr>
+      </thead>
+      <tbody id="expenseTableBody">
+        <tr>
+          <td colspan="5" style="text-align: center; color: var(--text-muted);" data-i18n="finance_loading_expenses">Loading recorded expenses...</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts_extra %}
+<script>
+  // Set today's date in expense input
+  document.getElementById('expDate').value = new Date().toISOString().split('T')[0];
+
+  const defaultFinance = {
+    crop: "Wheat",
+    area_acres: 5.0,
+    expected_yield_quintal_per_acre: 22.5,
+    expected_price_per_quintal: 2275,
+    seed_cost: 6500,
+    fertilizer_cost: 12000,
+    pesticide_cost: 4500,
+    labor_cost: 16000,
+    machinery_cost: 8500
+  };
+
+  SmartCrop.initFormPersistence('financeForm', defaultFinance);
+
+  function renderResult(data) {
+    const netProfit = Number(data.net_profit ?? 0);
+    const totalCost = Number(data.total_investment ?? data.total_cost ?? 0);
+    const grossRev = Number(data.expected_revenue ?? data.gross_revenue ?? 0);
+    const roiPct = Number(data.roi_percentage ?? 0);
+
+    const area = parseFloat(document.getElementById('area_acres').value) || 0;
+    const yieldPerAcre = parseFloat(document.getElementById('expected_yield_quintal_per_acre').value) || 0;
+    const totalQtl = area * yieldPerAcre;
+    const breakEven = data.break_even_price != null
+      ? Number(data.break_even_price)
+      : (totalQtl > 0 ? totalCost / totalQtl : 0);
+
+    const isProfit = netProfit >= 0;
+    document.getElementById('resNetProfit').textContent = `${isProfit ? 'Net Profit' : 'Net Loss'}: Rs. ${Math.round(netProfit).toLocaleString()}`;
+    document.getElementById('resNetProfit').style.color = isProfit ? 'var(--primary-color)' : 'var(--danger-color)';
+
+    document.getElementById('resROIBadge').textContent = `${roiPct.toFixed(1)}% ROI`;
+    document.getElementById('resTotalCost').textContent = `Rs. ${Math.round(totalCost).toLocaleString()}`;
+    document.getElementById('resGrossRev').textContent = `Rs. ${Math.round(grossRev).toLocaleString()}`;
+    document.getElementById('resBreakEven').textContent = `Rs. ${Math.round(breakEven).toLocaleString()} / qtl`;
+
+    const adviceList = document.getElementById('resAdvice');
+    adviceList.innerHTML = '';
+    const rawAdvice = data.financial_advice || (data.advice ? [data.advice] : []);
+    rawAdvice.forEach(adv => {
+      const li = document.createElement('li');
+      li.textContent = adv;
+      adviceList.appendChild(li);
+    });
+  }
+
+  // Load recorded expenses
+  async function loadExpenses() {
+    try {
+      const res = await fetch('/api/finance-expenses');
+      if (!res.ok) return;
+      const items = await res.json();
+      const tbody = document.getElementById('expenseTableBody');
+      tbody.innerHTML = '';
+
+      if (items.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="5" style="text-align: center; color: var(--text-muted);" data-i18n="finance_no_expenses">${SmartCrop.t('finance_no_expenses', 'No farm expenses recorded yet. Use the form above to add an entry.')}</td></tr>`;
+        return;
+      }
+
+      items.forEach(it => {
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td>${it.date || '-'}</td>
+          <td><strong>${it.crop}</strong></td>
+          <td><span class="hero-badge" style="font-size: 0.78rem;">${it.category}</span></td>
+          <td>${it.notes || '-'}</td>
+          <td style="font-weight: 600; color: #e63946;">Rs. ${Number(it.amount).toLocaleString()}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    } catch (e) {
+      console.error(e);
+    }
+  }
+
+  loadExpenses();
+
+  // ROI Form submission
+  const financeForm = document.getElementById('financeForm');
+  financeForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const fd = new FormData(financeForm);
+    const areaAcres = parseFloat(fd.get('area_acres')) || 0;
+    const yieldPerAcre = parseFloat(fd.get('expected_yield_quintal_per_acre')) || 0;
+    const pricePerQtl = parseFloat(fd.get('expected_price_per_quintal')) || 0;
+    const expectedRevenue = Math.max(0, areaAcres * yieldPerAcre * pricePerQtl);
+
+    const payload = {
+      crop: fd.get('crop'),
+      seed_cost: parseFloat(fd.get('seed_cost')) || 0,
+      fertilizer_cost: parseFloat(fd.get('fertilizer_cost')) || 0,
+      labor_cost: parseFloat(fd.get('labor_cost')) || 0,
+      machinery_cost: parseFloat(fd.get('machinery_cost')) || 0,
+      other_cost: parseFloat(fd.get('pesticide_cost')) || 0,
+      expected_revenue: expectedRevenue
+    };
+
+    const submitBtn = document.getElementById('btnCalcROI');
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>${SmartCrop.t('status_loading', 'Analyzing...')}</span>`;
+
+    try {
+      const res = await fetch('/api/finance-assist', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+
+      if (!res.ok) throw new Error(await res.text());
+      const data = await res.json();
+
+      renderResult(data);
+      document.getElementById('resultCard').classList.add('visible');
+      SmartCrop.saveResultState('smartcrop_form_financeForm', data);
+    } catch (err) {
+      alert("Error computing ROI: " + err.message);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = `<i class="fa-solid fa-calculator"></i> <span data-i18n="btn_calculate">${SmartCrop.t('btn_calculate', 'Calculate Financial ROI')}</span>`;
+    }
+  });
+
+  // Expense Entry Form submission
+  const expenseForm = document.getElementById('expenseEntryForm');
+  expenseForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const fd = new FormData(expenseForm);
+    const payload = {
+      crop: fd.get('crop'),
+      category: fd.get('category'),
+      amount: parseFloat(fd.get('amount')),
+      notes: fd.get('notes'),
+      date: fd.get('date')
+    };
+
+    try {
+      const res = await fetch('/api/finance-expenses', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      if (res.ok) {
+        expenseForm.reset();
+        document.getElementById('expDate').value = new Date().toISOString().split('T')[0];
+        document.getElementById('expCrop').value = "Wheat";
+        loadExpenses();
+      }
+    } catch (e) {
+      alert("Failed to record expense: " + e.message);
+    }
+  });
+</script>
+{% endblock %}

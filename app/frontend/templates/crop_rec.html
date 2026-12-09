@@ -1,0 +1,179 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - Crop Recommendation{% endblock %}
+
+{% block content %}
+<div class="app-card">
+  <h1 class="page-title"><i class="fa-solid fa-wheat-awn"></i> <span data-i18n="nav_crop_rec">AI Crop Recommendation</span></h1>
+  <p class="page-subtitle" data-i18n="crop_subtitle">Scientifically match the most profitable and high-yielding crops suited to your soil nutrients, pH level, and seasonal climate.</p>
+
+  <form id="cropRecForm" novalidate>
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="soilN" data-i18n="label_nitrogen">Soil Nitrogen (N) (kg/ha)</label>
+        <input type="number" id="soilN" name="N" class="form-input" placeholder="e.g. 90" value="90" step="any" required>
+        <div class="field-error-msg" id="soilNError" data-i18n="error_negative_n">Nitrogen must be a non-negative number (>= 0).</div>
+      </div>
+
+      <div class="form-group">
+        <label for="soilP" data-i18n="label_phosphorus">Soil Phosphorus (P) (kg/ha)</label>
+        <input type="number" id="soilP" name="P" class="form-input" placeholder="e.g. 42" value="42" step="any" required>
+        <div class="field-error-msg" id="soilPError" data-i18n="error_negative_p">Phosphorus must be a non-negative number (>= 0).</div>
+      </div>
+
+      <div class="form-group">
+        <label for="soilK" data-i18n="label_potassium">Soil Potassium (K) (kg/ha)</label>
+        <input type="number" id="soilK" name="K" class="form-input" placeholder="e.g. 43" value="43" step="any" required>
+        <div class="field-error-msg" id="soilKError" data-i18n="error_negative_k">Potassium must be a non-negative number (>= 0).</div>
+      </div>
+
+      <div class="form-group">
+        <label for="soilPh" data-i18n="label_ph">Soil pH Level (0 - 14)</label>
+        <input type="number" id="soilPh" name="ph" class="form-input" placeholder="e.g. 6.5" value="6.5" step="0.1" min="0" max="14" required>
+        <div class="field-error-msg" id="soilPhError" data-i18n="error_invalid_ph">Soil pH must be between 0.0 and 14.0.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="location" data-i18n="label_location">Location (State/District)</label>
+        <input type="text" id="location" name="location" class="form-input" placeholder="e.g. Punjab, India" value="Punjab, India" required>
+      </div>
+
+      <div class="form-group">
+        <label for="weatherSeason" data-i18n="label_weather">Weather / Season</label>
+        <input type="text" id="weatherSeason" name="weather_season" class="form-input" placeholder="e.g. Monsoon season" value="Monsoon season" required>
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary" id="btnSubmitCrop">
+      <i class="fa-solid fa-wand-magic-sparkles"></i> <span data-i18n="btn_recommend">Get Recommendation</span>
+    </button>
+  </form>
+
+  <!-- Result Card (UTC-01, UTC-25) -->
+  <div class="result-card" id="resultCard">
+    <div class="result-header">
+      <div>
+        <div style="font-size: 0.9rem; color: var(--text-muted);" data-i18n="result_heading">AI Agronomic Match</div>
+        <div class="result-title" id="resCropName">Rice</div>
+      </div>
+      <div class="result-badge" id="resConfidence">99.5% Match</div>
+    </div>
+    <div class="result-body">
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-circle-info"></i> <span data-i18n="crop_res_reasoning">Agronomic Reasoning</span>:</strong>
+        <p id="resReasoning" style="margin-top: 4px; color: var(--text-secondary);"></p>
+      </div>
+
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-lightbulb"></i> <span data-i18n="planting_tips_label">Planting Tips</span>:</strong>
+        <p id="resPlantingTips" style="margin-top: 4px; color: var(--text-secondary);"></p>
+      </div>
+
+      <div id="topCropsContainer" style="margin-top: 8px;">
+        <strong style="font-size: 0.95rem; color: var(--text-primary);" data-i18n="crop_res_top_contenders">Top Contenders:</strong>
+        <div id="topCropsList" style="display: flex; gap: 10px; margin-top: 6px; flex-wrap: wrap;"></div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts_extra %}
+<script>
+  const defaultCropData = {
+    N: 90,
+    P: 42,
+    K: 43,
+    ph: 6.5,
+    location: "Punjab, India",
+    weather_season: "Monsoon season"
+  };
+
+  // Form and Result Persistence (UTC-24, UTC-25)
+  SmartCrop.initFormPersistence('cropRecForm', defaultCropData, 'smartcrop_crop_rec');
+
+  function renderResult(data) {
+    document.getElementById('resCropName').textContent = data.recommended_crop;
+    document.getElementById('resConfidence').textContent = `${(data.confidence * 100).toFixed(1)}% Match`;
+    document.getElementById('resReasoning').textContent = data.reasoning;
+    document.getElementById('resPlantingTips').textContent = data.planting_tips;
+
+    const listEl = document.getElementById('topCropsList');
+    listEl.innerHTML = '';
+    (data.top_3 || []).forEach(item => {
+      const tag = document.createElement('span');
+      tag.className = 'hero-badge';
+      tag.style.background = 'var(--primary-light)';
+      tag.style.color = 'var(--primary-color)';
+      tag.textContent = `${item.crop} (${(item.probability * 100).toFixed(1)}%)`;
+      listEl.appendChild(tag);
+    });
+  }
+
+  const form = document.getElementById('cropRecForm');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const nInput = document.getElementById('soilN');
+    const pInput = document.getElementById('soilP');
+    const kInput = document.getElementById('soilK');
+    const phInput = document.getElementById('soilPh');
+
+    // Validation checks (UTC-14)
+    let valid = true;
+    if (!SmartCrop.validateNonNegative(nInput, 'soilNError', "Nitrogen must be a non-negative number (>= 0).")) valid = false;
+    if (!SmartCrop.validateNonNegative(pInput, 'soilPError', "Phosphorus must be a non-negative number (>= 0).")) valid = false;
+    if (!SmartCrop.validateNonNegative(kInput, 'soilKError', "Potassium must be a non-negative number (>= 0).")) valid = false;
+
+    const phVal = parseFloat(phInput.value);
+    const phErr = document.getElementById('soilPhError');
+    if (isNaN(phVal) || phVal < 0 || phVal > 14) {
+      phInput.classList.add('is-invalid');
+      phErr.classList.add('visible');
+      valid = false;
+    } else {
+      phInput.classList.remove('is-invalid');
+      phErr.classList.remove('visible');
+    }
+
+    if (!valid) {
+      // Model call MUST NOT be made if form validation fails!
+      return;
+    }
+
+    const payload = {
+      N: parseFloat(nInput.value),
+      P: parseFloat(pInput.value),
+      K: parseFloat(kInput.value),
+      ph: parseFloat(phInput.value),
+      location: document.getElementById('location').value,
+      weather_season: document.getElementById('weatherSeason').value
+    };
+
+    const submitBtn = document.getElementById('btnSubmitCrop');
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>${SmartCrop.t('status_loading', 'Analyzing...')}</span>`;
+
+    try {
+      const res = await fetch('/api/crop-recommendation', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+
+      if (!res.ok) throw new Error(await res.text());
+      const data = await res.json();
+
+      renderResult(data);
+      const card = document.getElementById('resultCard');
+      card.classList.add('visible');
+      SmartCrop.saveResultState('smartcrop_crop_rec', data);
+    } catch (err) {
+      alert("Error generating crop recommendation: " + err.message);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = `<i class="fa-solid fa-wand-magic-sparkles"></i> <span data-i18n="btn_recommend">${SmartCrop.t('btn_recommend', 'Get Recommendation')}</span>`;
+    }
+  });
+</script>
+{% endblock %}

@@ -1,0 +1,15 @@
+{
+  "model_name": "PestWeed_CNN",
+  "accuracy": 0.95,
+  "classes": [
+    "Pest_Aphid",
+    "Pest_Armyworm",
+    "Pest_Bollworm",
+    "Pest_Whitefly",
+    "Weed_Parthenium",
+    "Weed_Lantana",
+    "Weed_Nutgrass",
+    "Weed_Amaranthus"
+  ],
+  "training_date": "2026-10-27T07:18:14.552802"
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}SmartCrop AI - AI-Powered Tools for Smarter Farming{% endblock %}</title>
+  <meta name="description" content="Multilingual digital assistant and machine learning platform for sustainable agriculture, crop recommendation, disease detection, market intelligence, and farm advisory.">
+  <link rel="stylesheet" href="/static/css/style.css?v=20261208c">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <!-- Feather Icons / SVG icons (non-render-blocking) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
+  {% block head_extra %}{% endblock %}
+</head>
+<body>
+
+  <!-- Top Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="/" class="brand-logo" id="brandLogo">
+        <span class="brand-icon"><i class="fa-solid fa-seedling"></i></span>
+        <span data-i18n="app_title">SmartCrop AI</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav>
+        <ul class="nav-links">
+          <li><a href="/" class="nav-link" id="navHome" data-i18n="nav_home">Home</a></li>
+          <li><a href="/features" class="nav-link" id="navFeatures" data-i18n="nav_features">Features</a></li>
+          <li><a href="/crop-recommendation" class="nav-link" id="navCropRec" data-i18n="nav_crop_rec">Crop Rec</a></li>
+          <li><a href="/disease-detection" class="nav-link" id="navDisease" data-i18n="nav_disease">Disease</a></li>
+          <li><a href="/market-intelligence" class="nav-link" id="navMarket" data-i18n="nav_market">Market</a></li>
+          <li><a href="/weather" class="nav-link" id="navWeather" data-i18n="nav_weather">Weather</a></li>
+          <li><a href="/smart-chat" class="nav-link" id="navChat" data-i18n="nav_chat">Smart Chat</a></li>
+          <li><a href="/export-data" class="nav-link" id="navExport" data-i18n="nav_export">Export Data</a></li>
+          <li><a href="/diagnostics" class="nav-link" id="navDiagnostics"><i class="fa-solid fa-gauge-high"></i> <span data-i18n="nav_diagnostics">Auto-Check</span></a></li>
+        </ul>
+      </nav>
+
+      <!-- Language Selector, Theme Toggle & Mobile Toggle -->
+      <div class="header-actions">
+        <!-- Dark / Light Theme Toggle -->
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Theme" title="Toggle Dark/Light Mode" data-i18n-title="theme_toggle_title">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+
+        <div class="lang-selector-wrapper">
+          <i class="fa-solid fa-language" style="color: var(--primary-color); margin-right: 6px;"></i>
+          <select id="languageSelect" aria-label="Select Language">
+            <option value="en">English</option>
+            <option value="hi">हिन्दी (Hindi)</option>
+            <option value="bn">বাংলা (Bengali)</option>
+            <option value="te">తెలుగు (Telugu)</option>
+            <option value="mr">मराठी (Marathi)</option>
+            <option value="ta">தமிழ் (Tamil)</option>
+            <option value="ur">اردو (Urdu)</option>
+            <option value="gu">ગુજરાતી (Gujarati)</option>
+            <option value="kn">ಕನ್ನಡ (Kannada)</option>
+            <option value="ml">മലയാളം (Malayalam)</option>
+            <option value="or">ଓଡ଼ିଆ (Odia)</option>
+            <option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>
+            <option value="as">অসমীয়া (Assamese)</option>
+            <option value="mai">मैथिली (Maithili)</option>
+            <option value="sat">ᱥᱟᱱᱛᱟᱲᱤ (Santali)</option>
+            <option value="ks">کٲشُر (Kashmiri)</option>
+            <option value="ne">नेपाली (Nepali)</option>
+            <option value="sd">سنڌي (Sindhi)</option>
+            <option value="kok">कोंकणी (Konkani)</option>
+            <option value="doi">डोगरी (Dogri)</option>
+            <option value="mni">মৈতৈলোন্ (Manipuri)</option>
+            <option value="brx">बड़ो (Bodo)</option>
+            <option value="sa">संस्कृतम् (Sanskrit)</option>
+          </select>
+        </div>
+
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Open Navigation Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Side Sheet & Scrim (UTC-17) -->
+  <div class="mobile-scrim" id="mobileScrim"></div>
+  <aside class="mobile-side-sheet" id="mobileSideSheet">
+    <div class="mobile-sheet-header">
+      <div class="brand-logo">
+        <span class="brand-icon"><i class="fa-solid fa-seedling"></i></span>
+        <span data-i18n="app_title">SmartCrop AI</span>
+      </div>
+      <button class="close-sheet-btn" id="closeSheetBtn" aria-label="Close Menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="/" class="mobile-nav-link"><i class="fa-solid fa-house"></i> <span data-i18n="nav_home">Home</span></a></li>
+      <li><a href="/features" class="mobile-nav-link"><i class="fa-solid fa-table-cells-large"></i> <span data-i18n="nav_features">Features Hub</span></a></li>
+      <li><a href="/crop-recommendation" class="mobile-nav-link"><i class="fa-solid fa-wheat-awn"></i> <span data-i18n="nav_crop_rec">Crop Recommendation</span></a></li>
+      <li><a href="/disease-detection" class="mobile-nav-link"><i class="fa-solid fa-virus"></i> <span data-i18n="nav_disease">Disease Detection</span></a></li>
+      <li><a href="/market-intelligence" class="mobile-nav-link"><i class="fa-solid fa-chart-line"></i> <span data-i18n="nav_market">Market Intelligence</span></a></li>
+      <li><a href="/weather" class="mobile-nav-link"><i class="fa-solid fa-cloud-sun"></i> <span data-i18n="nav_weather">Weather</span></a></li>
+      <li><a href="/smart-irrigation" class="mobile-nav-link"><i class="fa-solid fa-droplet"></i> <span data-i18n="nav_irrigation">Smart Irrigation</span></a></li>
+      <li><a href="/fertilizer-recommendation" class="mobile-nav-link"><i class="fa-solid fa-flask"></i> <span data-i18n="nav_fertilizer">Fertilizer Advice</span></a></li>
+      <li><a href="/crop-yield-prediction" class="mobile-nav-link"><i class="fa-solid fa-weight-scale"></i> <span data-i18n="nav_yield">Yield Prediction</span></a></li>
+      <li><a href="/pest-weed-control" class="mobile-nav-link"><i class="fa-solid fa-bug"></i> <span data-i18n="nav_pest">Pest & Weed Control</span></a></li>
+      <li><a href="/plant-id" class="mobile-nav-link"><i class="fa-solid fa-leaf"></i> <span data-i18n="nav_species">Plant ID</span></a></li>
+      <li><a href="/crop-health-monitor" class="mobile-nav-link"><i class="fa-solid fa-heart-pulse"></i> <span data-i18n="nav_health">Crop Health</span></a></li>
+      <li><a href="/finance-assist" class="mobile-nav-link"><i class="fa-solid fa-indian-rupee-sign"></i> <span data-i18n="nav_finance">Finance Assist</span></a></li>
+      <li><a href="/smart-chat" class="mobile-nav-link"><i class="fa-solid fa-comments"></i> <span data-i18n="nav_chat">Smart Chat</span></a></li>
+      <li><a href="/export-data" class="mobile-nav-link"><i class="fa-solid fa-download"></i> <span data-i18n="nav_export">Export Data</span></a></li>
+      <li><a href="/diagnostics" class="mobile-nav-link" id="mobileNavDiagnostics"><i class="fa-solid fa-gauge-high"></i> <span data-i18n="nav_diagnostics_full">System Auto-Check</span></a></li>
+    </ul>
+  </aside>
+
+  <!-- Main Content Block -->
+  <main class="main-content">
+    {% block content %}{% endblock %}
+  </main>
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div>
+        <strong data-i18n="app_title">SmartCrop AI</strong> &copy; 2026. <span data-i18n="footer_tagline">Empowering farmers with scientific machine learning.</span>
+      </div>
+      <div data-i18n="footer_tech">
+        Built with Python, FastAPI, PyTorch, Scikit-Learn & SQLite.
+      </div>
+    </div>
+  </footer>
+
+  <script src="/static/js/main.js?v=20261208c"></script>
+  {% block scripts_extra %}{% endblock %}
+</body>
+</html>

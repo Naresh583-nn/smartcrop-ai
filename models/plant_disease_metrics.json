@@ -1,0 +1,16 @@
+{
+  "model_name": "ConvGradCAMNet_TransferLearning",
+  "accuracy": 0.9166666666666666,
+  "epochs": 15,
+  "classes": [
+    "Tomato_Late_blight",
+    "Tomato_Early_blight",
+    "Potato_Late_blight",
+    "Potato_Early_blight",
+    "Apple_Scab",
+    "Corn_Common_rust",
+    "Rice_Bacterial_blight",
+    "Healthy_Leaf"
+  ],
+  "training_date": "2026-10-27T07:14:59.864136"
+}

@@ -1,0 +1,62 @@
+{
+  "Marigold": {
+    "common_name": "Marigold",
+    "scientific_name": "Tagetes erecta",
+    "family": "Asteraceae",
+    "description": "Vibrant aromatic composite flower extensively cultivated in Indian agriculture as a natural nematode deterrent, trap crop, and for festive garlands."
+  },
+  "Rose": {
+    "common_name": "Rose",
+    "scientific_name": "Rosa rubiginosa",
+    "family": "Rosaceae",
+    "description": "Woody perennial flowering shrub celebrated globally for fragrant multi-layered blossoms, rose oil extraction, and gulkand production."
+  },
+  "Sunflower": {
+    "common_name": "Sunflower",
+    "scientific_name": "Helianthus annuus",
+    "family": "Asteraceae",
+    "description": "Tall annual oilseed crop characterized by large heliotropic capitulum flower heads bearing edible seeds rich in polyunsaturated fatty acids."
+  },
+  "Daisy": {
+    "common_name": "Common Daisy",
+    "scientific_name": "Bellis perennis",
+    "family": "Asteraceae",
+    "description": "Herbaceous perennial with rosette leaves and composite flower heads consisting of white ray florets around a central yellow disc."
+  },
+  "Tulip": {
+    "common_name": "Tulip",
+    "scientific_name": "Tulipa gesneriana",
+    "family": "Liliaceae",
+    "description": "Spring-blooming perennial bulbous geophyte with elegant cup-shaped vibrant flowers and smooth linear foliage."
+  },
+  "Dandelion": {
+    "common_name": "Dandelion",
+    "scientific_name": "Taraxacum officinale",
+    "family": "Asteraceae",
+    "description": "Hardy tap-rooted perennial with deeply toothed leaves and bright yellow blossoms widely utilized in herbal decoctions and pollinator sustenance."
+  },
+  "Lotus": {
+    "common_name": "Sacred Lotus",
+    "scientific_name": "Nelumbo nucifera",
+    "family": "Nelumbonaceae",
+    "description": "National flower of India; an aquatic perennial with peltate leaves and majestic pink-white blooms symbolizing purity and resilience."
+  },
+  "Jasmine": {
+    "common_name": "Arabian Jasmine",
+    "scientific_name": "Jasminum sambac",
+    "family": "Oleaceae",
+    "description": "Intensely fragrant trailing shrub cultivated across South Asia for essential perfumes, traditional garlands, and jasmine-scented teas."
+  },
+  "Hibiscus": {
+    "common_name": "China Rose / Hibiscus",
+    "scientific_name": "Hibiscus rosa-sinensis",
+    "family": "Malvaceae",
+    "description": "Evergreen flowering shrub with prominent five-lobed petals and an elongated staminal column; prized in agroforestry and ayurvedic cosmetics."
+  },
+  "Lavender": {
+    "common_name": "English Lavender",
+    "scientific_name": "Lavandula angustifolia",
+    "family": "Lamiaceae",
+    "description": "Aromatic perennial subshrub with gray-green narrow leaves and violet flower spikes distilled for premium therapeutic grade essential oils."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model_name": "RasaStyle_TFIDF_LogisticRegression",
+  "intent_accuracy": 1.0,
+  "corpus_size": 23,
+  "intents": [
+    "crop_calendar",
+    "fertilizer_advice",
+    "disease_treatment",
+    "greeting",
+    "market_price",
+    "pest_control",
+    "irrigation_advice",
+    "weather_query"
+  ],
+  "training_date": "2026-10-27T07:25:33.092983"
+}

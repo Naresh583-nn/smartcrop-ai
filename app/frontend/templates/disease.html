@@ -1,0 +1,151 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - Plant Disease Detection & Grad-CAM Heatmaps{% endblock %}
+
+{% block content %}
+<div class="app-card">
+  <h1 class="page-title"><i class="fa-solid fa-virus"></i> <span data-i18n="nav_disease">AI Plant Disease Detection</span></h1>
+  <p class="page-subtitle" data-i18n="disease_subtitle">Upload leaf photos for instant deep learning pathology diagnosis, transparent Grad-CAM activation heatmaps, and curative chemical & organic prescriptions.</p>
+
+  <form id="diseaseForm" enctype="multipart/form-data">
+    <div class="upload-dropzone" id="leafDropzone">
+      <i class="fa-solid fa-cloud-arrow-up" style="font-size: 2.8rem; color: var(--primary-color); margin-bottom: 12px;"></i>
+      <h3 style="margin-bottom: 6px;" data-i18n="label_upload_leaf">Upload Plant Leaf Image</h3>
+      <p style="color: var(--text-muted); font-size: 0.9rem;" data-i18n="upload_hint_leaf">Drag and drop leaf image or click to browse (JPG, PNG, WEBP max 10MB)</p>
+      <input type="file" id="leafImageInput" name="file" accept="image/jpeg,image/png,image/webp,image/jpg" style="display: none;">
+    </div>
+
+    <div class="field-error-msg" id="fileError" style="margin-bottom: 14px;" data-i18n="error_invalid_file">
+      Please select a valid image file (JPG, PNG, WEBP).
+    </div>
+
+    <!-- Image Preview (UTC-19) -->
+    <div class="preview-container" id="imagePreviewContainer">
+      <img id="leafPreviewImg" src="" alt="Selected leaf preview">
+    </div>
+
+    <button type="submit" class="btn btn-primary" id="btnDiagnose" disabled>
+      <i class="fa-solid fa-stethoscope"></i> <span data-i18n="btn_diagnose">Diagnose Plant</span>
+    </button>
+  </form>
+
+  <!-- Result Card (UTC-02, UTC-25) -->
+  <div class="result-card" id="resultCard">
+    <div class="result-header">
+      <div>
+        <div style="font-size: 0.88rem; color: var(--text-muted);" data-i18n="disease_res_heading">Pathology Diagnosis</div>
+        <div class="result-title" id="resDiseaseName">Tomato Late Blight</div>
+      </div>
+      <div class="result-badge" id="resConfidence">94.8% Confidence</div>
+    </div>
+
+    <div class="result-body">
+      <!-- Grad-CAM Visualization -->
+      <div id="gradcamSection" style="margin-bottom: 12px;">
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-fire"></i> <span data-i18n="disease_res_gradcam">Grad-CAM Visual Attention Heatmap</span>:</strong>
+        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 8px;" data-i18n="disease_res_gradcam_desc">
+          Warm red/yellow regions illustrate the precise pixel clusters the CNN utilized to formulate this pathology prediction.
+        </p>
+        <div style="text-align: center;">
+          <img id="resGradcamImg" src="" alt="Grad-CAM activation overlay" style="width: 100%; max-width: 320px; height: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+        </div>
+      </div>
+
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-triangle-exclamation"></i> <span data-i18n="disease_res_severity">Severity Assessment</span>:</strong>
+        <span id="resSeverity" class="hero-badge" style="margin-left: 8px;">High</span>
+      </div>
+
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-flask"></i> <span data-i18n="disease_res_fert">Recommended Fertilizer</span>:</strong>
+        <p id="resFertilizer" style="margin-top: 4px; color: var(--text-secondary);"></p>
+      </div>
+
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-prescription-bottle-medical"></i> <span data-i18n="treatment_label">Chemical & Organic Treatments</span>:</strong>
+        <p id="resTreatment" style="margin-top: 4px; color: var(--text-secondary);"></p>
+      </div>
+
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-shield-halved"></i> <span data-i18n="disease_res_prevention">Preventive Measures</span>:</strong>
+        <p id="resPrevention" style="margin-top: 4px; color: var(--text-secondary);"></p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts_extra %}
+<script>
+  // Image Upload Setup & Validation (UTC-19)
+  SmartCrop.setupImageUpload(
+    'leafImageInput',
+    'imagePreviewContainer',
+    'leafDropzone',
+    'btnDiagnose',
+    'fileError'
+  );
+
+  function renderResult(data) {
+    document.getElementById('resDiseaseName').textContent = data.display_name || data.disease_name;
+    document.getElementById('resConfidence').textContent = `${(data.confidence * 100).toFixed(1)}% Confidence`;
+    document.getElementById('resSeverity').textContent = data.severity;
+    document.getElementById('resFertilizer').textContent = data.recommended_fertilizer;
+    document.getElementById('resTreatment').textContent = `${data.chemical_treatment} (Organic: ${data.organic_treatment})`;
+    document.getElementById('resPrevention').textContent = data.preventive_measures;
+
+    const gradcamImg = document.getElementById('resGradcamImg');
+    const gradcamSec = document.getElementById('gradcamSection');
+    if (data.gradcam_heatmap_base64 && data.gradcam_heatmap_base64.startsWith('data:image')) {
+      gradcamImg.src = data.gradcam_heatmap_base64;
+      gradcamSec.style.display = 'block';
+    } else {
+      gradcamSec.style.display = 'none';
+    }
+  }
+
+  // Restore saved result if any (UTC-25)
+  const saved = localStorage.getItem('smartcrop_disease_res');
+  if (saved) {
+    try {
+      const data = JSON.parse(saved);
+      renderResult(data);
+      document.getElementById('resultCard').classList.add('visible');
+    } catch (e) {}
+  }
+
+  const form = document.getElementById('diseaseForm');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const fileInput = document.getElementById('leafImageInput');
+    if (!fileInput.files || fileInput.files.length === 0) return;
+
+    const formData = new FormData();
+    formData.append('file', fileInput.files[0]);
+
+    const submitBtn = document.getElementById('btnDiagnose');
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>${SmartCrop.t('status_loading', 'Analyzing...')}</span>`;
+
+    try {
+      const res = await fetch('/api/disease-detection', {
+        method: 'POST',
+        body: formData
+      });
+
+      if (!res.ok) throw new Error(await res.text());
+      const data = await res.json();
+
+      renderResult(data);
+      document.getElementById('resultCard').classList.add('visible');
+      localStorage.setItem('smartcrop_disease_res', JSON.stringify(data));
+    } catch (err) {
+      alert("Error diagnosing leaf: " + err.message);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = `<i class="fa-solid fa-stethoscope"></i> <span data-i18n="btn_diagnose">${SmartCrop.t('btn_diagnose', 'Diagnose Plant')}</span>`;
+    }
+  });
+</script>
+{% endblock %}

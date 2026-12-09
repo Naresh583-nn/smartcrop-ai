@@ -1,0 +1,156 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - Foliage Health & Green Leaf Index (GLI) Monitor{% endblock %}
+
+{% block content %}
+<div class="app-card">
+  <h1 class="page-title"><i class="fa-solid fa-heart-pulse"></i> <span data-i18n="nav_health">Crop Health & Foliage Vitality</span></h1>
+  <p class="page-subtitle" data-i18n="health_subtitle">Analyze canopy vigor, chlorophyll density, and foliar stress through visible-spectrum Green Leaf Index (GLI) radiometry and color space uniformity.</p>
+
+  <form id="healthForm" enctype="multipart/form-data">
+    <div class="upload-dropzone" id="healthDropzone">
+      <i class="fa-solid fa-cloud-arrow-up" style="font-size: 2.8rem; color: var(--primary-color); margin-bottom: 12px;"></i>
+      <h3 style="margin-bottom: 6px;" data-i18n="upload_health_title">Upload Crop Canopy Photo</h3>
+      <p style="color: var(--text-muted); font-size: 0.9rem;" data-i18n="upload_hint_generic">Drag and drop canopy/foliage photo or click to browse (JPG, PNG, WEBP max 10MB)</p>
+      <input type="file" id="healthImageInput" name="file" accept="image/jpeg,image/png,image/webp,image/jpg" style="display: none;">
+    </div>
+
+    <div class="field-error-msg" id="fileError" style="margin-bottom: 14px;" data-i18n="error_invalid_file">
+      Please select a valid image file (JPG, PNG, WEBP).
+    </div>
+
+    <!-- Image Preview (UTC-19) -->
+    <div class="preview-container" id="imagePreviewContainer">
+      <img id="healthPreviewImg" src="" alt="Selected canopy preview">
+    </div>
+
+    <button type="submit" class="btn btn-primary" id="btnAnalyzeHealth" disabled>
+      <i class="fa-solid fa-chart-simple"></i> <span data-i18n="btn_analyze_health">Evaluate Canopy Health</span>
+    </button>
+  </form>
+
+  <!-- Result Card (UTC-13, UTC-25) -->
+  <div class="result-card" id="resultCard">
+    <div class="result-header">
+      <div>
+        <div style="font-size: 0.88rem; color: var(--text-muted);" data-i18n="health_res_heading">Canopy Vitality Assessment</div>
+        <div class="result-title" id="resAssessment">Vigorous Foliage</div>
+      </div>
+      <div class="result-badge" id="resScoreBadge">Health Score: 88 / 100</div>
+    </div>
+
+    <div class="result-body">
+      <!-- Health Meter Progress Bar -->
+      <div style="margin-bottom: 16px;">
+        <div style="display: flex; justify-content: space-between; font-size: 0.88rem; margin-bottom: 6px;">
+          <span data-i18n="health_res_vitality">Vitality Index</span>
+          <strong id="resScoreText">88%</strong>
+        </div>
+        <div style="background: #e2e8f0; height: 12px; border-radius: 6px; overflow: hidden;">
+          <div id="resScoreBar" style="background: var(--primary-color); height: 100%; width: 88%; transition: width 0.6s ease;"></div>
+        </div>
+      </div>
+
+      <div class="form-grid-2" style="margin-bottom: 14px;">
+        <div style="background: rgba(56, 102, 65, 0.06); padding: 12px; border-radius: var(--radius-md);">
+          <small style="color: var(--text-muted);" data-i18n="health_res_gli">Green Leaf Index (GLI)</small>
+          <div style="font-size: 1.25rem; font-weight: 700; color: var(--primary-color);" id="resGLI">0.42</div>
+        </div>
+        <div style="background: rgba(56, 102, 65, 0.06); padding: 12px; border-radius: var(--radius-md);">
+          <small style="color: var(--text-muted);" data-i18n="health_res_uniformity">Foliar Uniformity</small>
+          <div style="font-size: 1.25rem; font-weight: 700; color: var(--primary-color);" id="resUniformity">0.82</div>
+        </div>
+      </div>
+
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-clipboard-check"></i> <span data-i18n="health_res_tips">Agronomic Action & Maintenance Tips</span>:</strong>
+        <ul id="resTips" style="margin-top: 6px; padding-left: 20px; color: var(--text-secondary); line-height: 1.6;">
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts_extra %}
+<script>
+  SmartCrop.setupImageUpload(
+    'healthImageInput',
+    'imagePreviewContainer',
+    'healthDropzone',
+    'btnAnalyzeHealth',
+    'fileError'
+  );
+
+  function renderResult(data) {
+    document.getElementById('resAssessment').textContent = data.assessment;
+    document.getElementById('resScoreBadge').textContent = `Health Score: ${data.health_score} / 100`;
+    document.getElementById('resScoreText').textContent = `${data.health_score}%`;
+    document.getElementById('resScoreBar').style.width = `${Math.min(100, Math.max(0, data.health_score))}%`;
+
+    // Color bar depending on health
+    if (data.health_score >= 70) {
+      document.getElementById('resScoreBar').style.background = '#386641';
+    } else if (data.health_score >= 40) {
+      document.getElementById('resScoreBar').style.background = '#E6AF2E';
+    } else {
+      document.getElementById('resScoreBar').style.background = '#e63946';
+    }
+
+    document.getElementById('resGLI').textContent = data.green_leaf_index.toFixed(3);
+    document.getElementById('resUniformity').textContent = data.foliar_uniformity.toFixed(3);
+
+    const tipsList = document.getElementById('resTips');
+    tipsList.innerHTML = '';
+    (data.maintenance_tips || []).forEach(tip => {
+      const li = document.createElement('li');
+      li.textContent = tip;
+      tipsList.appendChild(li);
+    });
+  }
+
+  // Restore saved result if any (UTC-25)
+  const saved = localStorage.getItem('smartcrop_health_res');
+  if (saved) {
+    try {
+      const data = JSON.parse(saved);
+      renderResult(data);
+      document.getElementById('resultCard').classList.add('visible');
+    } catch (e) {}
+  }
+
+  const form = document.getElementById('healthForm');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const fileInput = document.getElementById('healthImageInput');
+    if (!fileInput.files || fileInput.files.length === 0) return;
+
+    const formData = new FormData();
+    formData.append('file', fileInput.files[0]);
+
+    const submitBtn = document.getElementById('btnAnalyzeHealth');
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>${SmartCrop.t('status_loading', 'Analyzing...')}</span>`;
+
+    try {
+      const res = await fetch('/api/crop-health', {
+        method: 'POST',
+        body: formData
+      });
+
+      if (!res.ok) throw new Error(await res.text());
+      const data = await res.json();
+
+      renderResult(data);
+      document.getElementById('resultCard').classList.add('visible');
+      localStorage.setItem('smartcrop_health_res', JSON.stringify(data));
+    } catch (err) {
+      alert("Error scanning canopy: " + err.message);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = `<i class="fa-solid fa-chart-simple"></i> <span data-i18n="btn_analyze_health">${SmartCrop.t('btn_analyze_health', 'Evaluate Canopy Health')}</span>`;
+    }
+  });
+</script>
+{% endblock %}

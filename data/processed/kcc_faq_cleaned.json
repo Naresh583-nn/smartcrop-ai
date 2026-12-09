@@ -1,0 +1,117 @@
+[
+  {
+    "intent": "disease_treatment",
+    "query": "How to treat tomato late blight?",
+    "response": "Spray Mancozeb 75% WP @ 2.5g/L or Metalaxyl-Mancozeb @ 2g/L at first appearance. Ensure proper soil drainage and avoid overhead sprinkler irrigation."
+  },
+  {
+    "intent": "disease_treatment",
+    "query": "What is the cure for tomato early blight?",
+    "response": "Apply Chlorothalonil 75% WP @ 2g/L or copper oxychloride @ 3g/L. Remove and destroy infected lower leaves promptly."
+  },
+  {
+    "intent": "disease_treatment",
+    "query": "How to control potato late blight?",
+    "response": "Apply systemic fungicide Cymoxanil + Mancozeb @ 2.5g/L immediately. Avoid excessive nitrogen application and earth up well."
+  },
+  {
+    "intent": "disease_treatment",
+    "query": "Rice leaf blast treatment",
+    "response": "Apply Tricyclazole 75% WP @ 0.6g/L or Isoprothiolane @ 1.5ml/L at early tillering and heading stages."
+  },
+  {
+    "intent": "disease_treatment",
+    "query": "Apple scab control measures",
+    "response": "Spray Captan 50% WP @ 2.5g/L or Difenoconazole 25% EC @ 0.5ml/L during pink bud and petal fall stages."
+  },
+  {
+    "intent": "market_price",
+    "query": "What is the market price for onions?",
+    "response": "Current modal price for onion ranges from ₹1,850 to ₹2,400 per quintal across Pune and Nashik APMC mandis with a stable-to-upward trend."
+  },
+  {
+    "intent": "market_price",
+    "query": "Price of wheat in mandi",
+    "response": "Wheat modal price is currently steady at ₹2,275 to ₹2,450 per quintal in Punjab and Madhya Pradesh mandis."
+  },
+  {
+    "intent": "market_price",
+    "query": "What is the tomato rate today?",
+    "response": "Tomato prices are currently fluctuating around ₹2,000 to ₹2,500 per quintal depending on quality and mandi arrivals."
+  },
+  {
+    "intent": "market_price",
+    "query": "Cotton mandi price",
+    "response": "Medium staple cotton is trading between ₹6,800 and ₹7,200 per quintal in Maharashtra and Gujarat APMCs."
+  },
+  {
+    "intent": "crop_calendar",
+    "query": "When to plant rice in Punjab?",
+    "response": "Transplant nursery-grown paddy seedlings from June 15 to June 30 during the onset of the South-West monsoon for optimal yields."
+  },
+  {
+    "intent": "crop_calendar",
+    "query": "Best time for sowing wheat",
+    "response": "The optimum sowing window for wheat across Northern India is from November 5 to November 25."
+  },
+  {
+    "intent": "crop_calendar",
+    "query": "When to sow cotton?",
+    "response": "Sow Bt cotton between April 15 and May 15 under irrigated conditions to ensure early canopy development before bollworm pressure."
+  },
+  {
+    "intent": "fertilizer_advice",
+    "query": "Fertilizer dose for rice paddy",
+    "response": "Apply 120 kg N, 60 kg P2O5, and 40 kg K2O per hectare. Apply all P and K with 1/3rd N as basal, then remaining N in two equal splits."
+  },
+  {
+    "intent": "fertilizer_advice",
+    "query": "What fertilizer is needed for wheat?",
+    "response": "Standard recommendation is 120:60:40 kg/ha of N:P:K. Apply DAP at sowing, and top-dress Urea before 1st and 2nd irrigations."
+  },
+  {
+    "intent": "fertilizer_advice",
+    "query": "Urea application in sugarcane",
+    "response": "Apply 250 kg N/ha in three equal splits: at planting, 45 days, and 90 days, followed by earthing up and irrigation."
+  },
+  {
+    "intent": "irrigation_advice",
+    "query": "How often should I water tomato crop?",
+    "response": "Irrigate every 4 to 6 days during vegetative stage and every 3 days during fruit development when top 2 inches of soil feel dry."
+  },
+  {
+    "intent": "irrigation_advice",
+    "query": "Critical irrigation stages for wheat",
+    "response": "Wheat requires irrigation at Crown Root Initiation (21 days), Tillering, Boot, Flowering, and Milking stages. Never miss CRI."
+  },
+  {
+    "intent": "pest_control",
+    "query": "How to control aphids in vegetables?",
+    "response": "Spray Neem oil 10,000 ppm @ 3ml/L or Imidacloprid 17.8% SL @ 0.3ml/L. Install yellow sticky traps @ 15 traps/acre."
+  },
+  {
+    "intent": "pest_control",
+    "query": "Armyworm control in maize",
+    "response": "Apply Emamectin benzoate 5% SG @ 0.4g/L or Spinetoram 11.7% SC @ 0.5ml/L directed into the crop whorl late in the evening."
+  },
+  {
+    "intent": "pest_control",
+    "query": "Control method for whitefly",
+    "response": "Spray Diafenthiuron 50% WP @ 1.2g/L or Pyriproxyfen 10% EC @ 1ml/L. Use yellow sticky traps to reduce adult populations."
+  },
+  {
+    "intent": "weather_query",
+    "query": "Will it rain in Pune today?",
+    "response": "Check our live Weather page for hour-by-hour satellite radar and 7-day precipitation forecasts for your specific district."
+  },
+  {
+    "intent": "greeting",
+    "query": "Hello SmartCrop",
+    "response": "Namaste! Welcome to SmartCrop AI. How can I assist your farm today with crop advice, diseases, prices, or weather?"
+  },
+  {
+    "intent": "general_farming",
+    "query": "How to improve soil health naturally?",
+    "response": "Incorporate green manures like Dhaincha or Sunhemp, apply 5-10 tons/acre well-decomposed FYM, and practice crop rotation with pulses."
+  }
+]

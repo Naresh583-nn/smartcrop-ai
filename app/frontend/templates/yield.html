@@ -1,0 +1,176 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - Crop Yield Prediction{% endblock %}
+
+{% block content %}
+<div class="app-card">
+  <h1 class="page-title"><i class="fa-solid fa-weight-scale"></i> <span data-i18n="nav_yield">AI Crop Yield Prediction</span></h1>
+  <p class="page-subtitle" data-i18n="yield_subtitle">Predict harvest tonnage and 90% confidence intervals based on acreage, rainfall records, and soil chemical inputs.</p>
+
+  <form id="yieldForm" novalidate>
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="yieldCrop" data-i18n="label_crop_name">Cultivated Crop</label>
+        <select id="yieldCrop" name="crop" class="form-select" required>
+          <option value="Rice" data-i18n="crop_rice">Rice</option>
+          <option value="Wheat" data-i18n="crop_wheat">Wheat</option>
+          <option value="Maize" data-i18n="crop_maize">Maize</option>
+          <option value="Cotton" data-i18n="crop_cotton">Cotton</option>
+          <option value="Sugarcane" data-i18n="crop_sugarcane">Sugarcane</option>
+          <option value="Soyabean" data-i18n="crop_soybean">Soyabean</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="areaAcres" data-i18n="label_area_acres">Cultivated Area (Acres)</label>
+        <input type="number" id="areaAcres" name="area_acres" class="form-input" placeholder="e.g. 10" step="any" min="0.1" required>
+        <div class="field-error-msg" id="areaError" data-i18n="error_invalid_area">Area must be greater than zero (> 0).</div>
+      </div>
+
+      <div class="form-group">
+        <label for="rainfallMm" data-i18n="label_rainfall">Seasonal Rainfall (mm)</label>
+        <input type="number" id="rainfallMm" name="rainfall_mm" class="form-input" placeholder="e.g. 2000" step="any" min="0" required>
+        <div class="field-error-msg" id="rainError" data-i18n="error_negative_rain">Rainfall must be non-negative.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="yieldN" data-i18n="label_nitrogen">Nitrogen (N)</label>
+        <input type="number" id="yieldN" name="N" class="form-input" placeholder="e.g. 80" step="any" required>
+        <div class="field-error-msg" id="yieldNError" data-i18n="error_negative_n">Nitrogen must be non-negative.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="yieldP" data-i18n="label_phosphorus">Phosphorus (P)</label>
+        <input type="number" id="yieldP" name="P" class="form-input" placeholder="e.g. 50" step="any" required>
+        <div class="field-error-msg" id="yieldPError" data-i18n="error_negative_p">Phosphorus must be non-negative.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="yieldK" data-i18n="label_potassium">Potassium (K)</label>
+        <input type="number" id="yieldK" name="K" class="form-input" placeholder="e.g. 50" step="any" required>
+        <div class="field-error-msg" id="yieldKError" data-i18n="error_negative_k">Potassium must be non-negative.</div>
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary" id="btnSubmitYield">
+      <i class="fa-solid fa-calculator"></i> <span data-i18n="btn_predict_yield">Predict Yield</span>
+    </button>
+  </form>
+
+  <!-- Result Card (UTC-07, UTC-25) -->
+  <div class="result-card" id="resultCard">
+    <div class="result-header">
+      <div>
+        <div style="font-size: 0.88rem; color: var(--text-muted);" data-i18n="yield_res_heading">Harvest Projection</div>
+        <div class="result-title" id="resYieldPerAcre">4.5 tons per acre</div>
+      </div>
+      <div class="result-badge" id="resYieldConfidence">92% Confidence</div>
+    </div>
+
+    <div class="result-body">
+      <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+        <div style="background: var(--bg-color); padding: 12px 18px; border-radius: var(--radius-md);">
+          <div style="font-size: 0.82rem; color: var(--text-muted);" data-i18n="yield_res_total">Total Estimated Harvest</div>
+          <div style="font-size: 1.3rem; font-weight: 700; color: var(--primary-color);" id="resTotalYield">45.0 tons</div>
+        </div>
+
+        <div style="background: var(--bg-color); padding: 12px 18px; border-radius: var(--radius-md);">
+          <div style="font-size: 0.82rem; color: var(--text-muted);" data-i18n="yield_res_ci">90% Confidence Interval</div>
+          <div style="font-size: 1.3rem; font-weight: 700; color: #0284c7;" id="resInterval">[4.1 - 4.9] tons/acre</div>
+        </div>
+      </div>
+
+      <div style="margin-top: 10px;">
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-seedling"></i> <span data-i18n="yield_res_advice">Agronomic Optimization Advice</span>:</strong>
+        <p id="resAdvice" style="margin-top: 4px; color: var(--text-secondary);"></p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts_extra %}
+<script>
+  const defaultYield = {
+    crop: "Rice",
+    area_acres: 10,
+    rainfall_mm: 2000,
+    N: 80,
+    P: 50,
+    K: 50
+  };
+
+  SmartCrop.initFormPersistence('yieldForm', defaultYield, 'smartcrop_yield');
+
+  function renderResult(data) {
+    document.getElementById('resYieldPerAcre').textContent = `${data.predicted_yield_per_acre} tons per acre`;
+    document.getElementById('resYieldConfidence').textContent = `${(data.confidence_score * 100).toFixed(0)}% Confidence`;
+    document.getElementById('resTotalYield').textContent = `${data.total_predicted_yield} tons`;
+    document.getElementById('resInterval').textContent = `[${data.confidence_interval.lower_bound} - ${data.confidence_interval.upper_bound}] tons/acre`;
+    document.getElementById('resAdvice').textContent = data.advice;
+  }
+
+  const form = document.getElementById('yieldForm');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const areaIn = document.getElementById('areaAcres');
+    const rainIn = document.getElementById('rainfallMm');
+    const nIn = document.getElementById('yieldN');
+    const pIn = document.getElementById('yieldP');
+    const kIn = document.getElementById('yieldK');
+
+    let valid = true;
+    const areaVal = parseFloat(areaIn.value);
+    const areaErr = document.getElementById('areaError');
+    if (isNaN(areaVal) || areaVal <= 0) {
+      areaIn.classList.add('is-invalid');
+      areaErr.classList.add('visible');
+      valid = false;
+    } else {
+      areaIn.classList.remove('is-invalid');
+      areaErr.classList.remove('visible');
+    }
+
+    if (!SmartCrop.validateNonNegative(rainIn, 'rainError')) valid = false;
+    if (!SmartCrop.validateNonNegative(nIn, 'yieldNError')) valid = false;
+    if (!SmartCrop.validateNonNegative(pIn, 'yieldPError')) valid = false;
+    if (!SmartCrop.validateNonNegative(kIn, 'yieldKError')) valid = false;
+
+    if (!valid) return;
+
+    const payload = {
+      crop: document.getElementById('yieldCrop').value,
+      area_acres: areaVal,
+      rainfall_mm: parseFloat(rainIn.value),
+      N: parseFloat(nIn.value),
+      P: parseFloat(pIn.value),
+      K: parseFloat(kIn.value)
+    };
+
+    const submitBtn = document.getElementById('btnSubmitYield');
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>${SmartCrop.t('status_loading', 'Analyzing...')}</span>`;
+
+    try {
+      const res = await fetch('/api/crop-yield-prediction', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+
+      if (!res.ok) throw new Error(await res.text());
+      const data = await res.json();
+
+      renderResult(data);
+      document.getElementById('resultCard').classList.add('visible');
+      SmartCrop.saveResultState('smartcrop_yield', data);
+    } catch (err) {
+      alert("Error predicting yield: " + err.message);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = `<i class="fa-solid fa-calculator"></i> <span data-i18n="btn_predict_yield">${SmartCrop.t('btn_predict_yield', 'Predict Yield')}</span>`;
+    }
+  });
+</script>
+{% endblock %}

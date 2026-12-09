@@ -1,0 +1,112 @@
+{
+  "rice": {
+    "season": "Kharif / Monsoon",
+    "planting_tips": "Maintain 2-5 cm water layer during early vegetative stage. Transplant 20-25 day old seedlings with 20x15 cm spacing.",
+    "soil_requirement": "Clayey loam with high water holding capacity and slightly acidic pH (5.5-6.5)."
+  },
+  "maize": {
+    "season": "Kharif / Rabi",
+    "planting_tips": "Sow at 60x20 cm spacing at 4-5 cm depth. Avoid waterlogging at flowering and grain-filling stages.",
+    "soil_requirement": "Well-drained fertile loamy soils rich in organic matter (pH 5.8-7.2)."
+  },
+  "chickpea": {
+    "season": "Rabi (Winter)",
+    "planting_tips": "Treat seeds with Rhizobium culture. Irrigate once at pre-flowering and once at pod development.",
+    "soil_requirement": "Deep sandy loam to clay loam; sensitive to excessive soil salinity."
+  },
+  "kidneybeans": {
+    "season": "Kharif / Late Summer",
+    "planting_tips": "Requires cool climate and moderate humidity. Provide support stakes for pole varieties.",
+    "soil_requirement": "Light, well-aerated loam with neutral pH (6.0-6.8)."
+  },
+  "pigeonpeas": {
+    "season": "Kharif",
+    "planting_tips": "Intercrop with sorghum or pearl millet for enhanced pest buffer and nitrogen fixation.",
+    "soil_requirement": "Deep well-drained loams; tolerates moderate drought."
+  },
+  "mothbeans": {
+    "season": "Kharif (Arid)",
+    "planting_tips": "Extremely drought hardy. Ideal for arid soil conservation and mixed cropping.",
+    "soil_requirement": "Sandy loam with good drainage."
+  },
+  "mungbean": {
+    "season": "Zaid (Summer) / Kharif",
+    "planting_tips": "Short duration (60-65 days). Harvest pods in morning hours to prevent shattering.",
+    "soil_requirement": "Fertile loam with pH 6.2-7.2."
+  },
+  "blackgram": {
+    "season": "Kharif / Summer",
+    "planting_tips": "Incorporate phosphorus solubilizing biofertilizers for robust nodule formation.",
+    "soil_requirement": "Rich, heavy loam soils."
+  },
+  "lentil": {
+    "season": "Rabi",
+    "planting_tips": "Sow immediately after paddy harvest in relay cropping (Utera system).",
+    "soil_requirement": "Clay loam to sandy loam."
+  },
+  "pomegranate": {
+    "season": "Perennial / All-year",
+    "planting_tips": "Prune old wood to stimulate flower bud initiation. Monitor for bacterial blight during monsoon.",
+    "soil_requirement": "Deep loamy or alluvial soil with pH up to 7.5."
+  },
+  "banana": {
+    "season": "Tropical / Perennial",
+    "planting_tips": "Apply heavy potash and compost. Desucker regularly leaving one follower sucker.",
+    "soil_requirement": "Deep, rich, well-drained loamy soil with pH 6.0-7.5."
+  },
+  "mango": {
+    "season": "Perennial (Spring bloom)",
+    "planting_tips": "Protect young panicles from powdery mildew and hoppers. Avoid irrigation during flower induction.",
+    "soil_requirement": "Well-drained alluvial, red or lateritic soils."
+  },
+  "grapes": {
+    "season": "Perennial (Pruning in Oct/Apr)",
+    "planting_tips": "Train on bower/Y-trellis system. Maintain canopy aeration to prevent downy mildew.",
+    "soil_requirement": "Sandy loam with excellent subterranean drainage."
+  },
+  "watermelon": {
+    "season": "Zaid (Summer)",
+    "planting_tips": "Use silver-black plastic mulch for weed control and soil moisture retention.",
+    "soil_requirement": "Sandy riverbed soils with high temperature."
+  },
+  "muskmelon": {
+    "season": "Zaid (Summer)",
+    "planting_tips": "Avoid overhead watering during fruit maturity to prevent netting crack and rot.",
+    "soil_requirement": "Well-drained sandy loam."
+  },
+  "apple": {
+    "season": "Temperate / Perennial",
+    "planting_tips": "Requires 800-1200 chilling hours below 7\u00b0C. Prune during dormant winter period.",
+    "soil_requirement": "Deep, well-drained loamy soils rich in organic matter."
+  },
+  "orange": {
+    "season": "Subtropical / Perennial",
+    "planting_tips": "Regulate Bahar treatment (irrigation withdrawal) to synchronize heavy flowering.",
+    "soil_requirement": "Light, medium loam with pH 6.0-7.5; zero water stagnation."
+  },
+  "papaya": {
+    "season": "Perennial",
+    "planting_tips": "Maintain 1 male plant for every 10 female plants (or plant gynodioecious varieties).",
+    "soil_requirement": "Rich, fertile soil with rapid internal drainage; susceptible to foot rot."
+  },
+  "coconut": {
+    "season": "Perennial Coastal",
+    "planting_tips": "Mulch palm basins with coconut husks. Apply regular boron and magnesium supplements.",
+    "soil_requirement": "Sandy loam or alluvial coastal belts."
+  },
+  "cotton": {
+    "season": "Kharif",
+    "planting_tips": "Nip terminal shoots at 90 days to divert energy to boll formation. Practice refugia planting.",
+    "soil_requirement": "Deep black cotton soils (vertisols) with high clay content."
+  },
+  "jute": {
+    "season": "Kharif (Humid)",
+    "planting_tips": "Harvest at small pod stage (120-135 days) for best fibre fineness and tensile strength.",
+    "soil_requirement": "Alluvial delta soils with high water availability."
+  },
+  "coffee": {
+    "season": "Perennial Plantation",
+    "planting_tips": "Cultivate under two-tier shade trees. Regulate blossom showers for synchronous berry set.",
+    "soil_requirement": "Humus-rich acidic forest loam (pH 5.5-6.5)."
+  }
+}

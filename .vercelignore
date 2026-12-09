@@ -1,0 +1,26 @@
+# Tests, training, notebooks, and docs (not needed in serverless runtime)
+tests/
+training/
+notebooks/
+docs/
+**/*.test.py
+**/test_*.py
+run_tests.py
+
+# Raw datasets, CSVs, and local SQLite DB (keep data/processed/mandi_directory.json)
+data/download_and_prep_data.py
+data/*.db
+data/raw/
+data/processed/*.csv
+data/processed/kcc_faq_cleaned.json
+
+# Local Docker, env, and caches
+.env
+.env.local
+Dockerfile
+docker-compose.yml
+requirements.txt
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+*.pyc

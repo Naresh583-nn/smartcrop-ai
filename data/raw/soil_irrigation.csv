@@ -1,0 +1,1501 @@
+Crop,Kc_Factor,Temperature,Humidity,Soil_Moisture,Weather,ET0_mm,ETc_mm,Action,Duration_Minutes
+Maize,0.85,38.7,59.9,19.2,Sunny,0.23,1.5,Irrigate now,58
+Wheat,0.8,18.8,86.3,60.9,Cloudy,0.19,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,25.0,81.6,64.3,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,19.8,39.0,15.6,Cloudy,0.4,1.5,Irrigate now,66
+Maize,0.85,27.3,56.2,45.8,Cloudy,0.32,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,30.1,40.6,15.6,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,21.1,38.1,72.0,Cloudy,0.4,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,30.3,66.9,48.6,Sunny,0.27,1.5,Irrigate now,20
+Onion,0.7,20.0,52.1,37.9,Rainy,0.34,1.5,Wait - Adequate Moisture,0
+Rice,1.15,35.6,87.3,15.0,Sunny,0.16,1.5,Irrigate now,93
+Tomato,0.85,24.5,25.4,78.4,Cloudy,0.46,1.5,Wait - Adequate Moisture,0
+Onion,0.7,18.9,40.6,23.4,Rainy,0.39,1.5,Wait - Adequate Moisture,0
+Onion,0.7,31.5,29.8,22.3,Hot & Dry,0.42,1.5,Irrigate now,50
+Cotton,0.9,24.7,50.3,79.5,Cloudy,0.35,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,22.9,61.0,19.5,Cloudy,0.3,1.5,Irrigate now,82
+Cotton,0.9,41.4,44.1,53.2,Cloudy,0.22,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,35.4,79.9,34.6,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Onion,0.7,40.3,75.2,54.7,Hot & Dry,0.16,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,31.1,64.5,16.4,Sunny,0.27,1.5,Irrigate now,65
+Onion,0.7,37.6,65.8,66.0,Cloudy,0.22,1.5,Wait - Adequate Moisture,0
+Rice,1.15,41.5,77.2,16.3,Rainy,0.14,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,39.3,67.1,47.6,Cloudy,0.2,1.5,Wait - Adequate Moisture,0
+Maize,0.85,37.3,71.8,32.8,Hot & Dry,0.2,1.5,Irrigate now,24
+Cotton,0.9,36.8,43.1,35.6,Cloudy,0.31,1.5,Irrigate now,20
+Sugarcane,1.05,39.2,85.1,63.4,Sunny,0.14,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,25.0,44.8,35.6,Rainy,0.37,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,36.1,43.6,34.0,Rainy,0.32,1.5,Wait - Adequate Moisture,0
+Rice,1.15,23.0,28.8,40.5,Sunny,0.45,1.5,Irrigate now,29
+Cotton,0.9,26.2,59.4,74.5,Rainy,0.31,1.5,Wait - Adequate Moisture,0
+Maize,0.85,23.0,87.7,63.6,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,21.0,50.6,42.1,Hot & Dry,0.35,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,30.2,84.8,19.4,Sunny,0.19,1.5,Irrigate now,57
+Sugarcane,1.05,35.4,28.7,61.7,Hot & Dry,0.38,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,20.3,76.6,82.0,Sunny,0.23,1.5,Wait - Adequate Moisture,0
+Maize,0.85,34.0,25.0,57.8,Sunny,0.41,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,36.5,80.3,28.1,Sunny,0.18,1.5,Irrigate now,35
+Tomato,0.85,18.2,26.3,74.8,Rainy,0.44,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,26.7,76.2,63.9,Sunny,0.24,1.5,Wait - Adequate Moisture,0
+Onion,0.7,27.3,62.9,50.7,Cloudy,0.29,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,43.8,42.8,66.6,Rainy,0.14,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,29.3,46.4,75.2,Sunny,0.36,1.5,Wait - Adequate Moisture,0
+Rice,1.15,19.2,48.3,83.9,Sunny,0.35,1.5,Wait - Adequate Moisture,0
+Onion,0.7,30.8,40.1,35.4,Cloudy,0.38,1.5,Irrigate now,20
+Maize,0.85,19.9,50.2,50.6,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Maize,0.85,26.3,30.3,54.9,Rainy,0.44,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,24.2,50.9,45.7,Cloudy,0.35,1.5,Irrigate now,20
+Sugarcane,1.05,34.3,36.8,43.9,Sunny,0.36,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,43.1,29.5,28.0,Cloudy,0.19,1.5,Irrigate now,36
+Wheat,0.8,28.7,79.3,36.4,Cloudy,0.22,1.5,Irrigate now,20
+Rice,1.15,24.4,33.1,81.5,Sunny,0.43,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,24.4,73.9,20.4,Cloudy,0.25,1.5,Irrigate now,80
+Onion,0.7,37.0,40.4,68.4,Cloudy,0.32,1.5,Wait - Adequate Moisture,0
+Onion,0.7,31.5,26.7,76.0,Rainy,0.43,1.5,Wait - Adequate Moisture,0
+Potato,0.75,40.9,33.9,31.6,Cloudy,0.26,1.5,Irrigate now,52
+Onion,0.7,26.0,78.3,47.7,Hot & Dry,0.23,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,31.4,76.5,34.5,Hot & Dry,0.22,1.5,Irrigate now,20
+Onion,0.7,24.1,76.3,37.4,Cloudy,0.24,1.5,Irrigate now,20
+Rice,1.15,28.5,35.5,40.5,Sunny,0.41,1.5,Irrigate now,29
+Cotton,0.9,38.9,54.8,49.4,Cloudy,0.24,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,22.6,25.9,18.0,Cloudy,0.46,1.5,Irrigate now,60
+Potato,0.75,28.6,89.4,34.3,Cloudy,0.18,1.5,Irrigate now,45
+Onion,0.7,38.5,41.1,29.7,Cloudy,0.29,1.5,Irrigate now,31
+Sugarcane,1.05,18.1,34.2,16.2,Cloudy,0.41,1.5,Irrigate now,65
+Onion,0.7,31.7,45.3,63.0,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Potato,0.75,39.4,69.1,26.4,Sunny,0.19,1.5,Irrigate now,65
+Onion,0.7,24.0,88.7,21.1,Cloudy,0.18,1.5,Irrigate now,53
+Tomato,0.85,25.2,40.0,48.9,Cloudy,0.4,1.5,Irrigate now,20
+Rice,1.15,19.1,60.6,46.6,Cloudy,0.3,1.5,Irrigate now,20
+Cotton,0.9,31.5,82.0,84.1,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,32.3,51.6,15.0,Rainy,0.32,1.5,Wait - Adequate Moisture,0
+Maize,0.85,36.5,73.7,30.5,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Rice,1.15,42.1,79.6,46.2,Hot & Dry,0.12,1.5,Irrigate now,20
+Potato,0.75,43.4,72.3,67.0,Sunny,0.1,1.5,Wait - Adequate Moisture,0
+Maize,0.85,31.1,26.3,35.3,Sunny,0.43,1.5,Irrigate now,20
+Potato,0.75,24.1,43.5,42.8,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,19.7,30.3,38.7,Rainy,0.43,1.5,Wait - Adequate Moisture,0
+Maize,0.85,18.5,87.8,80.8,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Maize,0.85,24.8,83.8,22.3,Sunny,0.2,1.5,Irrigate now,50
+Wheat,0.8,33.9,84.2,77.7,Cloudy,0.18,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,38.1,81.9,76.4,Sunny,0.16,1.5,Wait - Adequate Moisture,0
+Maize,0.85,43.3,49.1,64.6,Sunny,0.15,1.5,Wait - Adequate Moisture,0
+Rice,1.15,35.9,78.7,40.3,Hot & Dry,0.19,1.5,Irrigate now,30
+Sugarcane,1.05,41.6,34.9,36.1,Hot & Dry,0.24,1.5,Irrigate now,20
+Onion,0.7,24.2,44.3,74.0,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Onion,0.7,23.7,85.9,19.9,Sunny,0.19,1.5,Irrigate now,56
+Sugarcane,1.05,42.5,30.3,72.7,Cloudy,0.22,1.5,Wait - Adequate Moisture,0
+Rice,1.15,19.9,47.8,38.1,Cloudy,0.36,1.5,Irrigate now,35
+Cotton,0.9,43.4,46.4,26.9,Cloudy,0.15,1.5,Irrigate now,38
+Cotton,0.9,22.5,51.2,64.7,Hot & Dry,0.35,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,34.4,71.8,40.4,Hot & Dry,0.23,1.5,Irrigate now,29
+Wheat,0.8,38.8,52.1,33.4,Hot & Dry,0.25,1.5,Irrigate now,22
+Cotton,0.9,28.1,73.9,36.8,Hot & Dry,0.24,1.5,Irrigate now,20
+Wheat,0.8,25.6,33.4,24.9,Hot & Dry,0.42,1.5,Irrigate now,43
+Wheat,0.8,37.8,58.5,82.9,Hot & Dry,0.25,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,39.6,31.1,19.7,Hot & Dry,0.3,1.5,Irrigate now,56
+Maize,0.85,29.7,85.1,70.8,Cloudy,0.19,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,30.9,54.3,29.9,Cloudy,0.32,1.5,Irrigate now,31
+Cotton,0.9,28.2,46.9,29.7,Hot & Dry,0.36,1.5,Irrigate now,31
+Potato,0.75,33.6,74.3,45.3,Hot & Dry,0.22,1.5,Irrigate now,20
+Wheat,0.8,35.3,81.3,75.4,Hot & Dry,0.19,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,34.2,34.5,65.2,Hot & Dry,0.38,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,22.7,35.5,70.9,Cloudy,0.42,1.5,Wait - Adequate Moisture,0
+Rice,1.15,21.9,34.3,41.5,Cloudy,0.42,1.5,Irrigate now,27
+Sugarcane,1.05,43.6,51.4,22.5,Hot & Dry,0.13,1.5,Irrigate now,49
+Cotton,0.9,20.5,34.3,22.6,Rainy,0.42,1.5,Wait - Adequate Moisture,0
+Potato,0.75,41.6,88.9,72.8,Rainy,0.1,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,43.0,52.4,36.3,Cloudy,0.15,1.5,Irrigate now,40
+Tomato,0.85,19.2,26.6,73.1,Cloudy,0.45,1.5,Wait - Adequate Moisture,0
+Rice,1.15,28.6,43.8,15.4,Sunny,0.37,1.5,Irrigate now,92
+Cotton,0.9,43.1,60.3,61.3,Sunny,0.14,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,28.2,74.5,17.5,Sunny,0.24,1.5,Irrigate now,62
+Cotton,0.9,33.5,48.8,64.0,Rainy,0.33,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,37.9,64.1,27.9,Sunny,0.23,1.5,Irrigate now,36
+Rice,1.15,27.3,43.6,26.4,Sunny,0.38,1.5,Irrigate now,65
+Cotton,0.9,27.3,30.4,22.5,Hot & Dry,0.43,1.5,Irrigate now,49
+Rice,1.15,21.3,47.6,49.7,Sunny,0.36,1.5,Irrigate now,20
+Sugarcane,1.05,40.9,82.8,48.1,Rainy,0.13,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,34.7,28.4,26.4,Cloudy,0.39,1.5,Irrigate now,40
+Onion,0.7,24.5,36.3,67.6,Rainy,0.41,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,42.1,55.8,63.2,Hot & Dry,0.17,1.5,Wait - Adequate Moisture,0
+Rice,1.15,40.1,64.7,22.6,Sunny,0.19,1.5,Irrigate now,74
+Tomato,0.85,28.4,28.3,78.8,Cloudy,0.44,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,32.4,89.1,57.8,Hot & Dry,0.17,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,38.7,77.6,25.7,Hot & Dry,0.17,1.5,Irrigate now,41
+Rice,1.15,43.2,38.9,80.5,Rainy,0.17,1.5,Wait - Adequate Moisture,0
+Maize,0.85,41.7,55.1,59.9,Cloudy,0.19,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,27.1,75.5,61.6,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,19.5,84.9,59.3,Cloudy,0.2,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,42.1,82.6,39.8,Sunny,0.11,1.5,Irrigate now,20
+Cotton,0.9,43.0,45.9,70.4,Rainy,0.17,1.5,Wait - Adequate Moisture,0
+Onion,0.7,35.4,28.0,26.3,Cloudy,0.39,1.5,Irrigate now,40
+Cotton,0.9,38.5,59.3,58.3,Hot & Dry,0.23,1.5,Wait - Adequate Moisture,0
+Onion,0.7,29.3,54.5,26.0,Rainy,0.32,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,40.9,63.6,36.7,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Onion,0.7,21.4,52.6,84.3,Cloudy,0.34,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,34.8,39.4,28.4,Cloudy,0.35,1.5,Irrigate now,34
+Onion,0.7,28.0,85.2,29.0,Sunny,0.19,1.5,Irrigate now,33
+Cotton,0.9,41.3,70.7,74.4,Sunny,0.15,1.5,Wait - Adequate Moisture,0
+Maize,0.85,34.0,33.6,28.0,Sunny,0.38,1.5,Irrigate now,35
+Tomato,0.85,34.2,47.9,26.0,Cloudy,0.32,1.5,Irrigate now,66
+Cotton,0.9,36.6,73.1,84.1,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,30.4,72.2,21.7,Hot & Dry,0.24,1.5,Irrigate now,76
+Cotton,0.9,28.1,83.8,64.2,Rainy,0.2,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,43.0,33.0,51.4,Hot & Dry,0.19,1.5,Wait - Adequate Moisture,0
+Rice,1.15,40.4,73.6,52.7,Rainy,0.16,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,32.2,38.1,34.9,Hot & Dry,0.38,1.5,Irrigate now,43
+Tomato,0.85,29.5,78.9,71.7,Cloudy,0.22,1.5,Wait - Adequate Moisture,0
+Maize,0.85,32.4,62.1,44.1,Hot & Dry,0.28,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,25.3,85.8,79.3,Cloudy,0.19,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,36.3,28.0,17.3,Hot & Dry,0.37,1.5,Irrigate now,62
+Onion,0.7,36.1,68.5,37.7,Sunny,0.23,1.5,Irrigate now,20
+Onion,0.7,40.6,78.2,16.4,Sunny,0.15,1.5,Irrigate now,64
+Onion,0.7,33.5,32.2,48.6,Hot & Dry,0.39,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,30.8,77.2,75.6,Cloudy,0.22,1.5,Wait - Adequate Moisture,0
+Rice,1.15,38.4,62.6,68.6,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Rice,1.15,27.0,25.5,26.5,Cloudy,0.46,1.5,Irrigate now,64
+Cotton,0.9,37.8,51.0,17.3,Rainy,0.27,1.5,Wait - Adequate Moisture,0
+Potato,0.75,38.7,42.9,67.5,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Potato,0.75,31.0,53.3,58.7,Rainy,0.32,1.5,Wait - Adequate Moisture,0
+Maize,0.85,43.7,39.1,38.1,Rainy,0.15,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,31.6,77.4,21.0,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,28.7,75.3,61.1,Cloudy,0.24,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,22.5,35.9,39.2,Rainy,0.41,1.5,Wait - Adequate Moisture,0
+Rice,1.15,32.3,89.0,74.7,Sunny,0.17,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,21.1,27.4,40.3,Cloudy,0.45,1.5,Irrigate now,30
+Maize,0.85,18.5,31.9,56.5,Hot & Dry,0.42,1.5,Wait - Adequate Moisture,0
+Maize,0.85,24.7,29.9,53.6,Hot & Dry,0.44,1.5,Wait - Adequate Moisture,0
+Potato,0.75,35.5,83.5,82.9,Cloudy,0.18,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,38.6,63.1,40.5,Hot & Dry,0.22,1.5,Wait - Adequate Moisture,0
+Potato,0.75,26.8,44.3,65.9,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,27.5,36.1,75.9,Cloudy,0.41,1.5,Wait - Adequate Moisture,0
+Onion,0.7,41.1,86.6,16.1,Hot & Dry,0.12,1.5,Irrigate now,65
+Cotton,0.9,28.9,89.4,60.7,Sunny,0.17,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,20.5,33.7,74.8,Hot & Dry,0.42,1.5,Wait - Adequate Moisture,0
+Onion,0.7,40.7,73.4,32.9,Sunny,0.16,1.5,Irrigate now,23
+Wheat,0.8,37.8,52.3,31.3,Hot & Dry,0.27,1.5,Irrigate now,27
+Rice,1.15,24.5,46.0,37.0,Hot & Dry,0.37,1.5,Irrigate now,38
+Rice,1.15,31.9,57.7,47.3,Sunny,0.3,1.5,Irrigate now,20
+Maize,0.85,35.0,45.4,64.2,Rainy,0.33,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,22.8,47.4,63.0,Cloudy,0.36,1.5,Wait - Adequate Moisture,0
+Rice,1.15,23.5,55.6,43.2,Rainy,0.33,1.5,Wait - Adequate Moisture,0
+Rice,1.15,19.8,60.4,37.2,Cloudy,0.3,1.5,Irrigate now,38
+Sugarcane,1.05,29.1,60.3,50.0,Cloudy,0.3,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,20.3,38.3,43.4,Sunny,0.4,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,37.7,39.4,55.6,Sunny,0.31,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,19.0,53.1,44.8,Cloudy,0.33,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,37.9,68.5,42.1,Hot & Dry,0.21,1.5,Wait - Adequate Moisture,0
+Potato,0.75,33.7,26.0,78.6,Hot & Dry,0.41,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,36.8,89.1,39.7,Cloudy,0.15,1.5,Irrigate now,20
+Sugarcane,1.05,22.8,43.2,56.2,Cloudy,0.38,1.5,Wait - Adequate Moisture,0
+Potato,0.75,41.9,59.5,16.8,Cloudy,0.17,1.5,Irrigate now,88
+Sugarcane,1.05,27.0,33.8,32.3,Sunny,0.42,1.5,Irrigate now,25
+Maize,0.85,43.7,75.5,61.2,Rainy,0.09,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,18.4,72.0,57.0,Cloudy,0.25,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,28.1,34.9,41.9,Hot & Dry,0.41,1.5,Irrigate now,26
+Tomato,0.85,23.6,68.6,37.7,Rainy,0.27,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,37.9,28.4,77.9,Cloudy,0.35,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,28.6,69.3,20.5,Rainy,0.26,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,34.7,43.6,71.9,Rainy,0.33,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,37.3,87.2,26.8,Hot & Dry,0.15,1.5,Irrigate now,38
+Maize,0.85,36.6,57.8,67.8,Rainy,0.26,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,25.2,58.7,31.4,Hot & Dry,0.31,1.5,Irrigate now,52
+Rice,1.15,32.2,25.1,35.2,Rainy,0.43,1.5,Wait - Adequate Moisture,0
+Potato,0.75,33.8,26.8,69.2,Rainy,0.41,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,43.6,75.5,33.3,Sunny,0.09,1.5,Irrigate now,22
+Tomato,0.85,21.2,87.8,60.0,Sunny,0.18,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,35.9,45.8,50.9,Rainy,0.31,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,27.0,38.7,79.5,Sunny,0.4,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,29.2,25.3,43.6,Rainy,0.45,1.5,Wait - Adequate Moisture,0
+Rice,1.15,31.0,62.0,68.2,Hot & Dry,0.29,1.5,Wait - Adequate Moisture,0
+Maize,0.85,35.3,41.1,61.6,Rainy,0.34,1.5,Wait - Adequate Moisture,0
+Maize,0.85,38.9,36.5,52.1,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,37.9,86.4,60.7,Sunny,0.15,1.5,Wait - Adequate Moisture,0
+Maize,0.85,19.4,41.6,64.0,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,23.1,78.9,36.6,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Onion,0.7,20.8,66.2,56.1,Hot & Dry,0.28,1.5,Wait - Adequate Moisture,0
+Onion,0.7,40.4,81.3,19.4,Cloudy,0.14,1.5,Irrigate now,57
+Wheat,0.8,22.0,36.8,22.8,Hot & Dry,0.41,1.5,Irrigate now,48
+Rice,1.15,35.8,84.9,63.1,Sunny,0.17,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,18.1,81.4,59.8,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,27.5,80.2,72.6,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,34.4,54.0,27.1,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,38.5,77.6,54.9,Sunny,0.17,1.5,Wait - Adequate Moisture,0
+Rice,1.15,23.1,75.4,29.6,Hot & Dry,0.24,1.5,Irrigate now,56
+Wheat,0.8,32.6,72.3,82.1,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Rice,1.15,33.9,30.9,74.5,Hot & Dry,0.39,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,24.9,86.4,77.6,Hot & Dry,0.19,1.5,Wait - Adequate Moisture,0
+Potato,0.75,42.0,55.8,53.3,Sunny,0.18,1.5,Wait - Adequate Moisture,0
+Maize,0.85,32.2,26.0,46.8,Rainy,0.43,1.5,Wait - Adequate Moisture,0
+Rice,1.15,34.3,72.9,20.1,Sunny,0.22,1.5,Irrigate now,80
+Tomato,0.85,29.9,89.5,64.7,Sunny,0.17,1.5,Wait - Adequate Moisture,0
+Rice,1.15,32.5,26.1,74.0,Cloudy,0.43,1.5,Wait - Adequate Moisture,0
+Rice,1.15,31.5,30.6,53.7,Rainy,0.41,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,31.5,70.5,44.6,Hot & Dry,0.25,1.5,Irrigate now,20
+Rice,1.15,30.0,70.8,44.8,Hot & Dry,0.25,1.5,Irrigate now,20
+Cotton,0.9,40.6,62.3,48.7,Hot & Dry,0.19,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,39.7,71.7,44.6,Hot & Dry,0.18,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,18.0,34.6,43.0,Cloudy,0.41,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,26.4,33.0,29.2,Rainy,0.43,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,37.6,57.2,33.5,Sunny,0.25,1.5,Irrigate now,22
+Tomato,0.85,27.2,37.1,34.4,Hot & Dry,0.41,1.5,Irrigate now,44
+Potato,0.75,39.7,71.9,44.2,Hot & Dry,0.18,1.5,Irrigate now,20
+Cotton,0.9,20.2,39.3,72.6,Hot & Dry,0.4,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,31.7,55.6,63.3,Hot & Dry,0.31,1.5,Wait - Adequate Moisture,0
+Potato,0.75,18.9,83.3,17.9,Hot & Dry,0.2,1.5,Irrigate now,86
+Tomato,0.85,39.5,54.9,47.0,Cloudy,0.23,1.5,Irrigate now,20
+Cotton,0.9,24.3,78.9,66.3,Sunny,0.23,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,31.4,79.0,44.0,Sunny,0.21,1.5,Wait - Adequate Moisture,0
+Maize,0.85,40.5,82.4,60.9,Sunny,0.13,1.5,Wait - Adequate Moisture,0
+Onion,0.7,35.7,73.7,21.2,Cloudy,0.21,1.5,Irrigate now,52
+Onion,0.7,18.4,34.5,56.9,Rainy,0.41,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,21.9,32.5,48.9,Cloudy,0.43,1.5,Irrigate now,20
+Sugarcane,1.05,24.7,42.9,15.1,Sunny,0.38,1.5,Irrigate now,68
+Sugarcane,1.05,33.6,32.8,82.9,Cloudy,0.39,1.5,Wait - Adequate Moisture,0
+Maize,0.85,28.2,47.7,42.1,Hot & Dry,0.36,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,30.4,81.9,70.1,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Onion,0.7,38.4,57.3,58.6,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,37.2,69.4,26.3,Cloudy,0.21,1.5,Irrigate now,40
+Onion,0.7,33.5,67.4,77.9,Hot & Dry,0.25,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,40.5,25.8,24.0,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,40.5,69.9,31.1,Rainy,0.17,1.5,Wait - Adequate Moisture,0
+Onion,0.7,37.4,40.5,26.5,Hot & Dry,0.31,1.5,Irrigate now,39
+Maize,0.85,32.3,77.8,35.3,Hot & Dry,0.21,1.5,Irrigate now,20
+Cotton,0.9,35.2,64.5,81.4,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,39.6,41.7,15.9,Sunny,0.27,1.5,Irrigate now,66
+Sugarcane,1.05,23.1,61.3,57.3,Cloudy,0.3,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,25.7,43.9,45.4,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,27.1,67.1,57.2,Rainy,0.27,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,42.6,71.3,33.3,Rainy,0.13,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,35.3,62.0,47.2,Rainy,0.26,1.5,Wait - Adequate Moisture,0
+Rice,1.15,29.3,74.9,68.6,Cloudy,0.24,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,27.2,30.8,15.3,Rainy,0.43,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,25.6,58.2,68.1,Rainy,0.32,1.5,Wait - Adequate Moisture,0
+Maize,0.85,37.6,57.5,56.1,Hot & Dry,0.25,1.5,Wait - Adequate Moisture,0
+Rice,1.15,32.8,81.5,48.8,Hot & Dry,0.2,1.5,Irrigate now,20
+Maize,0.85,35.1,78.3,22.9,Hot & Dry,0.2,1.5,Irrigate now,48
+Cotton,0.9,31.1,75.2,61.3,Rainy,0.23,1.5,Wait - Adequate Moisture,0
+Maize,0.85,41.6,83.0,45.6,Sunny,0.12,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,29.1,44.2,15.3,Sunny,0.37,1.5,Irrigate now,67
+Onion,0.7,29.1,56.8,44.5,Cloudy,0.31,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,30.8,84.1,41.3,Hot & Dry,0.19,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,39.7,38.8,63.1,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,20.3,40.5,46.4,Cloudy,0.39,1.5,Wait - Adequate Moisture,0
+Rice,1.15,25.8,85.9,65.6,Cloudy,0.19,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,27.2,82.8,57.0,Sunny,0.21,1.5,Wait - Adequate Moisture,0
+Potato,0.75,21.1,57.2,24.2,Hot & Dry,0.32,1.5,Irrigate now,70
+Rice,1.15,35.1,72.4,46.8,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,34.3,45.3,29.2,Hot & Dry,0.33,1.5,Irrigate now,33
+Potato,0.75,39.0,41.4,69.3,Hot & Dry,0.28,1.5,Wait - Adequate Moisture,0
+Rice,1.15,38.0,39.3,43.7,Cloudy,0.31,1.5,Irrigate now,21
+Tomato,0.85,18.3,47.1,44.9,Rainy,0.36,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,43.4,40.8,29.5,Hot & Dry,0.16,1.5,Irrigate now,32
+Maize,0.85,30.1,47.9,63.8,Cloudy,0.35,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,37.0,41.1,70.6,Cloudy,0.32,1.5,Wait - Adequate Moisture,0
+Onion,0.7,31.7,49.3,29.6,Sunny,0.33,1.5,Irrigate now,32
+Wheat,0.8,23.7,68.8,71.4,Cloudy,0.27,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,31.7,38.0,58.0,Hot & Dry,0.38,1.5,Wait - Adequate Moisture,0
+Rice,1.15,31.8,55.2,63.6,Sunny,0.31,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,42.1,65.4,63.6,Sunny,0.15,1.5,Wait - Adequate Moisture,0
+Maize,0.85,28.4,33.6,83.9,Sunny,0.42,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,28.9,71.6,76.7,Cloudy,0.25,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,42.4,28.4,78.9,Sunny,0.23,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,35.6,53.0,79.5,Sunny,0.29,1.5,Wait - Adequate Moisture,0
+Rice,1.15,34.7,60.9,28.6,Sunny,0.27,1.5,Irrigate now,59
+Potato,0.75,32.5,56.6,80.3,Cloudy,0.3,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,33.1,75.6,37.8,Hot & Dry,0.22,1.5,Irrigate now,20
+Wheat,0.8,37.3,48.5,78.6,Sunny,0.29,1.5,Wait - Adequate Moisture,0
+Onion,0.7,21.9,27.3,60.1,Sunny,0.45,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,34.5,31.6,18.2,Sunny,0.38,1.5,Irrigate now,60
+Tomato,0.85,33.0,56.4,16.1,Hot & Dry,0.3,1.5,Irrigate now,90
+Onion,0.7,28.5,64.7,19.7,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Rice,1.15,31.2,38.5,63.5,Hot & Dry,0.38,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,22.2,29.4,42.5,Rainy,0.44,1.5,Wait - Adequate Moisture,0
+Onion,0.7,32.0,86.3,83.0,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,20.6,51.5,57.5,Rainy,0.34,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,26.0,71.0,18.4,Hot & Dry,0.26,1.5,Irrigate now,60
+Tomato,0.85,31.8,86.0,38.1,Sunny,0.18,1.5,Irrigate now,35
+Rice,1.15,41.8,59.4,74.9,Hot & Dry,0.17,1.5,Wait - Adequate Moisture,0
+Rice,1.15,36.2,35.4,59.9,Cloudy,0.35,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,18.1,61.1,64.7,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,38.9,56.6,43.4,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Onion,0.7,28.4,42.9,26.7,Hot & Dry,0.38,1.5,Irrigate now,39
+Tomato,0.85,19.2,59.0,47.2,Cloudy,0.31,1.5,Irrigate now,20
+Cotton,0.9,30.0,27.4,75.9,Sunny,0.44,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,40.5,57.3,17.9,Cloudy,0.21,1.5,Irrigate now,86
+Potato,0.75,23.0,76.1,32.7,Sunny,0.24,1.5,Irrigate now,49
+Potato,0.75,26.2,73.5,68.5,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Onion,0.7,30.7,47.3,61.5,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,24.5,45.2,35.4,Cloudy,0.37,1.5,Irrigate now,42
+Potato,0.75,39.7,61.7,54.6,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Rice,1.15,34.9,64.8,38.0,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,19.2,61.7,57.5,Hot & Dry,0.3,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,34.8,74.9,53.8,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Maize,0.85,29.5,69.8,84.9,Cloudy,0.26,1.5,Wait - Adequate Moisture,0
+Maize,0.85,26.3,86.7,21.6,Sunny,0.19,1.5,Irrigate now,52
+Onion,0.7,43.8,36.1,23.8,Cloudy,0.15,1.5,Irrigate now,46
+Rice,1.15,31.3,88.1,70.3,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Maize,0.85,18.5,71.2,58.2,Sunny,0.25,1.5,Wait - Adequate Moisture,0
+Rice,1.15,22.8,67.6,36.4,Rainy,0.27,1.5,Wait - Adequate Moisture,0
+Maize,0.85,37.3,79.7,30.3,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Maize,0.85,26.6,72.9,56.4,Cloudy,0.25,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,42.7,39.1,64.4,Sunny,0.19,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,36.1,84.5,67.7,Cloudy,0.17,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,27.1,70.2,70.3,Cloudy,0.26,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,27.2,58.3,79.5,Cloudy,0.31,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,28.8,47.2,69.7,Rainy,0.36,1.5,Wait - Adequate Moisture,0
+Onion,0.7,20.8,56.0,64.6,Sunny,0.32,1.5,Wait - Adequate Moisture,0
+Rice,1.15,31.8,56.0,24.4,Rainy,0.31,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,37.6,86.4,36.0,Rainy,0.15,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,27.5,52.7,57.3,Rainy,0.34,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,39.0,54.8,28.4,Hot & Dry,0.24,1.5,Irrigate now,35
+Maize,0.85,42.2,50.6,19.4,Hot & Dry,0.18,1.5,Irrigate now,57
+Rice,1.15,38.3,25.0,79.5,Hot & Dry,0.35,1.5,Wait - Adequate Moisture,0
+Rice,1.15,18.2,34.7,70.1,Sunny,0.41,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,22.0,43.8,68.5,Sunny,0.38,1.5,Wait - Adequate Moisture,0
+Maize,0.85,33.8,44.4,29.5,Cloudy,0.34,1.5,Irrigate now,32
+Cotton,0.9,18.1,58.5,31.8,Rainy,0.31,1.5,Wait - Adequate Moisture,0
+Potato,0.75,38.6,42.7,19.9,Cloudy,0.29,1.5,Irrigate now,81
+Rice,1.15,30.5,50.5,27.8,Cloudy,0.34,1.5,Irrigate now,61
+Tomato,0.85,19.3,44.0,68.5,Rainy,0.37,1.5,Wait - Adequate Moisture,0
+Onion,0.7,41.1,46.2,65.1,Cloudy,0.22,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,30.4,83.6,39.8,Sunny,0.2,1.5,Irrigate now,20
+Tomato,0.85,36.8,77.4,57.8,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Onion,0.7,34.4,31.0,82.4,Rainy,0.39,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,28.2,38.0,48.1,Sunny,0.4,1.5,Wait - Adequate Moisture,0
+Potato,0.75,18.6,56.5,68.5,Cloudy,0.32,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,27.4,56.8,64.2,Cloudy,0.32,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,27.6,86.6,20.7,Cloudy,0.19,1.5,Irrigate now,79
+Maize,0.85,26.1,44.5,82.1,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,37.6,46.1,36.6,Cloudy,0.29,1.5,Irrigate now,20
+Sugarcane,1.05,30.2,26.1,23.7,Sunny,0.44,1.5,Irrigate now,46
+Wheat,0.8,27.2,74.3,22.1,Hot & Dry,0.24,1.5,Irrigate now,50
+Maize,0.85,22.7,84.8,82.4,Cloudy,0.2,1.5,Wait - Adequate Moisture,0
+Rice,1.15,41.4,66.2,77.4,Rainy,0.17,1.5,Wait - Adequate Moisture,0
+Rice,1.15,23.7,64.4,23.5,Rainy,0.29,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,35.9,43.9,27.7,Hot & Dry,0.32,1.5,Irrigate now,36
+Potato,0.75,34.2,64.9,20.1,Hot & Dry,0.26,1.5,Irrigate now,80
+Wheat,0.8,22.7,41.8,32.2,Hot & Dry,0.39,1.5,Irrigate now,25
+Tomato,0.85,28.6,72.1,52.1,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,20.7,68.4,60.8,Sunny,0.27,1.5,Wait - Adequate Moisture,0
+Potato,0.75,18.9,70.7,61.6,Hot & Dry,0.26,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,36.0,36.6,80.7,Hot & Dry,0.35,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,36.1,73.9,31.1,Hot & Dry,0.21,1.5,Irrigate now,28
+Onion,0.7,39.2,77.3,33.1,Sunny,0.17,1.5,Irrigate now,23
+Onion,0.7,24.9,84.1,26.8,Sunny,0.2,1.5,Irrigate now,39
+Rice,1.15,40.5,74.9,26.2,Sunny,0.16,1.5,Irrigate now,65
+Wheat,0.8,18.5,29.8,84.7,Hot & Dry,0.43,1.5,Wait - Adequate Moisture,0
+Onion,0.7,40.8,55.6,72.4,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,34.4,43.5,22.7,Rainy,0.34,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,27.8,41.3,34.2,Rainy,0.39,1.5,Wait - Adequate Moisture,0
+Maize,0.85,27.9,36.3,49.1,Hot & Dry,0.41,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,40.4,33.0,32.4,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,42.0,25.9,17.5,Hot & Dry,0.25,1.5,Irrigate now,62
+Wheat,0.8,35.8,73.8,82.5,Sunny,0.21,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,36.2,69.8,31.1,Hot & Dry,0.22,1.5,Irrigate now,28
+Maize,0.85,23.8,68.4,31.6,Rainy,0.27,1.5,Wait - Adequate Moisture,0
+Rice,1.15,33.1,27.5,19.5,Hot & Dry,0.41,1.5,Irrigate now,82
+Onion,0.7,25.4,29.9,43.3,Cloudy,0.44,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,36.5,61.6,39.3,Cloudy,0.25,1.5,Irrigate now,20
+Onion,0.7,28.8,67.9,75.0,Hot & Dry,0.27,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,40.0,54.4,62.6,Hot & Dry,0.22,1.5,Wait - Adequate Moisture,0
+Potato,0.75,22.5,65.2,53.5,Sunny,0.29,1.5,Wait - Adequate Moisture,0
+Maize,0.85,19.7,85.9,41.2,Hot & Dry,0.19,1.5,Wait - Adequate Moisture,0
+Onion,0.7,39.1,26.7,15.1,Cloudy,0.33,1.5,Irrigate now,68
+Potato,0.75,38.0,49.9,22.3,Cloudy,0.27,1.5,Irrigate now,75
+Onion,0.7,23.8,45.7,50.2,Rainy,0.37,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,28.2,32.8,64.1,Rainy,0.42,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,25.1,78.4,41.5,Sunny,0.23,1.5,Irrigate now,27
+Cotton,0.9,24.3,69.0,59.1,Hot & Dry,0.27,1.5,Wait - Adequate Moisture,0
+Potato,0.75,41.4,88.9,47.8,Sunny,0.11,1.5,Irrigate now,20
+Wheat,0.8,31.2,68.4,52.9,Hot & Dry,0.26,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,35.2,27.3,51.0,Cloudy,0.39,1.5,Wait - Adequate Moisture,0
+Potato,0.75,42.5,76.3,16.8,Sunny,0.12,1.5,Irrigate now,88
+Potato,0.75,33.2,60.8,50.0,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Rice,1.15,40.2,51.8,62.8,Rainy,0.23,1.5,Wait - Adequate Moisture,0
+Potato,0.75,43.1,50.2,20.6,Hot & Dry,0.15,1.5,Irrigate now,79
+Sugarcane,1.05,37.2,27.6,80.4,Sunny,0.36,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,38.6,63.8,72.1,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Onion,0.7,32.0,59.3,43.5,Sunny,0.29,1.5,Wait - Adequate Moisture,0
+Potato,0.75,33.5,64.0,35.5,Sunny,0.26,1.5,Irrigate now,42
+Potato,0.75,18.1,74.2,43.1,Sunny,0.24,1.5,Irrigate now,23
+Sugarcane,1.05,32.3,33.2,75.8,Cloudy,0.4,1.5,Wait - Adequate Moisture,0
+Potato,0.75,42.0,28.8,56.9,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Potato,0.75,22.7,37.3,59.0,Sunny,0.41,1.5,Wait - Adequate Moisture,0
+Rice,1.15,23.3,41.1,27.7,Hot & Dry,0.39,1.5,Irrigate now,61
+Wheat,0.8,36.6,70.4,36.5,Cloudy,0.22,1.5,Irrigate now,20
+Rice,1.15,19.7,61.8,36.8,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Onion,0.7,28.4,73.8,50.3,Sunny,0.24,1.5,Wait - Adequate Moisture,0
+Onion,0.7,42.0,37.6,49.8,Cloudy,0.22,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,21.3,65.8,44.3,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Onion,0.7,37.1,88.8,28.5,Rainy,0.15,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,20.5,84.1,61.5,Cloudy,0.2,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,33.5,27.8,52.7,Rainy,0.41,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,27.3,37.1,80.5,Hot & Dry,0.41,1.5,Wait - Adequate Moisture,0
+Potato,0.75,31.1,51.0,48.4,Sunny,0.33,1.5,Irrigate now,20
+Wheat,0.8,21.8,54.2,72.5,Rainy,0.33,1.5,Wait - Adequate Moisture,0
+Rice,1.15,32.2,70.8,55.3,Sunny,0.24,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,25.1,40.9,53.8,Cloudy,0.39,1.5,Wait - Adequate Moisture,0
+Onion,0.7,29.2,72.7,17.8,Hot & Dry,0.25,1.5,Irrigate now,61
+Wheat,0.8,41.9,89.8,34.6,Hot & Dry,0.1,1.5,Irrigate now,20
+Sugarcane,1.05,18.7,30.3,20.3,Rainy,0.43,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,25.0,32.2,37.7,Rainy,0.43,1.5,Wait - Adequate Moisture,0
+Maize,0.85,27.5,37.7,59.5,Hot & Dry,0.4,1.5,Wait - Adequate Moisture,0
+Onion,0.7,31.4,27.6,58.7,Cloudy,0.43,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,27.6,82.6,79.7,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Potato,0.75,38.0,26.1,60.1,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Potato,0.75,22.6,25.7,62.8,Hot & Dry,0.46,1.5,Wait - Adequate Moisture,0
+Onion,0.7,31.4,70.1,38.3,Hot & Dry,0.25,1.5,Irrigate now,20
+Sugarcane,1.05,43.0,71.9,40.0,Cloudy,0.12,1.5,Wait - Adequate Moisture,0
+Maize,0.85,24.6,50.6,67.8,Sunny,0.35,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,18.1,37.1,67.1,Sunny,0.4,1.5,Wait - Adequate Moisture,0
+Rice,1.15,30.9,70.0,39.3,Cloudy,0.25,1.5,Irrigate now,32
+Onion,0.7,21.4,58.8,43.3,Hot & Dry,0.31,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,33.2,39.2,78.2,Rainy,0.37,1.5,Wait - Adequate Moisture,0
+Maize,0.85,35.0,89.3,65.8,Cloudy,0.16,1.5,Wait - Adequate Moisture,0
+Rice,1.15,27.6,36.5,74.7,Hot & Dry,0.41,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,29.5,50.8,32.3,Sunny,0.34,1.5,Irrigate now,25
+Rice,1.15,27.1,41.3,64.6,Rainy,0.39,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,24.3,39.7,55.1,Sunny,0.4,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,35.7,26.7,44.5,Cloudy,0.39,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,31.9,63.9,73.7,Sunny,0.27,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,40.9,48.4,28.8,Cloudy,0.22,1.5,Irrigate now,59
+Tomato,0.85,25.6,54.4,84.8,Hot & Dry,0.33,1.5,Wait - Adequate Moisture,0
+Potato,0.75,22.6,60.8,52.3,Cloudy,0.3,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,33.6,38.9,61.7,Sunny,0.36,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,33.7,63.2,75.5,Cloudy,0.27,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,33.0,34.2,47.8,Hot & Dry,0.39,1.5,Irrigate now,20
+Sugarcane,1.05,31.9,61.4,43.0,Sunny,0.28,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,29.1,39.7,58.6,Cloudy,0.39,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,31.5,80.1,75.3,Cloudy,0.21,1.5,Wait - Adequate Moisture,0
+Onion,0.7,23.1,52.2,66.6,Sunny,0.34,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,20.8,49.3,59.2,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,43.5,69.1,45.3,Hot & Dry,0.11,1.5,Wait - Adequate Moisture,0
+Rice,1.15,20.7,46.0,67.4,Sunny,0.37,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,33.8,48.2,37.2,Cloudy,0.33,1.5,Irrigate now,20
+Potato,0.75,32.3,35.3,61.8,Sunny,0.39,1.5,Wait - Adequate Moisture,0
+Onion,0.7,26.3,32.5,58.4,Cloudy,0.43,1.5,Wait - Adequate Moisture,0
+Potato,0.75,34.9,82.2,34.2,Hot & Dry,0.18,1.5,Irrigate now,45
+Maize,0.85,40.6,27.2,42.7,Cloudy,0.29,1.5,Wait - Adequate Moisture,0
+Onion,0.7,26.8,69.3,46.4,Sunny,0.27,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,18.7,57.1,68.9,Sunny,0.31,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,25.7,71.2,44.5,Sunny,0.26,1.5,Wait - Adequate Moisture,0
+Rice,1.15,28.1,41.8,63.4,Hot & Dry,0.38,1.5,Wait - Adequate Moisture,0
+Potato,0.75,33.9,56.0,69.3,Hot & Dry,0.29,1.5,Wait - Adequate Moisture,0
+Potato,0.75,29.2,46.6,41.7,Cloudy,0.36,1.5,Irrigate now,26
+Potato,0.75,37.7,82.7,21.0,Hot & Dry,0.16,1.5,Irrigate now,78
+Tomato,0.85,43.5,50.9,84.2,Rainy,0.14,1.5,Wait - Adequate Moisture,0
+Maize,0.85,40.6,86.6,20.8,Cloudy,0.12,1.5,Irrigate now,54
+Potato,0.75,22.7,30.2,55.9,Hot & Dry,0.44,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,42.8,76.9,84.6,Hot & Dry,0.11,1.5,Wait - Adequate Moisture,0
+Potato,0.75,41.4,86.3,22.8,Hot & Dry,0.11,1.5,Irrigate now,73
+Sugarcane,1.05,40.4,87.4,61.8,Hot & Dry,0.12,1.5,Wait - Adequate Moisture,0
+Rice,1.15,41.1,79.2,59.2,Cloudy,0.14,1.5,Wait - Adequate Moisture,0
+Maize,0.85,22.2,34.6,60.4,Rainy,0.42,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,19.7,51.0,84.1,Sunny,0.34,1.5,Wait - Adequate Moisture,0
+Onion,0.7,42.3,55.6,18.2,Hot & Dry,0.17,1.5,Irrigate now,60
+Wheat,0.8,26.2,70.5,52.0,Rainy,0.26,1.5,Wait - Adequate Moisture,0
+Rice,1.15,20.7,58.1,26.0,Rainy,0.31,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,28.7,61.4,35.8,Hot & Dry,0.3,1.5,Irrigate now,20
+Potato,0.75,22.2,68.6,30.1,Cloudy,0.27,1.5,Irrigate now,55
+Sugarcane,1.05,35.5,48.3,37.0,Sunny,0.31,1.5,Irrigate now,20
+Sugarcane,1.05,27.1,86.5,73.9,Sunny,0.19,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,33.1,71.4,19.9,Hot & Dry,0.24,1.5,Irrigate now,81
+Onion,0.7,19.3,38.1,28.9,Hot & Dry,0.4,1.5,Irrigate now,33
+Onion,0.7,35.1,74.6,80.0,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Rice,1.15,28.5,64.1,42.1,Hot & Dry,0.29,1.5,Irrigate now,25
+Rice,1.15,23.9,50.4,57.2,Cloudy,0.35,1.5,Wait - Adequate Moisture,0
+Maize,0.85,18.6,58.3,34.2,Rainy,0.31,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,18.6,31.3,30.6,Cloudy,0.42,1.5,Irrigate now,29
+Cotton,0.9,26.1,67.9,16.0,Hot & Dry,0.27,1.5,Irrigate now,65
+Sugarcane,1.05,32.7,89.0,25.6,Hot & Dry,0.17,1.5,Irrigate now,42
+Potato,0.75,35.1,52.7,64.5,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Onion,0.7,29.0,32.5,31.8,Cloudy,0.42,1.5,Irrigate now,26
+Sugarcane,1.05,32.9,67.5,32.2,Hot & Dry,0.25,1.5,Irrigate now,25
+Wheat,0.8,41.1,65.5,54.1,Sunny,0.17,1.5,Wait - Adequate Moisture,0
+Onion,0.7,41.0,29.4,19.4,Hot & Dry,0.27,1.5,Irrigate now,57
+Sugarcane,1.05,38.0,47.9,45.4,Sunny,0.28,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,24.1,44.2,78.8,Sunny,0.38,1.5,Wait - Adequate Moisture,0
+Rice,1.15,38.5,27.2,16.5,Hot & Dry,0.34,1.5,Irrigate now,89
+Maize,0.85,36.1,25.1,33.3,Cloudy,0.39,1.5,Irrigate now,22
+Cotton,0.9,20.3,46.7,30.4,Rainy,0.36,1.5,Wait - Adequate Moisture,0
+Onion,0.7,36.4,68.0,32.9,Rainy,0.23,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,41.3,38.9,21.2,Rainy,0.24,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,39.4,32.0,28.4,Sunny,0.31,1.5,Irrigate now,34
+Sugarcane,1.05,22.6,87.5,76.0,Cloudy,0.19,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,39.9,76.3,44.7,Rainy,0.16,1.5,Wait - Adequate Moisture,0
+Maize,0.85,19.8,34.8,64.9,Rainy,0.41,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,28.9,39.9,20.7,Sunny,0.39,1.5,Irrigate now,79
+Sugarcane,1.05,26.3,36.2,74.9,Rainy,0.41,1.5,Wait - Adequate Moisture,0
+Onion,0.7,40.8,44.8,18.4,Sunny,0.23,1.5,Irrigate now,60
+Rice,1.15,33.5,79.7,65.1,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Potato,0.75,40.0,69.6,59.7,Cloudy,0.18,1.5,Wait - Adequate Moisture,0
+Maize,0.85,42.4,41.5,70.7,Sunny,0.2,1.5,Wait - Adequate Moisture,0
+Onion,0.7,27.8,89.6,61.2,Sunny,0.18,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,42.8,54.9,20.1,Rainy,0.16,1.5,Wait - Adequate Moisture,0
+Rice,1.15,25.0,79.2,54.7,Cloudy,0.22,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,19.8,73.9,59.3,Sunny,0.24,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,22.1,56.3,78.1,Hot & Dry,0.32,1.5,Wait - Adequate Moisture,0
+Potato,0.75,43.0,72.7,31.7,Sunny,0.11,1.5,Irrigate now,51
+Rice,1.15,29.2,62.2,63.3,Rainy,0.29,1.5,Wait - Adequate Moisture,0
+Potato,0.75,37.8,56.8,80.0,Sunny,0.25,1.5,Wait - Adequate Moisture,0
+Potato,0.75,29.1,68.8,48.6,Rainy,0.26,1.5,Wait - Adequate Moisture,0
+Onion,0.7,41.5,81.7,71.1,Hot & Dry,0.12,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,41.0,58.3,62.6,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Maize,0.85,29.4,36.0,50.0,Rainy,0.4,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,23.7,31.6,29.1,Cloudy,0.43,1.5,Irrigate now,33
+Tomato,0.85,25.1,45.0,66.9,Rainy,0.37,1.5,Wait - Adequate Moisture,0
+Onion,0.7,23.1,77.4,31.1,Rainy,0.23,1.5,Wait - Adequate Moisture,0
+Maize,0.85,20.9,36.5,82.3,Sunny,0.41,1.5,Wait - Adequate Moisture,0
+Potato,0.75,27.3,35.1,21.7,Hot & Dry,0.41,1.5,Irrigate now,76
+Maize,0.85,22.5,82.2,22.8,Hot & Dry,0.21,1.5,Irrigate now,49
+Sugarcane,1.05,22.1,27.7,55.7,Cloudy,0.45,1.5,Wait - Adequate Moisture,0
+Potato,0.75,33.3,46.2,82.0,Sunny,0.34,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,21.5,39.5,45.4,Sunny,0.4,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,28.8,84.6,83.6,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,22.6,76.5,54.0,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Potato,0.75,29.3,40.9,18.0,Sunny,0.38,1.5,Irrigate now,86
+Onion,0.7,43.0,34.8,26.8,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Rice,1.15,31.4,46.3,68.1,Sunny,0.35,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,18.2,61.1,43.6,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Potato,0.75,28.6,57.6,70.2,Hot & Dry,0.31,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,22.8,48.6,75.3,Sunny,0.36,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,27.2,83.5,77.4,Cloudy,0.2,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,37.6,26.9,22.2,Sunny,0.36,1.5,Irrigate now,50
+Tomato,0.85,21.4,64.4,25.8,Rainy,0.29,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,22.9,30.0,23.0,Cloudy,0.44,1.5,Irrigate now,48
+Cotton,0.9,21.0,31.2,81.0,Cloudy,0.43,1.5,Wait - Adequate Moisture,0
+Maize,0.85,41.9,27.1,58.9,Sunny,0.25,1.5,Wait - Adequate Moisture,0
+Onion,0.7,41.5,45.4,37.6,Hot & Dry,0.22,1.5,Irrigate now,20
+Wheat,0.8,31.1,72.0,31.7,Cloudy,0.24,1.5,Irrigate now,26
+Maize,0.85,28.4,31.4,65.6,Rainy,0.43,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,33.7,29.2,59.1,Hot & Dry,0.4,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,30.8,45.9,49.0,Cloudy,0.35,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,29.0,52.5,43.1,Hot & Dry,0.33,1.5,Irrigate now,23
+Wheat,0.8,25.8,57.4,33.9,Hot & Dry,0.32,1.5,Irrigate now,21
+Tomato,0.85,32.8,75.0,76.7,Hot & Dry,0.22,1.5,Wait - Adequate Moisture,0
+Onion,0.7,32.7,48.5,44.2,Cloudy,0.33,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,29.9,87.9,65.4,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,19.4,27.9,37.0,Rainy,0.44,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,43.8,69.9,82.2,Rainy,0.09,1.5,Wait - Adequate Moisture,0
+Potato,0.75,21.7,35.0,56.7,Hot & Dry,0.42,1.5,Wait - Adequate Moisture,0
+Maize,0.85,27.0,30.2,58.0,Sunny,0.44,1.5,Wait - Adequate Moisture,0
+Maize,0.85,33.9,47.1,59.5,Rainy,0.33,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,41.0,71.6,18.7,Sunny,0.16,1.5,Irrigate now,59
+Maize,0.85,34.6,77.3,61.5,Hot & Dry,0.21,1.5,Wait - Adequate Moisture,0
+Onion,0.7,18.6,53.9,71.8,Hot & Dry,0.33,1.5,Wait - Adequate Moisture,0
+Rice,1.15,38.2,90.0,49.9,Rainy,0.13,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,36.1,58.7,61.9,Cloudy,0.26,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,38.8,54.3,55.0,Cloudy,0.25,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,18.9,33.2,22.6,Cloudy,0.42,1.5,Irrigate now,49
+Tomato,0.85,40.7,88.2,60.0,Rainy,0.12,1.5,Wait - Adequate Moisture,0
+Rice,1.15,36.8,26.5,37.0,Hot & Dry,0.37,1.5,Irrigate now,38
+Tomato,0.85,22.2,47.1,30.0,Hot & Dry,0.36,1.5,Irrigate now,56
+Tomato,0.85,34.2,36.0,33.5,Hot & Dry,0.37,1.5,Irrigate now,47
+Tomato,0.85,21.9,85.0,75.8,Sunny,0.2,1.5,Wait - Adequate Moisture,0
+Onion,0.7,39.7,78.0,77.1,Rainy,0.16,1.5,Wait - Adequate Moisture,0
+Rice,1.15,40.0,46.0,47.3,Hot & Dry,0.25,1.5,Irrigate now,20
+Potato,0.75,33.8,70.9,55.2,Sunny,0.23,1.5,Wait - Adequate Moisture,0
+Potato,0.75,20.3,82.8,35.0,Hot & Dry,0.21,1.5,Irrigate now,43
+Sugarcane,1.05,26.5,41.2,74.5,Hot & Dry,0.39,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,25.2,72.3,76.0,Hot & Dry,0.25,1.5,Wait - Adequate Moisture,0
+Potato,0.75,42.2,71.2,79.9,Sunny,0.13,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,36.7,52.4,59.0,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,19.6,32.9,71.1,Hot & Dry,0.42,1.5,Wait - Adequate Moisture,0
+Potato,0.75,24.1,45.5,46.8,Sunny,0.37,1.5,Irrigate now,20
+Onion,0.7,43.4,65.5,80.9,Sunny,0.11,1.5,Wait - Adequate Moisture,0
+Potato,0.75,28.4,41.7,51.6,Hot & Dry,0.38,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,22.7,77.0,57.7,Cloudy,0.23,1.5,Wait - Adequate Moisture,0
+Onion,0.7,20.0,74.9,57.8,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,37.2,89.1,76.5,Sunny,0.14,1.5,Wait - Adequate Moisture,0
+Rice,1.15,18.7,67.9,44.3,Sunny,0.27,1.5,Irrigate now,20
+Sugarcane,1.05,42.4,67.8,78.7,Sunny,0.14,1.5,Wait - Adequate Moisture,0
+Rice,1.15,18.1,83.9,40.5,Rainy,0.2,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,30.2,41.0,22.3,Hot & Dry,0.38,1.5,Irrigate now,50
+Rice,1.15,41.3,35.0,21.7,Cloudy,0.25,1.5,Irrigate now,76
+Onion,0.7,25.6,36.6,26.9,Rainy,0.41,1.5,Wait - Adequate Moisture,0
+Potato,0.75,33.2,59.4,78.3,Hot & Dry,0.28,1.5,Wait - Adequate Moisture,0
+Rice,1.15,22.7,67.2,64.9,Hot & Dry,0.28,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,35.4,63.6,29.8,Sunny,0.25,1.5,Irrigate now,31
+Tomato,0.85,36.0,86.6,78.6,Cloudy,0.16,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,40.8,48.6,16.4,Cloudy,0.22,1.5,Irrigate now,65
+Wheat,0.8,23.8,81.4,41.7,Hot & Dry,0.21,1.5,Wait - Adequate Moisture,0
+Maize,0.85,34.9,64.2,40.4,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Maize,0.85,25.8,38.9,80.3,Hot & Dry,0.4,1.5,Wait - Adequate Moisture,0
+Rice,1.15,18.7,89.0,53.0,Hot & Dry,0.18,1.5,Wait - Adequate Moisture,0
+Onion,0.7,32.4,43.8,62.8,Sunny,0.35,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,24.5,85.0,27.3,Cloudy,0.2,1.5,Irrigate now,37
+Cotton,0.9,26.3,38.8,73.5,Cloudy,0.4,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,38.0,29.2,37.9,Sunny,0.34,1.5,Irrigate now,36
+Rice,1.15,43.7,42.1,54.6,Rainy,0.14,1.5,Wait - Adequate Moisture,0
+Potato,0.75,34.9,82.6,64.1,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Onion,0.7,40.4,54.2,60.4,Cloudy,0.22,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,35.3,58.0,30.3,Hot & Dry,0.27,1.5,Irrigate now,55
+Tomato,0.85,41.4,77.4,37.6,Rainy,0.14,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,37.9,74.6,30.5,Hot & Dry,0.19,1.5,Irrigate now,29
+Onion,0.7,30.8,59.3,23.0,Sunny,0.3,1.5,Irrigate now,48
+Potato,0.75,37.6,57.0,18.6,Sunny,0.25,1.5,Irrigate now,84
+Rice,1.15,34.9,46.2,19.1,Sunny,0.32,1.5,Irrigate now,83
+Maize,0.85,22.5,66.3,62.7,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,32.3,49.4,71.8,Rainy,0.33,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,36.2,79.1,20.0,Cloudy,0.19,1.5,Irrigate now,56
+Wheat,0.8,43.1,65.5,45.3,Hot & Dry,0.12,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,23.8,50.0,16.9,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Potato,0.75,31.1,69.9,52.1,Sunny,0.25,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,19.4,67.1,54.3,Sunny,0.27,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,36.9,83.5,51.4,Rainy,0.17,1.5,Wait - Adequate Moisture,0
+Potato,0.75,31.5,79.2,69.6,Hot & Dry,0.21,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,21.3,26.3,38.2,Sunny,0.45,1.5,Irrigate now,20
+Cotton,0.9,32.8,63.1,71.4,Rainy,0.27,1.5,Wait - Adequate Moisture,0
+Onion,0.7,24.7,71.1,55.5,Sunny,0.26,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,43.2,55.4,77.4,Hot & Dry,0.14,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,24.3,28.6,19.5,Cloudy,0.45,1.5,Irrigate now,57
+Cotton,0.9,19.0,56.8,74.5,Cloudy,0.32,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,42.4,85.9,84.6,Sunny,0.1,1.5,Wait - Adequate Moisture,0
+Rice,1.15,29.5,78.1,56.9,Cloudy,0.22,1.5,Wait - Adequate Moisture,0
+Potato,0.75,42.9,60.1,66.1,Sunny,0.14,1.5,Wait - Adequate Moisture,0
+Onion,0.7,42.9,67.2,48.4,Rainy,0.13,1.5,Wait - Adequate Moisture,0
+Rice,1.15,29.3,32.2,73.1,Cloudy,0.42,1.5,Wait - Adequate Moisture,0
+Potato,0.75,30.5,32.6,62.9,Hot & Dry,0.41,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,41.4,46.2,36.3,Sunny,0.22,1.5,Irrigate now,40
+Rice,1.15,28.8,51.1,73.3,Cloudy,0.34,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,31.7,46.3,80.5,Hot & Dry,0.35,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,43.2,75.2,66.6,Rainy,0.1,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,31.8,41.9,36.9,Hot & Dry,0.36,1.5,Irrigate now,20
+Maize,0.85,43.7,40.8,30.0,Sunny,0.14,1.5,Irrigate now,30
+Rice,1.15,38.6,50.0,50.7,Hot & Dry,0.26,1.5,Wait - Adequate Moisture,0
+Onion,0.7,25.7,29.8,42.5,Sunny,0.44,1.5,Wait - Adequate Moisture,0
+Rice,1.15,21.6,59.1,39.3,Hot & Dry,0.31,1.5,Irrigate now,32
+Maize,0.85,22.9,41.5,27.3,Cloudy,0.39,1.5,Irrigate now,37
+Onion,0.7,23.1,63.7,83.9,Cloudy,0.29,1.5,Wait - Adequate Moisture,0
+Onion,0.7,39.3,70.8,61.7,Cloudy,0.19,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,34.9,37.1,80.0,Sunny,0.36,1.5,Wait - Adequate Moisture,0
+Potato,0.75,20.4,54.2,73.6,Rainy,0.33,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,28.7,54.1,46.0,Cloudy,0.33,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,37.9,66.0,39.6,Sunny,0.22,1.5,Irrigate now,32
+Wheat,0.8,32.4,82.8,53.3,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Potato,0.75,30.7,79.9,16.7,Hot & Dry,0.21,1.5,Irrigate now,89
+Potato,0.75,30.4,47.9,16.4,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Onion,0.7,27.7,66.6,79.9,Hot & Dry,0.28,1.5,Wait - Adequate Moisture,0
+Maize,0.85,27.7,73.0,17.7,Hot & Dry,0.25,1.5,Irrigate now,61
+Onion,0.7,31.8,60.0,44.1,Sunny,0.29,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,36.5,83.7,61.1,Cloudy,0.17,1.5,Wait - Adequate Moisture,0
+Onion,0.7,18.4,64.8,58.3,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,29.1,70.8,60.6,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,39.9,64.6,23.2,Sunny,0.2,1.5,Irrigate now,48
+Rice,1.15,25.9,38.0,27.9,Sunny,0.4,1.5,Irrigate now,61
+Onion,0.7,39.0,42.2,25.4,Cloudy,0.28,1.5,Irrigate now,42
+Rice,1.15,36.5,26.6,26.1,Sunny,0.38,1.5,Irrigate now,65
+Potato,0.75,25.9,74.0,42.8,Hot & Dry,0.25,1.5,Irrigate now,23
+Onion,0.7,19.0,82.8,32.9,Cloudy,0.2,1.5,Irrigate now,23
+Tomato,0.85,43.9,54.6,71.4,Sunny,0.11,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,31.5,62.8,54.6,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Maize,0.85,19.6,71.6,58.2,Sunny,0.25,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,43.4,84.2,25.1,Rainy,0.08,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,35.3,79.1,76.3,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Potato,0.75,36.3,55.2,18.5,Cloudy,0.27,1.5,Irrigate now,84
+Cotton,0.9,25.1,62.9,18.5,Hot & Dry,0.3,1.5,Irrigate now,59
+Wheat,0.8,27.9,65.4,55.8,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Onion,0.7,31.2,87.2,84.5,Hot & Dry,0.18,1.5,Wait - Adequate Moisture,0
+Potato,0.75,22.2,82.4,40.2,Sunny,0.21,1.5,Irrigate now,30
+Potato,0.75,42.8,81.0,49.2,Sunny,0.1,1.5,Irrigate now,20
+Maize,0.85,29.3,81.1,64.0,Cloudy,0.21,1.5,Wait - Adequate Moisture,0
+Potato,0.75,22.5,62.4,77.0,Cloudy,0.3,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,30.1,54.3,63.9,Rainy,0.32,1.5,Wait - Adequate Moisture,0
+Onion,0.7,29.0,38.7,55.8,Cloudy,0.39,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,23.8,43.2,30.8,Sunny,0.38,1.5,Irrigate now,29
+Onion,0.7,22.2,33.5,44.7,Hot & Dry,0.42,1.5,Wait - Adequate Moisture,0
+Rice,1.15,43.2,51.2,44.9,Hot & Dry,0.15,1.5,Irrigate now,20
+Cotton,0.9,31.3,52.2,56.7,Cloudy,0.33,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,36.2,82.1,81.5,Hot & Dry,0.18,1.5,Wait - Adequate Moisture,0
+Maize,0.85,35.0,66.2,15.5,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Potato,0.75,30.8,73.3,56.2,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Onion,0.7,19.2,78.9,66.6,Sunny,0.22,1.5,Wait - Adequate Moisture,0
+Potato,0.75,26.4,57.1,70.4,Sunny,0.32,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,31.1,85.9,83.5,Sunny,0.19,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,28.0,31.8,45.2,Hot & Dry,0.43,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,38.1,82.6,74.3,Hot & Dry,0.16,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,38.5,38.4,50.2,Cloudy,0.3,1.5,Wait - Adequate Moisture,0
+Rice,1.15,40.0,89.4,45.4,Rainy,0.12,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,30.7,25.7,35.6,Sunny,0.44,1.5,Irrigate now,20
+Sugarcane,1.05,33.0,60.0,51.2,Sunny,0.28,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,26.2,69.2,53.5,Sunny,0.27,1.5,Wait - Adequate Moisture,0
+Potato,0.75,42.0,28.5,66.6,Rainy,0.24,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,42.2,52.7,70.6,Cloudy,0.18,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,21.2,36.1,52.6,Cloudy,0.41,1.5,Wait - Adequate Moisture,0
+Rice,1.15,42.1,75.8,70.6,Hot & Dry,0.13,1.5,Wait - Adequate Moisture,0
+Maize,0.85,42.3,27.6,40.8,Hot & Dry,0.23,1.5,Wait - Adequate Moisture,0
+Rice,1.15,27.4,85.8,25.8,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,42.5,29.2,55.8,Hot & Dry,0.22,1.5,Wait - Adequate Moisture,0
+Rice,1.15,41.4,65.0,17.7,Sunny,0.17,1.5,Irrigate now,86
+Sugarcane,1.05,35.9,27.4,34.9,Sunny,0.38,1.5,Irrigate now,20
+Maize,0.85,26.1,75.3,53.6,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Rice,1.15,27.1,85.2,67.3,Cloudy,0.2,1.5,Wait - Adequate Moisture,0
+Maize,0.85,36.3,79.8,75.6,Sunny,0.18,1.5,Wait - Adequate Moisture,0
+Rice,1.15,43.8,89.1,17.0,Hot & Dry,0.06,1.5,Irrigate now,88
+Sugarcane,1.05,29.5,40.9,76.9,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,34.7,25.5,64.4,Cloudy,0.4,1.5,Wait - Adequate Moisture,0
+Onion,0.7,30.7,60.5,34.0,Rainy,0.29,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,26.4,81.8,64.9,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Potato,0.75,19.9,83.3,62.5,Rainy,0.2,1.5,Wait - Adequate Moisture,0
+Potato,0.75,30.8,66.4,84.4,Rainy,0.27,1.5,Wait - Adequate Moisture,0
+Onion,0.7,34.8,43.5,30.5,Hot & Dry,0.33,1.5,Irrigate now,29
+Potato,0.75,29.9,26.5,43.3,Hot & Dry,0.44,1.5,Irrigate now,22
+Rice,1.15,41.0,70.5,47.3,Cloudy,0.16,1.5,Irrigate now,20
+Onion,0.7,31.1,67.7,45.7,Hot & Dry,0.26,1.5,Wait - Adequate Moisture,0
+Onion,0.7,31.0,28.1,35.7,Sunny,0.43,1.5,Irrigate now,20
+Cotton,0.9,18.3,54.1,34.7,Hot & Dry,0.33,1.5,Irrigate now,20
+Cotton,0.9,32.3,41.6,47.3,Cloudy,0.36,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,21.6,80.0,49.0,Sunny,0.22,1.5,Irrigate now,20
+Tomato,0.85,35.6,43.0,70.4,Rainy,0.33,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,35.9,82.9,64.5,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,24.3,29.1,53.1,Cloudy,0.44,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,41.0,53.4,52.2,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Potato,0.75,24.5,78.9,31.6,Hot & Dry,0.23,1.5,Irrigate now,52
+Tomato,0.85,31.9,73.8,20.6,Cloudy,0.23,1.5,Irrigate now,79
+Onion,0.7,42.2,57.9,59.0,Rainy,0.17,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,18.3,71.1,60.9,Cloudy,0.25,1.5,Wait - Adequate Moisture,0
+Maize,0.85,32.6,66.5,64.0,Hot & Dry,0.26,1.5,Wait - Adequate Moisture,0
+Onion,0.7,41.4,72.3,58.6,Cloudy,0.15,1.5,Wait - Adequate Moisture,0
+Rice,1.15,41.9,69.1,50.2,Cloudy,0.15,1.5,Wait - Adequate Moisture,0
+Onion,0.7,41.8,35.8,60.1,Hot & Dry,0.23,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,43.6,54.3,22.2,Rainy,0.13,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,20.4,60.0,28.3,Rainy,0.31,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,18.7,83.4,78.9,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,27.8,51.2,49.4,Sunny,0.34,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,31.6,42.8,20.6,Sunny,0.36,1.5,Irrigate now,79
+Potato,0.75,42.8,70.2,54.8,Rainy,0.12,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,40.8,84.9,52.7,Hot & Dry,0.12,1.5,Wait - Adequate Moisture,0
+Onion,0.7,35.8,34.3,48.0,Rainy,0.36,1.5,Wait - Adequate Moisture,0
+Potato,0.75,19.7,67.2,45.8,Rainy,0.27,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,30.8,59.7,47.1,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Rice,1.15,31.9,43.6,40.5,Hot & Dry,0.36,1.5,Irrigate now,29
+Cotton,0.9,21.8,85.8,78.0,Cloudy,0.19,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,25.9,64.1,58.8,Cloudy,0.29,1.5,Wait - Adequate Moisture,0
+Potato,0.75,25.5,39.1,26.8,Hot & Dry,0.4,1.5,Irrigate now,64
+Potato,0.75,41.0,32.9,41.9,Cloudy,0.26,1.5,Irrigate now,26
+Tomato,0.85,28.6,46.0,31.3,Rainy,0.36,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,35.3,84.3,59.7,Hot & Dry,0.17,1.5,Wait - Adequate Moisture,0
+Onion,0.7,22.3,36.8,67.6,Hot & Dry,0.41,1.5,Wait - Adequate Moisture,0
+Maize,0.85,20.0,55.2,18.3,Sunny,0.33,1.5,Irrigate now,60
+Sugarcane,1.05,26.0,75.0,38.7,Rainy,0.24,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,30.9,38.3,69.1,Hot & Dry,0.39,1.5,Wait - Adequate Moisture,0
+Rice,1.15,39.6,53.9,84.2,Cloudy,0.23,1.5,Wait - Adequate Moisture,0
+Onion,0.7,36.3,27.6,19.1,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,37.0,66.3,23.2,Hot & Dry,0.23,1.5,Irrigate now,48
+Sugarcane,1.05,34.9,32.5,47.0,Sunny,0.38,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,23.7,55.4,26.5,Rainy,0.33,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,35.1,88.8,73.5,Rainy,0.16,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,24.2,70.4,79.9,Sunny,0.26,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,34.9,82.9,69.3,Hot & Dry,0.18,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,32.6,78.5,48.0,Sunny,0.21,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,27.5,66.3,49.9,Hot & Dry,0.28,1.5,Irrigate now,20
+Potato,0.75,24.4,82.4,32.5,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,32.2,41.9,73.2,Hot & Dry,0.36,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,42.7,36.5,64.3,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Rice,1.15,38.5,43.0,73.6,Cloudy,0.29,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,36.0,29.5,42.3,Rainy,0.37,1.5,Wait - Adequate Moisture,0
+Onion,0.7,33.5,25.3,41.3,Sunny,0.42,1.5,Wait - Adequate Moisture,0
+Maize,0.85,28.8,71.4,37.0,Sunny,0.25,1.5,Irrigate now,20
+Wheat,0.8,36.1,25.6,15.9,Hot & Dry,0.39,1.5,Irrigate now,66
+Wheat,0.8,43.5,69.4,34.1,Hot & Dry,0.1,1.5,Irrigate now,20
+Potato,0.75,26.1,82.3,20.5,Hot & Dry,0.21,1.5,Irrigate now,79
+Sugarcane,1.05,24.0,38.0,66.1,Sunny,0.41,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,20.7,41.1,82.4,Hot & Dry,0.39,1.5,Wait - Adequate Moisture,0
+Potato,0.75,22.6,83.2,16.4,Hot & Dry,0.21,1.5,Irrigate now,89
+Sugarcane,1.05,27.1,41.9,50.9,Hot & Dry,0.38,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,34.0,84.2,20.6,Sunny,0.18,1.5,Irrigate now,54
+Tomato,0.85,23.1,81.3,36.5,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,32.6,67.4,81.3,Rainy,0.26,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,24.5,50.6,61.8,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,21.4,29.3,35.0,Hot & Dry,0.44,1.5,Irrigate now,20
+Potato,0.75,21.9,85.1,74.2,Sunny,0.2,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,20.7,87.7,38.9,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,32.5,89.9,39.7,Rainy,0.16,1.5,Wait - Adequate Moisture,0
+Potato,0.75,19.2,46.2,64.2,Hot & Dry,0.36,1.5,Wait - Adequate Moisture,0
+Maize,0.85,20.7,49.4,51.6,Sunny,0.35,1.5,Wait - Adequate Moisture,0
+Potato,0.75,40.2,74.0,83.1,Hot & Dry,0.16,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,31.8,68.4,21.8,Cloudy,0.26,1.5,Irrigate now,51
+Wheat,0.8,24.4,67.7,64.5,Rainy,0.27,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,38.1,60.4,80.8,Rainy,0.24,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,25.1,42.8,83.0,Cloudy,0.38,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,42.1,77.8,65.4,Hot & Dry,0.12,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,41.9,46.2,67.0,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,32.1,80.9,73.8,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,23.6,64.9,44.8,Cloudy,0.29,1.5,Irrigate now,20
+Sugarcane,1.05,26.7,63.4,63.5,Sunny,0.29,1.5,Wait - Adequate Moisture,0
+Rice,1.15,35.2,35.8,57.2,Cloudy,0.36,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,24.3,36.5,67.1,Hot & Dry,0.41,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,41.3,88.7,15.7,Cloudy,0.11,1.5,Irrigate now,66
+Potato,0.75,18.3,71.1,75.0,Sunny,0.25,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,42.4,32.2,62.0,Sunny,0.22,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,30.5,78.6,34.5,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,34.2,81.0,77.9,Hot & Dry,0.19,1.5,Wait - Adequate Moisture,0
+Onion,0.7,40.8,53.1,41.2,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Onion,0.7,37.8,67.1,37.5,Cloudy,0.22,1.5,Irrigate now,20
+Cotton,0.9,21.0,78.4,77.1,Hot & Dry,0.23,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,32.5,82.5,30.5,Cloudy,0.19,1.5,Irrigate now,29
+Potato,0.75,18.5,81.0,83.7,Sunny,0.21,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,18.3,54.4,30.9,Rainy,0.32,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,36.4,61.1,70.2,Cloudy,0.25,1.5,Wait - Adequate Moisture,0
+Maize,0.85,39.1,87.1,65.4,Rainy,0.14,1.5,Wait - Adequate Moisture,0
+Rice,1.15,22.4,38.3,81.3,Hot & Dry,0.4,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,36.2,46.1,58.9,Sunny,0.31,1.5,Wait - Adequate Moisture,0
+Rice,1.15,21.3,53.1,75.7,Hot & Dry,0.34,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,42.2,74.7,32.9,Rainy,0.13,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,23.5,69.2,74.7,Sunny,0.27,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,32.1,29.4,74.6,Rainy,0.42,1.5,Wait - Adequate Moisture,0
+Rice,1.15,38.9,75.4,75.1,Sunny,0.18,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,31.2,34.9,66.9,Sunny,0.4,1.5,Wait - Adequate Moisture,0
+Maize,0.85,36.7,32.3,74.5,Sunny,0.35,1.5,Wait - Adequate Moisture,0
+Maize,0.85,32.1,72.5,64.1,Cloudy,0.24,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,18.4,84.1,63.6,Sunny,0.2,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,34.2,53.2,83.4,Hot & Dry,0.3,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,18.3,62.9,81.2,Sunny,0.29,1.5,Wait - Adequate Moisture,0
+Onion,0.7,19.2,25.2,40.4,Sunny,0.45,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,42.7,60.5,25.8,Rainy,0.15,1.5,Wait - Adequate Moisture,0
+Rice,1.15,38.4,38.1,54.4,Rainy,0.31,1.5,Wait - Adequate Moisture,0
+Rice,1.15,38.4,25.0,81.6,Sunny,0.35,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,44.0,79.0,71.8,Rainy,0.07,1.5,Wait - Adequate Moisture,0
+Onion,0.7,36.5,31.0,71.4,Rainy,0.36,1.5,Wait - Adequate Moisture,0
+Potato,0.75,39.2,44.3,17.9,Sunny,0.27,1.5,Irrigate now,86
+Sugarcane,1.05,40.2,67.7,69.6,Hot & Dry,0.18,1.5,Wait - Adequate Moisture,0
+Rice,1.15,29.8,40.2,76.2,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,24.3,43.5,17.8,Hot & Dry,0.38,1.5,Irrigate now,86
+Rice,1.15,39.9,36.6,50.6,Sunny,0.28,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,25.0,85.9,84.0,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Potato,0.75,20.4,80.0,63.7,Sunny,0.22,1.5,Wait - Adequate Moisture,0
+Onion,0.7,24.2,60.4,71.2,Cloudy,0.31,1.5,Wait - Adequate Moisture,0
+Rice,1.15,42.7,48.9,81.4,Sunny,0.17,1.5,Wait - Adequate Moisture,0
+Potato,0.75,34.4,29.3,37.2,Sunny,0.39,1.5,Irrigate now,37
+Tomato,0.85,44.0,73.4,39.5,Rainy,0.08,1.5,Wait - Adequate Moisture,0
+Potato,0.75,27.6,28.6,22.6,Hot & Dry,0.44,1.5,Irrigate now,74
+Onion,0.7,38.9,59.1,46.7,Hot & Dry,0.23,1.5,Wait - Adequate Moisture,0
+Onion,0.7,37.1,29.4,40.3,Hot & Dry,0.36,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,21.3,29.2,45.5,Sunny,0.44,1.5,Irrigate now,20
+Cotton,0.9,41.6,56.6,32.4,Hot & Dry,0.18,1.5,Irrigate now,25
+Potato,0.75,43.6,68.4,19.6,Hot & Dry,0.1,1.5,Irrigate now,82
+Cotton,0.9,31.0,35.4,30.2,Rainy,0.4,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,19.9,69.9,34.5,Sunny,0.26,1.5,Irrigate now,20
+Rice,1.15,32.4,33.2,15.0,Cloudy,0.4,1.5,Irrigate now,93
+Onion,0.7,25.1,81.8,78.9,Sunny,0.21,1.5,Wait - Adequate Moisture,0
+Maize,0.85,41.4,66.0,58.9,Cloudy,0.17,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,28.5,68.4,66.5,Rainy,0.27,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,35.2,44.0,20.6,Cloudy,0.33,1.5,Irrigate now,54
+Tomato,0.85,23.8,48.2,48.1,Cloudy,0.36,1.5,Irrigate now,20
+Cotton,0.9,22.7,55.1,35.1,Hot & Dry,0.33,1.5,Irrigate now,20
+Wheat,0.8,31.4,52.7,60.6,Sunny,0.32,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,35.2,56.0,21.3,Cloudy,0.28,1.5,Irrigate now,52
+Potato,0.75,37.1,39.8,78.4,Sunny,0.32,1.5,Wait - Adequate Moisture,0
+Rice,1.15,25.4,57.2,18.5,Cloudy,0.32,1.5,Irrigate now,84
+Sugarcane,1.05,35.7,84.9,78.0,Cloudy,0.17,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,31.9,62.7,84.6,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Rice,1.15,41.8,25.9,35.3,Sunny,0.25,1.5,Irrigate now,42
+Wheat,0.8,40.4,64.2,73.5,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,20.8,52.4,81.8,Cloudy,0.34,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,41.6,61.8,75.9,Sunny,0.17,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,37.1,65.7,39.5,Cloudy,0.23,1.5,Irrigate now,20
+Sugarcane,1.05,39.4,87.1,84.9,Sunny,0.13,1.5,Wait - Adequate Moisture,0
+Onion,0.7,31.8,44.7,31.5,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Maize,0.85,37.4,50.6,16.3,Cloudy,0.28,1.5,Irrigate now,65
+Onion,0.7,23.6,60.1,20.5,Sunny,0.31,1.5,Irrigate now,54
+Wheat,0.8,34.7,40.4,40.0,Cloudy,0.35,1.5,Irrigate now,20
+Wheat,0.8,19.1,78.2,27.9,Cloudy,0.22,1.5,Irrigate now,36
+Wheat,0.8,19.1,52.3,23.9,Sunny,0.34,1.5,Irrigate now,46
+Potato,0.75,22.6,86.0,22.8,Cloudy,0.19,1.5,Irrigate now,74
+Onion,0.7,38.1,46.0,32.6,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,25.6,67.3,52.1,Hot & Dry,0.28,1.5,Wait - Adequate Moisture,0
+Potato,0.75,28.7,75.6,39.4,Sunny,0.23,1.5,Irrigate now,32
+Rice,1.15,36.1,75.4,41.2,Cloudy,0.2,1.5,Irrigate now,27
+Maize,0.85,35.9,76.8,43.6,Sunny,0.2,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,40.8,75.0,64.9,Cloudy,0.15,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,20.4,28.7,49.0,Hot & Dry,0.44,1.5,Irrigate now,20
+Tomato,0.85,36.6,25.1,44.5,Cloudy,0.38,1.5,Irrigate now,20
+Cotton,0.9,19.8,75.9,69.6,Sunny,0.23,1.5,Wait - Adequate Moisture,0
+Maize,0.85,18.8,83.7,17.3,Rainy,0.2,1.5,Wait - Adequate Moisture,0
+Maize,0.85,35.4,54.1,70.7,Cloudy,0.29,1.5,Wait - Adequate Moisture,0
+Onion,0.7,23.9,44.6,79.7,Sunny,0.38,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,31.7,69.6,28.3,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,21.8,33.9,19.7,Hot & Dry,0.42,1.5,Irrigate now,56
+Tomato,0.85,26.1,28.7,73.3,Hot & Dry,0.44,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,25.9,74.6,53.7,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,28.7,38.9,22.4,Sunny,0.39,1.5,Irrigate now,49
+Wheat,0.8,38.4,38.6,63.1,Hot & Dry,0.3,1.5,Wait - Adequate Moisture,0
+Rice,1.15,40.3,42.9,76.8,Sunny,0.25,1.5,Wait - Adequate Moisture,0
+Potato,0.75,20.7,52.9,43.0,Sunny,0.34,1.5,Irrigate now,23
+Onion,0.7,25.0,76.2,58.9,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Maize,0.85,24.9,72.2,61.8,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,40.1,70.0,72.5,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,39.0,50.4,80.5,Cloudy,0.25,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,31.6,28.3,82.0,Rainy,0.42,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,39.2,61.8,70.2,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,21.5,45.0,32.2,Rainy,0.37,1.5,Wait - Adequate Moisture,0
+Maize,0.85,27.6,72.1,26.2,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,36.3,33.6,35.6,Hot & Dry,0.35,1.5,Irrigate now,20
+Tomato,0.85,23.3,39.3,23.1,Cloudy,0.4,1.5,Irrigate now,73
+Tomato,0.85,24.7,28.4,39.0,Rainy,0.45,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,21.6,49.7,39.4,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Maize,0.85,30.6,70.2,41.8,Sunny,0.25,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,20.0,88.6,36.9,Cloudy,0.18,1.5,Irrigate now,20
+Wheat,0.8,29.0,79.5,25.5,Hot & Dry,0.22,1.5,Irrigate now,42
+Cotton,0.9,20.7,53.4,45.7,Sunny,0.33,1.5,Wait - Adequate Moisture,0
+Maize,0.85,21.3,38.1,48.9,Rainy,0.4,1.5,Wait - Adequate Moisture,0
+Rice,1.15,28.2,47.0,60.4,Cloudy,0.36,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,30.2,59.9,41.2,Hot & Dry,0.3,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,39.0,83.7,49.7,Sunny,0.15,1.5,Wait - Adequate Moisture,0
+Rice,1.15,20.9,36.9,41.7,Cloudy,0.41,1.5,Irrigate now,26
+Tomato,0.85,23.4,61.9,75.8,Hot & Dry,0.3,1.5,Wait - Adequate Moisture,0
+Onion,0.7,38.5,80.7,24.1,Sunny,0.16,1.5,Irrigate now,45
+Potato,0.75,21.5,55.0,72.4,Cloudy,0.33,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,41.2,83.0,77.3,Sunny,0.12,1.5,Wait - Adequate Moisture,0
+Potato,0.75,37.5,79.0,31.3,Sunny,0.18,1.5,Irrigate now,52
+Maize,0.85,30.1,77.4,77.4,Sunny,0.22,1.5,Wait - Adequate Moisture,0
+Maize,0.85,27.5,84.2,25.6,Cloudy,0.2,1.5,Irrigate now,42
+Cotton,0.9,41.1,81.9,66.2,Hot & Dry,0.13,1.5,Wait - Adequate Moisture,0
+Maize,0.85,39.1,87.9,23.4,Sunny,0.13,1.5,Irrigate now,47
+Onion,0.7,18.6,71.3,52.2,Cloudy,0.25,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,26.8,79.8,67.8,Sunny,0.22,1.5,Wait - Adequate Moisture,0
+Maize,0.85,28.0,81.0,58.0,Cloudy,0.21,1.5,Wait - Adequate Moisture,0
+Onion,0.7,18.8,25.3,23.6,Hot & Dry,0.45,1.5,Irrigate now,47
+Wheat,0.8,29.3,69.4,53.2,Sunny,0.26,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,23.4,25.6,42.6,Sunny,0.46,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,28.0,46.1,58.6,Hot & Dry,0.36,1.5,Wait - Adequate Moisture,0
+Rice,1.15,32.1,65.6,29.6,Cloudy,0.27,1.5,Irrigate now,57
+Potato,0.75,30.5,60.7,65.4,Hot & Dry,0.29,1.5,Wait - Adequate Moisture,0
+Maize,0.85,25.1,28.6,18.4,Sunny,0.45,1.5,Irrigate now,59
+Rice,1.15,28.6,74.2,52.6,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,36.0,42.2,47.4,Cloudy,0.33,1.5,Wait - Adequate Moisture,0
+Maize,0.85,25.1,78.2,58.7,Rainy,0.23,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,19.2,44.1,80.8,Sunny,0.37,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,39.1,28.7,43.9,Sunny,0.32,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,35.1,59.7,32.5,Cloudy,0.27,1.5,Irrigate now,24
+Cotton,0.9,23.9,42.4,21.5,Cloudy,0.39,1.5,Irrigate now,52
+Cotton,0.9,19.8,35.3,26.0,Cloudy,0.41,1.5,Irrigate now,41
+Sugarcane,1.05,42.4,52.5,55.3,Cloudy,0.17,1.5,Wait - Adequate Moisture,0
+Potato,0.75,18.1,59.6,77.6,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,42.5,46.9,66.1,Sunny,0.18,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,40.2,31.3,81.8,Rainy,0.29,1.5,Wait - Adequate Moisture,0
+Potato,0.75,32.1,38.8,62.1,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Potato,0.75,20.1,39.4,44.6,Sunny,0.39,1.5,Irrigate now,20
+Onion,0.7,42.8,58.7,66.3,Hot & Dry,0.15,1.5,Wait - Adequate Moisture,0
+Rice,1.15,33.9,66.2,27.5,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,24.2,49.9,37.4,Hot & Dry,0.35,1.5,Irrigate now,20
+Onion,0.7,21.3,47.5,67.0,Cloudy,0.36,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,42.3,72.9,75.9,Rainy,0.13,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,37.0,75.2,59.5,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Onion,0.7,26.1,42.9,60.1,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,31.5,64.0,45.4,Cloudy,0.27,1.5,Irrigate now,20
+Potato,0.75,33.7,73.0,82.9,Rainy,0.23,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,37.3,51.7,50.6,Hot & Dry,0.27,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,35.9,71.9,61.8,Cloudy,0.22,1.5,Wait - Adequate Moisture,0
+Potato,0.75,23.9,64.2,54.5,Cloudy,0.29,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,43.7,45.9,70.0,Sunny,0.14,1.5,Wait - Adequate Moisture,0
+Rice,1.15,36.7,55.2,15.8,Hot & Dry,0.27,1.5,Irrigate now,91
+Onion,0.7,40.2,46.6,70.4,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,41.8,35.4,53.7,Hot & Dry,0.23,1.5,Wait - Adequate Moisture,0
+Maize,0.85,26.3,28.0,51.9,Cloudy,0.45,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,27.9,27.7,63.0,Sunny,0.44,1.5,Wait - Adequate Moisture,0
+Maize,0.85,38.1,73.7,15.9,Hot & Dry,0.19,1.5,Irrigate now,66
+Onion,0.7,36.1,60.9,46.9,Hot & Dry,0.26,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,24.4,81.2,20.0,Cloudy,0.21,1.5,Irrigate now,56
+Potato,0.75,43.6,81.5,74.5,Rainy,0.08,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,20.1,32.7,78.9,Hot & Dry,0.42,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,40.3,35.8,48.1,Hot & Dry,0.27,1.5,Irrigate now,20
+Rice,1.15,43.7,71.2,85.0,Hot & Dry,0.09,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,19.1,49.0,34.3,Sunny,0.35,1.5,Irrigate now,20
+Rice,1.15,27.8,58.6,21.5,Sunny,0.31,1.5,Irrigate now,77
+Wheat,0.8,25.0,38.8,75.6,Hot & Dry,0.4,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,24.5,63.2,72.9,Sunny,0.29,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,18.0,42.3,48.1,Hot & Dry,0.38,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,33.6,36.8,76.2,Hot & Dry,0.37,1.5,Wait - Adequate Moisture,0
+Rice,1.15,19.3,39.2,37.9,Cloudy,0.39,1.5,Irrigate now,36
+Maize,0.85,22.6,35.7,55.5,Sunny,0.41,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,28.7,78.7,17.9,Cloudy,0.22,1.5,Irrigate now,61
+Tomato,0.85,25.2,48.6,58.0,Hot & Dry,0.36,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,36.0,79.9,21.3,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,22.5,36.9,66.4,Hot & Dry,0.41,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,26.7,36.5,73.7,Hot & Dry,0.41,1.5,Wait - Adequate Moisture,0
+Potato,0.75,25.4,71.4,39.9,Hot & Dry,0.26,1.5,Irrigate now,31
+Tomato,0.85,37.7,48.5,59.8,Cloudy,0.28,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,36.3,81.4,52.4,Hot & Dry,0.18,1.5,Wait - Adequate Moisture,0
+Maize,0.85,36.7,63.8,84.2,Rainy,0.24,1.5,Wait - Adequate Moisture,0
+Onion,0.7,31.1,46.7,31.1,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Rice,1.15,25.7,51.1,36.7,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,22.4,50.7,68.6,Sunny,0.35,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,41.0,50.8,67.6,Cloudy,0.22,1.5,Wait - Adequate Moisture,0
+Potato,0.75,22.0,51.4,61.3,Sunny,0.35,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,37.6,66.8,54.4,Cloudy,0.22,1.5,Wait - Adequate Moisture,0
+Maize,0.85,33.4,52.8,47.2,Sunny,0.31,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,26.1,70.5,36.4,Hot & Dry,0.26,1.5,Irrigate now,20
+Wheat,0.8,18.8,62.1,18.4,Sunny,0.29,1.5,Irrigate now,60
+Rice,1.15,19.1,80.3,50.5,Sunny,0.21,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,25.2,30.3,79.4,Hot & Dry,0.44,1.5,Wait - Adequate Moisture,0
+Rice,1.15,31.2,27.8,25.6,Sunny,0.43,1.5,Irrigate now,66
+Tomato,0.85,37.1,69.9,27.4,Hot & Dry,0.21,1.5,Irrigate now,62
+Onion,0.7,27.3,37.5,61.5,Hot & Dry,0.4,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,32.3,50.8,47.1,Hot & Dry,0.33,1.5,Wait - Adequate Moisture,0
+Maize,0.85,35.1,83.0,59.8,Hot & Dry,0.18,1.5,Wait - Adequate Moisture,0
+Onion,0.7,32.7,75.6,39.4,Cloudy,0.22,1.5,Irrigate now,20
+Cotton,0.9,31.3,88.9,51.7,Hot & Dry,0.17,1.5,Wait - Adequate Moisture,0
+Rice,1.15,38.8,60.6,48.1,Cloudy,0.23,1.5,Irrigate now,20
+Cotton,0.9,39.6,75.1,67.3,Rainy,0.17,1.5,Wait - Adequate Moisture,0
+Potato,0.75,28.4,33.1,52.6,Cloudy,0.42,1.5,Wait - Adequate Moisture,0
+Onion,0.7,20.3,73.8,82.1,Cloudy,0.24,1.5,Wait - Adequate Moisture,0
+Maize,0.85,23.3,34.4,38.4,Cloudy,0.42,1.5,Irrigate now,20
+Maize,0.85,39.3,31.7,16.3,Sunny,0.31,1.5,Irrigate now,65
+Sugarcane,1.05,36.6,73.9,77.6,Sunny,0.2,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,20.7,31.9,67.8,Hot & Dry,0.43,1.5,Wait - Adequate Moisture,0
+Maize,0.85,26.0,46.4,40.1,Hot & Dry,0.37,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,22.5,80.8,74.2,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,20.8,78.4,55.3,Hot & Dry,0.23,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,39.8,89.2,62.4,Sunny,0.12,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,23.2,31.7,46.4,Rainy,0.43,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,36.4,88.3,78.9,Cloudy,0.15,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,23.2,38.1,54.2,Sunny,0.4,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,39.8,83.2,71.7,Sunny,0.14,1.5,Wait - Adequate Moisture,0
+Potato,0.75,32.7,40.6,68.9,Hot & Dry,0.36,1.5,Wait - Adequate Moisture,0
+Onion,0.7,18.5,75.4,70.8,Hot & Dry,0.23,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,36.9,62.5,30.0,Cloudy,0.24,1.5,Irrigate now,31
+Wheat,0.8,36.6,36.8,83.8,Rainy,0.34,1.5,Wait - Adequate Moisture,0
+Rice,1.15,40.9,82.0,54.3,Cloudy,0.13,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,38.7,80.0,75.9,Hot & Dry,0.16,1.5,Wait - Adequate Moisture,0
+Potato,0.75,23.7,36.3,45.7,Sunny,0.41,1.5,Irrigate now,20
+Onion,0.7,30.7,63.5,82.2,Sunny,0.28,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,42.4,35.5,21.1,Sunny,0.21,1.5,Irrigate now,53
+Wheat,0.8,34.0,76.1,19.3,Hot & Dry,0.21,1.5,Irrigate now,57
+Cotton,0.9,22.1,61.3,41.7,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,43.1,32.0,76.9,Cloudy,0.19,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,29.5,61.1,23.8,Sunny,0.3,1.5,Irrigate now,71
+Cotton,0.9,27.0,88.6,21.6,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Potato,0.75,25.3,86.6,79.2,Hot & Dry,0.19,1.5,Wait - Adequate Moisture,0
+Potato,0.75,35.1,53.2,41.3,Hot & Dry,0.29,1.5,Irrigate now,27
+Onion,0.7,42.7,44.0,68.2,Sunny,0.18,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,33.4,31.2,71.8,Cloudy,0.4,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,26.6,72.6,24.1,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,37.0,89.1,26.4,Rainy,0.15,1.5,Wait - Adequate Moisture,0
+Maize,0.85,25.5,33.8,66.8,Hot & Dry,0.42,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,19.6,88.6,38.3,Sunny,0.18,1.5,Irrigate now,20
+Maize,0.85,33.5,68.5,19.9,Cloudy,0.25,1.5,Irrigate now,56
+Maize,0.85,26.1,38.3,38.6,Hot & Dry,0.4,1.5,Irrigate now,20
+Potato,0.75,41.6,31.9,75.9,Cloudy,0.25,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,33.9,64.3,82.9,Cloudy,0.26,1.5,Wait - Adequate Moisture,0
+Rice,1.15,39.3,82.3,24.5,Hot & Dry,0.15,1.5,Irrigate now,69
+Rice,1.15,43.2,60.7,25.3,Sunny,0.13,1.5,Irrigate now,67
+Cotton,0.9,23.1,67.0,53.3,Hot & Dry,0.28,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,26.2,87.2,19.2,Sunny,0.19,1.5,Irrigate now,82
+Onion,0.7,37.7,65.6,16.5,Hot & Dry,0.22,1.5,Irrigate now,64
+Maize,0.85,35.2,80.4,58.5,Sunny,0.19,1.5,Wait - Adequate Moisture,0
+Rice,1.15,18.7,84.1,79.0,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,20.0,59.1,49.9,Sunny,0.31,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,36.6,70.8,20.0,Cloudy,0.21,1.5,Irrigate now,56
+Cotton,0.9,20.3,30.0,42.9,Cloudy,0.44,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,30.0,62.5,56.1,Sunny,0.29,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,41.8,49.9,74.4,Sunny,0.2,1.5,Wait - Adequate Moisture,0
+Onion,0.7,33.4,39.7,45.8,Hot & Dry,0.36,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,29.3,65.7,60.6,Sunny,0.28,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,30.1,60.0,37.5,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,19.2,46.4,52.0,Cloudy,0.36,1.5,Wait - Adequate Moisture,0
+Maize,0.85,29.3,59.3,59.9,Cloudy,0.3,1.5,Wait - Adequate Moisture,0
+Maize,0.85,33.1,47.2,31.2,Sunny,0.33,1.5,Irrigate now,27
+Maize,0.85,40.3,47.6,18.3,Hot & Dry,0.24,1.5,Irrigate now,60
+Wheat,0.8,34.1,72.3,70.2,Hot & Dry,0.23,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,23.0,51.9,78.8,Rainy,0.34,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,35.4,33.2,57.3,Sunny,0.37,1.5,Wait - Adequate Moisture,0
+Potato,0.75,32.6,50.9,47.8,Sunny,0.32,1.5,Irrigate now,20
+Onion,0.7,42.8,61.9,64.2,Rainy,0.14,1.5,Wait - Adequate Moisture,0
+Maize,0.85,39.9,32.4,59.5,Rainy,0.29,1.5,Wait - Adequate Moisture,0
+Maize,0.85,32.7,72.7,82.6,Rainy,0.23,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,21.5,69.2,48.8,Hot & Dry,0.27,1.5,Wait - Adequate Moisture,0
+Onion,0.7,34.9,35.2,72.8,Rainy,0.37,1.5,Wait - Adequate Moisture,0
+Rice,1.15,19.8,27.1,15.6,Hot & Dry,0.45,1.5,Irrigate now,92
+Wheat,0.8,43.3,41.5,69.0,Hot & Dry,0.16,1.5,Wait - Adequate Moisture,0
+Maize,0.85,34.0,76.5,15.2,Sunny,0.21,1.5,Irrigate now,67
+Wheat,0.8,25.8,74.6,39.1,Sunny,0.24,1.5,Irrigate now,20
+Wheat,0.8,25.4,55.1,52.9,Hot & Dry,0.33,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,24.8,60.2,21.4,Hot & Dry,0.31,1.5,Irrigate now,52
+Cotton,0.9,28.8,82.3,28.1,Sunny,0.21,1.5,Irrigate now,35
+Maize,0.85,38.1,86.1,81.4,Rainy,0.15,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,43.6,33.4,60.9,Cloudy,0.16,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,30.2,76.4,25.7,Cloudy,0.23,1.5,Irrigate now,41
+Sugarcane,1.05,40.9,45.8,72.9,Sunny,0.23,1.5,Wait - Adequate Moisture,0
+Rice,1.15,37.1,29.5,55.1,Rainy,0.36,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,21.9,30.6,56.3,Hot & Dry,0.44,1.5,Wait - Adequate Moisture,0
+Potato,0.75,32.2,41.1,24.3,Hot & Dry,0.37,1.5,Irrigate now,70
+Onion,0.7,36.1,82.0,36.5,Sunny,0.18,1.5,Irrigate now,20
+Rice,1.15,33.3,73.9,40.8,Hot & Dry,0.23,1.5,Irrigate now,29
+Cotton,0.9,24.5,73.4,57.5,Sunny,0.25,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,36.6,76.7,44.5,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,23.1,79.4,77.4,Hot & Dry,0.22,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,32.8,81.1,62.3,Rainy,0.2,1.5,Wait - Adequate Moisture,0
+Rice,1.15,41.7,28.7,34.0,Cloudy,0.25,1.5,Irrigate now,46
+Onion,0.7,33.2,25.0,18.3,Sunny,0.42,1.5,Irrigate now,60
+Wheat,0.8,29.8,41.7,74.1,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Maize,0.85,20.0,48.8,52.7,Sunny,0.35,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,29.9,31.8,74.5,Sunny,0.42,1.5,Wait - Adequate Moisture,0
+Maize,0.85,23.1,41.7,29.9,Hot & Dry,0.39,1.5,Irrigate now,31
+Potato,0.75,30.9,83.0,76.0,Rainy,0.2,1.5,Wait - Adequate Moisture,0
+Potato,0.75,25.3,76.5,72.3,Sunny,0.24,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,18.4,80.4,67.8,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,37.5,57.9,69.3,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Potato,0.75,38.6,84.9,79.1,Sunny,0.15,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,18.8,86.0,16.3,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,27.8,42.3,47.9,Hot & Dry,0.38,1.5,Wait - Adequate Moisture,0
+Onion,0.7,38.4,73.3,33.0,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,31.7,81.7,37.8,Cloudy,0.2,1.5,Irrigate now,36
+Wheat,0.8,27.7,84.8,59.9,Rainy,0.2,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,36.8,39.2,47.0,Sunny,0.33,1.5,Irrigate now,20
+Maize,0.85,21.5,60.9,16.5,Hot & Dry,0.3,1.5,Irrigate now,64
+Wheat,0.8,40.5,57.2,83.8,Cloudy,0.21,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,27.0,64.5,59.7,Rainy,0.29,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,26.9,61.0,60.1,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,42.5,44.8,69.6,Sunny,0.19,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,29.7,82.6,69.4,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Potato,0.75,24.2,28.3,45.3,Hot & Dry,0.45,1.5,Irrigate now,20
+Rice,1.15,37.5,55.2,39.2,Sunny,0.26,1.5,Irrigate now,33
+Sugarcane,1.05,19.9,59.2,64.8,Cloudy,0.31,1.5,Wait - Adequate Moisture,0
+Onion,0.7,36.8,31.2,62.3,Sunny,0.36,1.5,Wait - Adequate Moisture,0
+Maize,0.85,33.9,42.0,65.0,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,39.5,62.4,42.3,Sunny,0.21,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,33.2,44.7,19.9,Hot & Dry,0.34,1.5,Irrigate now,81
+Wheat,0.8,30.5,50.3,78.1,Hot & Dry,0.34,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,25.5,52.3,74.9,Cloudy,0.34,1.5,Wait - Adequate Moisture,0
+Maize,0.85,36.1,46.9,50.9,Rainy,0.31,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,22.3,84.8,69.1,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,32.8,43.9,17.4,Cloudy,0.35,1.5,Irrigate now,87
+Onion,0.7,37.1,75.8,18.1,Hot & Dry,0.19,1.5,Irrigate now,60
+Wheat,0.8,37.7,47.1,58.8,Hot & Dry,0.29,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,24.1,29.0,30.4,Cloudy,0.44,1.5,Irrigate now,30
+Rice,1.15,20.5,25.6,44.4,Rainy,0.46,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,42.2,40.4,70.7,Cloudy,0.21,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,35.4,49.1,27.4,Hot & Dry,0.31,1.5,Irrigate now,37
+Onion,0.7,37.2,61.7,68.2,Sunny,0.24,1.5,Wait - Adequate Moisture,0
+Maize,0.85,31.2,72.6,66.9,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Maize,0.85,34.4,29.4,59.1,Cloudy,0.39,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,41.4,75.8,81.7,Rainy,0.14,1.5,Wait - Adequate Moisture,0
+Potato,0.75,27.7,67.4,27.8,Sunny,0.27,1.5,Irrigate now,61
+Cotton,0.9,41.0,31.4,75.2,Cloudy,0.27,1.5,Wait - Adequate Moisture,0
+Potato,0.75,41.7,54.9,74.1,Sunny,0.19,1.5,Wait - Adequate Moisture,0
+Potato,0.75,32.4,41.5,56.8,Sunny,0.36,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,34.1,89.9,29.4,Rainy,0.16,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,32.4,54.3,53.8,Cloudy,0.31,1.5,Wait - Adequate Moisture,0
+Potato,0.75,32.7,50.2,21.4,Hot & Dry,0.33,1.5,Irrigate now,77
+Rice,1.15,21.2,70.5,79.8,Hot & Dry,0.26,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,42.7,40.3,30.1,Hot & Dry,0.19,1.5,Irrigate now,30
+Potato,0.75,36.9,28.8,55.0,Cloudy,0.36,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,31.8,78.5,60.6,Sunny,0.21,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,35.6,64.8,66.4,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,21.4,75.0,60.3,Rainy,0.24,1.5,Wait - Adequate Moisture,0
+Onion,0.7,30.9,38.4,42.8,Hot & Dry,0.39,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,24.2,50.4,44.3,Cloudy,0.35,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,20.4,26.4,55.7,Cloudy,0.45,1.5,Wait - Adequate Moisture,0
+Onion,0.7,31.1,75.1,63.1,Rainy,0.23,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,32.0,70.2,39.8,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Potato,0.75,37.3,76.3,57.2,Cloudy,0.19,1.5,Wait - Adequate Moisture,0
+Onion,0.7,41.6,83.1,56.5,Hot & Dry,0.12,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,19.1,88.3,52.3,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Rice,1.15,25.9,27.6,61.8,Sunny,0.45,1.5,Wait - Adequate Moisture,0
+Potato,0.75,24.2,41.2,18.4,Rainy,0.39,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,32.3,51.6,16.6,Hot & Dry,0.32,1.5,Irrigate now,64
+Cotton,0.9,42.8,25.1,76.2,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Potato,0.75,23.4,67.0,43.9,Cloudy,0.28,1.5,Irrigate now,21
+Rice,1.15,41.8,52.3,69.4,Cloudy,0.19,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,32.1,80.9,55.8,Cloudy,0.2,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,35.8,54.8,22.5,Cloudy,0.28,1.5,Irrigate now,49
+Onion,0.7,18.3,30.9,22.6,Cloudy,0.43,1.5,Irrigate now,49
+Sugarcane,1.05,34.2,41.5,84.7,Sunny,0.35,1.5,Wait - Adequate Moisture,0
+Maize,0.85,28.8,26.6,25.2,Hot & Dry,0.45,1.5,Irrigate now,42
+Onion,0.7,40.9,31.6,75.3,Rainy,0.27,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,30.8,70.7,40.7,Cloudy,0.25,1.5,Wait - Adequate Moisture,0
+Onion,0.7,18.5,83.6,34.9,Hot & Dry,0.2,1.5,Irrigate now,20
+Sugarcane,1.05,38.7,69.0,43.2,Cloudy,0.2,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,37.1,30.9,70.1,Cloudy,0.35,1.5,Wait - Adequate Moisture,0
+Maize,0.85,30.0,66.4,59.6,Sunny,0.27,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,36.6,62.4,50.4,Hot & Dry,0.25,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,22.3,73.5,49.9,Sunny,0.25,1.5,Wait - Adequate Moisture,0
+Onion,0.7,37.0,43.3,49.0,Hot & Dry,0.31,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,18.2,29.8,56.9,Hot & Dry,0.43,1.5,Wait - Adequate Moisture,0
+Rice,1.15,34.3,62.3,15.9,Rainy,0.27,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,38.5,25.2,19.8,Hot & Dry,0.35,1.5,Irrigate now,56
+Wheat,0.8,25.5,37.0,77.1,Rainy,0.41,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,20.8,82.3,43.2,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Potato,0.75,35.9,85.0,30.8,Sunny,0.17,1.5,Irrigate now,53
+Wheat,0.8,20.8,26.0,16.1,Rainy,0.45,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,41.7,44.4,40.1,Sunny,0.21,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,28.6,31.0,31.7,Sunny,0.43,1.5,Irrigate now,51
+Maize,0.85,33.6,83.7,42.8,Sunny,0.19,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,31.1,57.6,80.0,Cloudy,0.3,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,27.4,50.5,64.7,Hot & Dry,0.35,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,29.6,78.8,52.0,Hot & Dry,0.22,1.5,Wait - Adequate Moisture,0
+Maize,0.85,24.0,85.9,54.9,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,26.0,47.3,82.4,Hot & Dry,0.36,1.5,Wait - Adequate Moisture,0
+Rice,1.15,23.0,29.9,85.0,Hot & Dry,0.44,1.5,Wait - Adequate Moisture,0
+Potato,0.75,37.3,75.5,62.6,Hot & Dry,0.19,1.5,Wait - Adequate Moisture,0
+Onion,0.7,19.4,66.8,40.0,Sunny,0.27,1.5,Wait - Adequate Moisture,0
+Maize,0.85,23.1,56.6,32.7,Cloudy,0.32,1.5,Irrigate now,24
+Maize,0.85,40.2,85.2,21.1,Sunny,0.13,1.5,Irrigate now,53
+Cotton,0.9,18.2,63.2,50.4,Rainy,0.29,1.5,Wait - Adequate Moisture,0
+Rice,1.15,34.0,44.1,50.2,Hot & Dry,0.34,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,23.4,40.7,66.8,Rainy,0.39,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,28.5,81.5,44.0,Hot & Dry,0.21,1.5,Irrigate now,20
+Wheat,0.8,22.9,60.1,84.0,Rainy,0.31,1.5,Wait - Adequate Moisture,0
+Maize,0.85,22.3,64.0,75.3,Cloudy,0.29,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,41.1,89.3,46.1,Rainy,0.11,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,31.7,53.6,27.1,Rainy,0.32,1.5,Wait - Adequate Moisture,0
+Potato,0.75,26.0,43.4,33.9,Sunny,0.38,1.5,Irrigate now,46
+Wheat,0.8,19.0,65.9,49.8,Cloudy,0.28,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,37.6,87.1,68.3,Sunny,0.15,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,39.4,67.7,52.3,Hot & Dry,0.19,1.5,Wait - Adequate Moisture,0
+Rice,1.15,25.2,48.4,36.9,Hot & Dry,0.36,1.5,Irrigate now,38
+Wheat,0.8,31.9,58.6,32.3,Cloudy,0.3,1.5,Irrigate now,25
+Rice,1.15,28.6,47.5,30.6,Rainy,0.36,1.5,Wait - Adequate Moisture,0
+Rice,1.15,42.5,43.7,77.1,Hot & Dry,0.19,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,43.3,34.0,37.7,Sunny,0.17,1.5,Irrigate now,20
+Onion,0.7,43.1,85.7,44.1,Rainy,0.09,1.5,Wait - Adequate Moisture,0
+Onion,0.7,37.9,37.8,21.5,Cloudy,0.31,1.5,Irrigate now,52
+Potato,0.75,29.3,88.3,61.7,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,23.0,83.3,59.8,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Potato,0.75,30.1,38.5,67.2,Hot & Dry,0.39,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,32.8,53.2,71.9,Sunny,0.31,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,29.0,82.5,51.0,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,18.2,65.2,71.0,Sunny,0.28,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,41.4,57.7,35.0,Cloudy,0.19,1.5,Irrigate now,20
+Cotton,0.9,27.0,70.3,74.2,Rainy,0.26,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,39.0,73.5,33.1,Hot & Dry,0.18,1.5,Irrigate now,23
+Onion,0.7,39.9,57.8,49.2,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,40.2,63.6,52.3,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Maize,0.85,33.6,85.0,17.9,Hot & Dry,0.18,1.5,Irrigate now,61
+Tomato,0.85,23.1,64.2,56.6,Cloudy,0.29,1.5,Wait - Adequate Moisture,0
+Onion,0.7,37.7,47.8,84.5,Cloudy,0.28,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,32.9,43.6,68.5,Sunny,0.35,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,38.9,38.2,67.8,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Rice,1.15,21.5,47.8,22.6,Rainy,0.36,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,36.1,35.2,42.6,Sunny,0.35,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,33.6,74.8,84.1,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Maize,0.85,36.9,87.5,33.0,Rainy,0.15,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,24.2,30.1,49.9,Rainy,0.44,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,30.9,54.9,46.3,Sunny,0.32,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,31.1,34.6,80.9,Hot & Dry,0.4,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,35.1,47.6,34.8,Hot & Dry,0.32,1.5,Irrigate now,43
+Potato,0.75,32.0,75.5,38.4,Sunny,0.23,1.5,Irrigate now,34
+Wheat,0.8,32.7,36.5,22.0,Sunny,0.38,1.5,Irrigate now,51
+Wheat,0.8,41.4,58.6,18.4,Cloudy,0.18,1.5,Irrigate now,60
+Wheat,0.8,28.0,54.3,49.6,Cloudy,0.33,1.5,Wait - Adequate Moisture,0
+Potato,0.75,41.7,26.6,36.0,Sunny,0.26,1.5,Irrigate now,40
+Sugarcane,1.05,43.4,54.6,45.3,Hot & Dry,0.13,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,30.4,89.6,36.2,Rainy,0.17,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,27.8,47.4,58.2,Hot & Dry,0.36,1.5,Wait - Adequate Moisture,0
+Onion,0.7,43.3,84.2,50.6,Sunny,0.08,1.5,Wait - Adequate Moisture,0
+Onion,0.7,21.1,33.4,81.1,Rainy,0.42,1.5,Wait - Adequate Moisture,0
+Maize,0.85,29.6,67.8,43.5,Sunny,0.27,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,42.2,70.4,33.0,Sunny,0.14,1.5,Irrigate now,23
+Sugarcane,1.05,36.7,54.7,24.9,Hot & Dry,0.27,1.5,Irrigate now,43
+Maize,0.85,26.7,40.2,65.1,Cloudy,0.39,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,30.9,50.1,21.4,Hot & Dry,0.34,1.5,Irrigate now,52
+Onion,0.7,43.7,28.6,40.8,Rainy,0.16,1.5,Wait - Adequate Moisture,0
+Maize,0.85,38.5,43.5,60.9,Sunny,0.29,1.5,Wait - Adequate Moisture,0
+Rice,1.15,39.1,74.1,43.9,Cloudy,0.18,1.5,Irrigate now,21
+Rice,1.15,36.8,60.4,47.6,Cloudy,0.25,1.5,Irrigate now,20
+Onion,0.7,29.7,42.3,47.6,Sunny,0.37,1.5,Wait - Adequate Moisture,0
+Onion,0.7,41.6,27.3,51.9,Sunny,0.26,1.5,Wait - Adequate Moisture,0
+Maize,0.85,40.2,35.5,80.2,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Potato,0.75,34.2,53.3,36.2,Sunny,0.3,1.5,Irrigate now,40
+Sugarcane,1.05,20.6,27.2,28.2,Rainy,0.45,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,32.9,70.9,51.6,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Onion,0.7,22.5,44.2,24.3,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,28.7,38.2,70.5,Cloudy,0.4,1.5,Wait - Adequate Moisture,0
+Onion,0.7,21.3,42.0,43.9,Hot & Dry,0.39,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,38.3,43.4,80.7,Cloudy,0.29,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,41.0,63.1,23.7,Sunny,0.18,1.5,Irrigate now,46
+Cotton,0.9,25.1,41.7,16.6,Sunny,0.39,1.5,Irrigate now,64
+Sugarcane,1.05,23.1,71.0,35.1,Rainy,0.26,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,19.7,90.0,42.9,Rainy,0.17,1.5,Wait - Adequate Moisture,0
+Maize,0.85,24.9,42.7,26.9,Sunny,0.38,1.5,Irrigate now,38
+Potato,0.75,43.1,51.6,57.5,Rainy,0.15,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,18.6,76.8,15.2,Cloudy,0.23,1.5,Irrigate now,68
+Maize,0.85,18.9,48.2,35.0,Cloudy,0.35,1.5,Irrigate now,20
+Maize,0.85,29.3,66.2,70.3,Sunny,0.27,1.5,Wait - Adequate Moisture,0
+Rice,1.15,43.2,42.9,27.7,Cloudy,0.16,1.5,Irrigate now,61
+Rice,1.15,22.9,81.2,43.1,Cloudy,0.21,1.5,Irrigate now,23
+Tomato,0.85,25.9,77.8,60.1,Rainy,0.23,1.5,Wait - Adequate Moisture,0
+Potato,0.75,32.9,87.7,84.2,Hot & Dry,0.17,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,20.5,42.5,64.0,Hot & Dry,0.38,1.5,Wait - Adequate Moisture,0
+Potato,0.75,27.1,48.9,65.3,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Maize,0.85,21.6,75.8,19.8,Sunny,0.24,1.5,Irrigate now,56
+Cotton,0.9,30.1,63.3,80.4,Sunny,0.28,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,18.5,50.2,61.9,Sunny,0.34,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,39.0,89.1,51.7,Rainy,0.13,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,36.9,51.8,56.2,Sunny,0.28,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,18.5,87.3,18.3,Sunny,0.18,1.5,Irrigate now,60
+Maize,0.85,36.2,62.2,56.6,Cloudy,0.25,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,25.9,84.7,77.1,Sunny,0.2,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,40.5,31.5,19.2,Hot & Dry,0.28,1.5,Irrigate now,58
+Cotton,0.9,40.0,60.6,37.1,Cloudy,0.21,1.5,Irrigate now,20
+Tomato,0.85,43.7,48.5,68.7,Rainy,0.13,1.5,Wait - Adequate Moisture,0
+Potato,0.75,20.4,28.8,47.5,Sunny,0.44,1.5,Irrigate now,20
+Rice,1.15,23.7,86.6,37.2,Hot & Dry,0.19,1.5,Irrigate now,38
+Cotton,0.9,26.4,69.4,59.9,Sunny,0.27,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,32.2,49.8,67.7,Cloudy,0.33,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,29.2,52.3,44.3,Rainy,0.33,1.5,Wait - Adequate Moisture,0
+Rice,1.15,28.6,88.9,81.8,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,32.5,48.1,43.5,Cloudy,0.33,1.5,Irrigate now,22
+Rice,1.15,19.1,34.8,43.7,Cloudy,0.41,1.5,Irrigate now,21
+Onion,0.7,23.1,49.3,76.9,Hot & Dry,0.36,1.5,Wait - Adequate Moisture,0
+Maize,0.85,43.7,65.5,69.0,Cloudy,0.11,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,42.3,43.7,69.4,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Onion,0.7,19.8,33.1,61.1,Cloudy,0.42,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,35.5,86.7,37.7,Rainy,0.16,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,30.9,80.6,79.3,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Maize,0.85,22.0,81.2,49.8,Cloudy,0.21,1.5,Wait - Adequate Moisture,0
+Maize,0.85,32.2,26.1,81.9,Hot & Dry,0.43,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,41.2,46.6,17.7,Cloudy,0.22,1.5,Irrigate now,86
+Wheat,0.8,36.0,67.7,60.4,Cloudy,0.23,1.5,Wait - Adequate Moisture,0
+Maize,0.85,31.8,44.9,59.1,Cloudy,0.35,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,26.4,38.1,20.0,Cloudy,0.4,1.5,Irrigate now,55
+Maize,0.85,41.6,30.8,44.1,Hot & Dry,0.25,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,32.2,29.2,27.4,Sunny,0.42,1.5,Irrigate now,62
+Onion,0.7,38.4,79.9,74.5,Hot & Dry,0.17,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,37.1,26.5,55.8,Rainy,0.37,1.5,Wait - Adequate Moisture,0
+Maize,0.85,19.4,28.6,20.8,Sunny,0.44,1.5,Irrigate now,53
+Wheat,0.8,39.9,41.1,45.7,Hot & Dry,0.27,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,29.2,76.8,57.0,Cloudy,0.23,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,28.9,32.8,83.4,Sunny,0.42,1.5,Wait - Adequate Moisture,0
+Rice,1.15,25.2,79.5,24.4,Cloudy,0.22,1.5,Irrigate now,70
+Rice,1.15,28.7,78.8,40.8,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,21.8,78.1,78.5,Cloudy,0.23,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,34.2,85.8,35.5,Cloudy,0.17,1.5,Irrigate now,20
+Tomato,0.85,25.3,26.1,40.6,Hot & Dry,0.46,1.5,Irrigate now,29
+Sugarcane,1.05,22.9,27.1,24.5,Cloudy,0.45,1.5,Irrigate now,44
+Tomato,0.85,20.7,33.9,18.2,Cloudy,0.42,1.5,Irrigate now,85
+Wheat,0.8,28.8,45.9,55.9,Sunny,0.36,1.5,Wait - Adequate Moisture,0
+Maize,0.85,42.4,73.2,51.0,Cloudy,0.13,1.5,Wait - Adequate Moisture,0
+Rice,1.15,25.4,64.1,54.2,Cloudy,0.29,1.5,Wait - Adequate Moisture,0
+Potato,0.75,35.4,48.7,70.3,Sunny,0.31,1.5,Wait - Adequate Moisture,0
+Maize,0.85,27.1,35.1,23.2,Sunny,0.41,1.5,Irrigate now,48
+Rice,1.15,23.4,67.4,80.4,Cloudy,0.28,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,18.3,76.3,22.3,Rainy,0.23,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,19.2,44.7,72.8,Cloudy,0.37,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,43.3,71.9,16.1,Sunny,0.11,1.5,Irrigate now,90
+Wheat,0.8,19.7,52.1,75.6,Rainy,0.34,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,26.0,67.1,83.8,Hot & Dry,0.28,1.5,Wait - Adequate Moisture,0
+Rice,1.15,39.0,41.8,45.6,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Potato,0.75,26.6,79.5,58.2,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,28.5,43.8,70.6,Rainy,0.37,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,20.8,66.9,22.9,Hot & Dry,0.28,1.5,Irrigate now,73
+Onion,0.7,22.0,53.5,58.7,Hot & Dry,0.34,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,43.4,63.4,59.2,Rainy,0.12,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,34.4,61.2,15.9,Sunny,0.27,1.5,Irrigate now,66
+Onion,0.7,23.7,68.4,54.4,Rainy,0.27,1.5,Wait - Adequate Moisture,0
+Maize,0.85,28.9,74.3,49.9,Rainy,0.24,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,29.6,45.7,16.0,Cloudy,0.36,1.5,Irrigate now,66
+Maize,0.85,20.1,85.1,49.0,Sunny,0.2,1.5,Wait - Adequate Moisture,0
+Potato,0.75,38.3,83.3,55.6,Hot & Dry,0.16,1.5,Wait - Adequate Moisture,0
+Maize,0.85,29.7,81.8,56.8,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,18.0,26.7,83.2,Rainy,0.44,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,29.0,79.2,49.7,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Maize,0.85,32.2,62.0,29.0,Cloudy,0.28,1.5,Irrigate now,33
+Cotton,0.9,20.6,30.3,81.3,Rainy,0.43,1.5,Wait - Adequate Moisture,0
+Maize,0.85,41.6,40.4,27.5,Hot & Dry,0.23,1.5,Irrigate now,37
+Cotton,0.9,25.7,47.0,68.1,Hot & Dry,0.36,1.5,Wait - Adequate Moisture,0
+Onion,0.7,40.3,29.1,77.7,Rainy,0.29,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,22.4,25.8,62.0,Rainy,0.46,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,32.2,59.9,54.6,Cloudy,0.29,1.5,Wait - Adequate Moisture,0
+Potato,0.75,23.1,56.7,34.8,Sunny,0.32,1.5,Irrigate now,43
+Tomato,0.85,25.1,77.7,71.4,Hot & Dry,0.23,1.5,Wait - Adequate Moisture,0
+Rice,1.15,32.6,37.4,39.4,Hot & Dry,0.38,1.5,Irrigate now,32
+Cotton,0.9,43.8,84.4,54.6,Hot & Dry,0.07,1.5,Wait - Adequate Moisture,0
+Rice,1.15,32.7,40.3,48.6,Sunny,0.37,1.5,Irrigate now,20
+Tomato,0.85,29.5,58.1,54.3,Hot & Dry,0.31,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,23.0,52.0,39.8,Sunny,0.34,1.5,Irrigate now,20
+Onion,0.7,41.6,31.0,62.7,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Rice,1.15,32.2,89.3,51.7,Sunny,0.17,1.5,Wait - Adequate Moisture,0
+Maize,0.85,41.3,31.6,78.9,Sunny,0.26,1.5,Wait - Adequate Moisture,0
+Maize,0.85,29.3,78.6,68.8,Hot & Dry,0.22,1.5,Wait - Adequate Moisture,0
+Maize,0.85,29.6,71.7,67.5,Sunny,0.25,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,22.4,69.0,58.5,Hot & Dry,0.27,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,23.5,71.1,34.4,Cloudy,0.26,1.5,Irrigate now,45
+Tomato,0.85,42.6,82.6,51.4,Rainy,0.1,1.5,Wait - Adequate Moisture,0
+Maize,0.85,40.4,75.8,48.3,Cloudy,0.16,1.5,Wait - Adequate Moisture,0
+Rice,1.15,40.6,40.6,56.6,Sunny,0.25,1.5,Wait - Adequate Moisture,0
+Maize,0.85,23.2,46.5,44.7,Hot & Dry,0.37,1.5,Wait - Adequate Moisture,0
+Potato,0.75,39.2,41.3,83.8,Rainy,0.28,1.5,Wait - Adequate Moisture,0
+Potato,0.75,28.3,79.2,25.0,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,34.1,73.7,25.5,Rainy,0.22,1.5,Wait - Adequate Moisture,0
+Onion,0.7,30.5,27.3,82.4,Hot & Dry,0.43,1.5,Wait - Adequate Moisture,0
+Potato,0.75,43.0,37.3,64.0,Sunny,0.19,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,31.2,79.7,64.2,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Maize,0.85,35.1,63.8,48.4,Cloudy,0.25,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,29.7,55.7,29.4,Sunny,0.32,1.5,Irrigate now,32
+Onion,0.7,19.2,26.6,41.2,Sunny,0.45,1.5,Wait - Adequate Moisture,0
+Rice,1.15,19.9,88.7,45.6,Rainy,0.18,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,27.5,35.3,62.1,Cloudy,0.41,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,24.7,83.2,30.6,Cloudy,0.21,1.5,Irrigate now,29
+Wheat,0.8,27.8,43.5,26.9,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,26.5,73.3,59.9,Rainy,0.25,1.5,Wait - Adequate Moisture,0
+Potato,0.75,33.9,90.0,71.9,Hot & Dry,0.16,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,42.3,75.8,49.3,Sunny,0.12,1.5,Irrigate now,20
+Maize,0.85,41.0,70.2,46.4,Sunny,0.16,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,40.3,40.8,84.6,Cloudy,0.26,1.5,Wait - Adequate Moisture,0
+Rice,1.15,20.1,85.4,24.9,Cloudy,0.19,1.5,Irrigate now,68
+Tomato,0.85,28.3,61.4,62.0,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,23.9,37.2,56.3,Sunny,0.41,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,26.3,27.4,75.3,Sunny,0.45,1.5,Wait - Adequate Moisture,0
+Onion,0.7,34.1,64.1,17.8,Hot & Dry,0.26,1.5,Irrigate now,61
+Tomato,0.85,39.9,43.6,78.5,Cloudy,0.26,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,26.1,37.5,35.7,Rainy,0.41,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,24.8,77.8,47.5,Cloudy,0.23,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,40.2,63.1,26.3,Sunny,0.19,1.5,Irrigate now,40
+Potato,0.75,19.1,41.0,70.6,Rainy,0.38,1.5,Wait - Adequate Moisture,0
+Potato,0.75,36.7,58.1,79.8,Rainy,0.26,1.5,Wait - Adequate Moisture,0
+Potato,0.75,19.2,53.6,44.4,Cloudy,0.33,1.5,Irrigate now,20
+Tomato,0.85,30.5,30.1,82.8,Cloudy,0.42,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,43.2,62.1,46.2,Cloudy,0.13,1.5,Wait - Adequate Moisture,0
+Potato,0.75,25.4,33.9,17.8,Sunny,0.42,1.5,Irrigate now,86
+Wheat,0.8,37.9,41.3,75.9,Sunny,0.3,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,32.8,77.4,20.9,Hot & Dry,0.21,1.5,Irrigate now,53
+Sugarcane,1.05,43.1,33.7,23.2,Cloudy,0.19,1.5,Irrigate now,47
+Tomato,0.85,23.4,86.5,63.8,Sunny,0.19,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,24.3,58.1,31.7,Rainy,0.32,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,36.9,62.2,66.3,Rainy,0.24,1.5,Wait - Adequate Moisture,0
+Rice,1.15,39.9,25.8,42.8,Sunny,0.31,1.5,Irrigate now,24
+Cotton,0.9,18.9,48.3,42.5,Rainy,0.35,1.5,Wait - Adequate Moisture,0
+Rice,1.15,37.6,39.7,53.7,Sunny,0.31,1.5,Wait - Adequate Moisture,0
+Potato,0.75,35.4,88.9,28.4,Hot & Dry,0.16,1.5,Irrigate now,59
+Wheat,0.8,38.1,72.2,82.8,Sunny,0.2,1.5,Wait - Adequate Moisture,0
+Rice,1.15,41.5,43.0,33.8,Hot & Dry,0.22,1.5,Irrigate now,46
+Wheat,0.8,40.9,88.5,58.2,Cloudy,0.11,1.5,Wait - Adequate Moisture,0
+Rice,1.15,39.5,52.8,79.9,Sunny,0.24,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,23.3,83.7,81.7,Sunny,0.2,1.5,Wait - Adequate Moisture,0
+Potato,0.75,31.6,28.7,52.0,Sunny,0.42,1.5,Wait - Adequate Moisture,0
+Maize,0.85,18.1,55.1,51.7,Sunny,0.32,1.5,Wait - Adequate Moisture,0
+Potato,0.75,26.9,25.5,61.1,Rainy,0.46,1.5,Wait - Adequate Moisture,0
+Tomato,0.85,41.7,45.4,39.8,Sunny,0.21,1.5,Irrigate now,31
+Wheat,0.8,26.5,42.8,43.2,Cloudy,0.38,1.5,Wait - Adequate Moisture,0
+Maize,0.85,35.7,62.9,79.6,Hot & Dry,0.25,1.5,Wait - Adequate Moisture,0
+Maize,0.85,24.9,84.2,81.7,Hot & Dry,0.2,1.5,Wait - Adequate Moisture,0
+Maize,0.85,41.6,46.1,82.5,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Potato,0.75,32.6,35.0,38.6,Cloudy,0.39,1.5,Irrigate now,34
+Potato,0.75,42.1,46.5,71.8,Cloudy,0.2,1.5,Wait - Adequate Moisture,0
+Onion,0.7,28.6,74.5,47.6,Sunny,0.24,1.5,Wait - Adequate Moisture,0
+Potato,0.75,22.7,61.9,33.8,Rainy,0.3,1.5,Wait - Adequate Moisture,0
+Potato,0.75,31.2,76.3,58.4,Cloudy,0.22,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,43.4,84.8,31.5,Sunny,0.08,1.5,Irrigate now,27
+Cotton,0.9,31.8,49.2,46.9,Cloudy,0.33,1.5,Wait - Adequate Moisture,0
+Maize,0.85,25.1,77.3,62.2,Sunny,0.23,1.5,Wait - Adequate Moisture,0
+Onion,0.7,43.3,84.4,53.3,Rainy,0.08,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,34.9,75.1,39.2,Rainy,0.21,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,32.5,44.9,17.2,Cloudy,0.35,1.5,Irrigate now,62
+Wheat,0.8,41.7,68.5,59.0,Hot & Dry,0.15,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,37.1,65.1,23.7,Cloudy,0.23,1.5,Irrigate now,46
+Cotton,0.9,23.6,61.6,58.4,Sunny,0.3,1.5,Wait - Adequate Moisture,0
+Sugarcane,1.05,42.8,31.1,39.9,Hot & Dry,0.2,1.5,Irrigate now,20
+Potato,0.75,37.0,43.2,39.0,Cloudy,0.31,1.5,Irrigate now,33
+Wheat,0.8,25.1,39.0,52.6,Hot & Dry,0.4,1.5,Wait - Adequate Moisture,0
+Maize,0.85,38.0,73.5,54.7,Rainy,0.19,1.5,Wait - Adequate Moisture,0
+Wheat,0.8,43.0,80.2,70.0,Cloudy,0.1,1.5,Wait - Adequate Moisture,0
+Onion,0.7,28.2,74.4,71.6,Hot & Dry,0.24,1.5,Wait - Adequate Moisture,0
+Maize,0.85,21.5,67.1,63.4,Cloudy,0.28,1.5,Wait - Adequate Moisture,0
+Onion,0.7,18.6,46.2,72.8,Sunny,0.36,1.5,Wait - Adequate Moisture,0
+Cotton,0.9,34.0,73.5,45.8,Hot & Dry,0.22,1.5,Wait - Adequate Moisture,0
+Maize,0.85,26.4,45.4,67.4,Rainy,0.37,1.5,Wait - Adequate Moisture,0
+Potato,0.75,29.4,75.2,46.4,Hot & Dry,0.24,1.5,Irrigate now,20

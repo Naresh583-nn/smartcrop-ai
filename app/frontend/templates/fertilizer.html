@@ -1,0 +1,152 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - Fertilizer Recommendation{% endblock %}
+
+{% block content %}
+<div class="app-card">
+  <h1 class="page-title"><i class="fa-solid fa-flask"></i> <span data-i18n="nav_fertilizer">AI Fertilizer Recommendation</span></h1>
+  <p class="page-subtitle" data-i18n="fert_subtitle">Formulate precise commercial fertilizer applications (Urea, DAP, NPK complexes) based on crop nutritional demand and soil chemical tests.</p>
+
+  <form id="fertilizerForm" novalidate>
+    <div class="form-grid">
+      <div class="form-group">
+        <label for="fertCrop" data-i18n="label_crop_name">Select Target Crop</label>
+        <select id="fertCrop" name="crop" class="form-select" required>
+          <option value="Rice" data-i18n="crop_rice">Rice</option>
+          <option value="Wheat" data-i18n="crop_wheat">Wheat</option>
+          <option value="Maize" data-i18n="crop_maize">Maize</option>
+          <option value="Cotton" data-i18n="crop_cotton">Cotton</option>
+          <option value="Sugarcane" data-i18n="crop_sugarcane">Sugarcane</option>
+          <option value="Pulses" data-i18n="crop_pulses">Pulses</option>
+          <option value="Oil seeds" data-i18n="crop_oilseeds">Oil seeds</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="soilType" data-i18n="label_soil_type">Soil Texture / Type</label>
+        <select id="soilType" name="soil_type" class="form-select" required>
+          <option value="Loamy" data-i18n="soil_loamy">Loamy Soil</option>
+          <option value="Sandy" data-i18n="soil_sandy">Sandy Soil</option>
+          <option value="Black" data-i18n="soil_black">Black Soil (Vertisol)</option>
+          <option value="Red" data-i18n="soil_red">Red Soil</option>
+          <option value="Clayey" data-i18n="soil_clayey">Clayey Soil</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="fertN" data-i18n="label_nitrogen">Soil Nitrogen (N)</label>
+        <input type="number" id="fertN" name="N" class="form-input" placeholder="e.g. 80" step="any" required>
+        <div class="field-error-msg" id="fertNError" data-i18n="error_negative_n">Nitrogen must be non-negative (>= 0).</div>
+      </div>
+
+      <div class="form-group">
+        <label for="fertP" data-i18n="label_phosphorus">Soil Phosphorus (P)</label>
+        <input type="number" id="fertP" name="P" class="form-input" placeholder="e.g. 50" step="any" required>
+        <div class="field-error-msg" id="fertPError" data-i18n="error_negative_p">Phosphorus must be non-negative (>= 0).</div>
+      </div>
+
+      <div class="form-group">
+        <label for="fertK" data-i18n="label_potassium">Soil Potassium (K)</label>
+        <input type="number" id="fertK" name="K" class="form-input" placeholder="e.g. 50" step="any" required>
+        <div class="field-error-msg" id="fertKError" data-i18n="error_negative_k">Potassium must be non-negative (>= 0).</div>
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary" id="btnSubmitFert">
+      <i class="fa-solid fa-flask"></i> <span data-i18n="btn_recommend">Get Fertilizer Advice</span>
+    </button>
+  </form>
+
+  <!-- Result Card (UTC-06, UTC-25) -->
+  <div class="result-card" id="resultCard">
+    <div class="result-header">
+      <div>
+        <div style="font-size: 0.88rem; color: var(--text-muted);" data-i18n="fert_res_heading">Recommended Formulation</div>
+        <div class="result-title" id="resFertName">NPK 17-17-17</div>
+      </div>
+      <div class="result-badge" id="resApplicationRate">50 kg / acre</div>
+    </div>
+
+    <div class="result-body">
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-clock"></i> <span data-i18n="fert_res_timing">Application Timing & Schedule</span>:</strong>
+        <p id="resTiming" style="margin-top: 4px; color: var(--text-secondary);"></p>
+      </div>
+
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-dna"></i> <span data-i18n="fert_res_reasoning">Agronomic Nutrient Reasoning</span>:</strong>
+        <p id="resReasoning" style="margin-top: 4px; color: var(--text-secondary);"></p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts_extra %}
+<script>
+  const defaultFert = {
+    crop: "Rice",
+    soil_type: "Loamy",
+    N: 80,
+    P: 50,
+    K: 50
+  };
+
+  SmartCrop.initFormPersistence('fertilizerForm', defaultFert, 'smartcrop_fert');
+
+  function renderResult(data) {
+    document.getElementById('resFertName').textContent = data.fertilizer;
+    document.getElementById('resApplicationRate').textContent = data.application_rate;
+    document.getElementById('resTiming').textContent = data.timing;
+    document.getElementById('resReasoning').textContent = data.reasoning;
+  }
+
+  const form = document.getElementById('fertilizerForm');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const nIn = document.getElementById('fertN');
+    const pIn = document.getElementById('fertP');
+    const kIn = document.getElementById('fertK');
+
+    let valid = true;
+    if (!SmartCrop.validateNonNegative(nIn, 'fertNError')) valid = false;
+    if (!SmartCrop.validateNonNegative(pIn, 'fertPError')) valid = false;
+    if (!SmartCrop.validateNonNegative(kIn, 'fertKError')) valid = false;
+
+    if (!valid) return;
+
+    const payload = {
+      crop: document.getElementById('fertCrop').value,
+      soil_type: document.getElementById('soilType').value,
+      N: parseFloat(nIn.value),
+      P: parseFloat(pIn.value),
+      K: parseFloat(kIn.value)
+    };
+
+    const submitBtn = document.getElementById('btnSubmitFert');
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>${SmartCrop.t('status_loading', 'Analyzing...')}</span>`;
+
+    try {
+      const res = await fetch('/api/fertilizer-recommendation', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+
+      if (!res.ok) throw new Error(await res.text());
+      const data = await res.json();
+
+      renderResult(data);
+      document.getElementById('resultCard').classList.add('visible');
+      SmartCrop.saveResultState('smartcrop_fert', data);
+    } catch (err) {
+      alert("Error recommending fertilizer: " + err.message);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = `<i class="fa-solid fa-flask"></i> <span data-i18n="btn_recommend">${SmartCrop.t('btn_recommend', 'Get Fertilizer Advice')}</span>`;
+    }
+  });
+</script>
+{% endblock %}

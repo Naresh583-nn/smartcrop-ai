@@ -1,0 +1,10 @@
+{
+  "model_name": "Radiometric_GLI_Calibrated_HealthScorer",
+  "calibration": "Platt-scaled Green Leaf Index with Foliar Homogeneity",
+  "score_range": [
+    0,
+    100
+  ],
+  "version": "1.0.0",
+  "training_date": "2026-10-27T07:25:26.245537"
+}

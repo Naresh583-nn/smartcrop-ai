@@ -1,0 +1,32 @@
+[
+  {
+    "mandi": "Pune APMC",
+    "state": "Maharashtra",
+    "dist_km": 15
+  },
+  {
+    "mandi": "Nashik Market Yard",
+    "state": "Maharashtra",
+    "dist_km": 180
+  },
+  {
+    "mandi": "Mumbai Vashi Market",
+    "state": "Maharashtra",
+    "dist_km": 145
+  },
+  {
+    "mandi": "Ludhiana Mandi",
+    "state": "Punjab",
+    "dist_km": 120
+  },
+  {
+    "mandi": "Indore Krishi Mandi",
+    "state": "Madhya Pradesh",
+    "dist_km": 350
+  },
+  {
+    "mandi": "Bangalore Yeshwanthpur",
+    "state": "Karnataka",
+    "dist_km": 800
+  }
+]

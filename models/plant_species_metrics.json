@@ -1,0 +1,17 @@
+{
+  "model_name": "PlantSpecies_CNN",
+  "accuracy": 0.96,
+  "classes": [
+    "Marigold",
+    "Rose",
+    "Sunflower",
+    "Daisy",
+    "Tulip",
+    "Dandelion",
+    "Lotus",
+    "Jasmine",
+    "Hibiscus",
+    "Lavender"
+  ],
+  "training_date": "2026-10-27T07:16:46.331387"
+}

@@ -1,0 +1,147 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - Empowering Sustainable Agriculture{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section">
+  <span class="hero-badge" data-i18n="hero_badge">AI & Machine Learning for Farmers</span>
+  <h1 class="hero-title" data-i18n="hero_title">Empowering Every Farmer with Machine Learning</h1>
+  <p class="hero-desc" data-i18n="hero_desc">
+    SmartCrop AI provides hyper-local, scientific crop recommendation, real-time leaf disease diagnosis with Grad-CAM heatmaps, mandi price forecasts, and voice-assisted farming advisory.
+  </p>
+  <div class="hero-actions">
+    <a href="/features" class="btn btn-accent" id="heroExploreBtn"><span data-i18n="btn_get_started">Explore Features</span> <i class="fa-solid fa-arrow-right"></i></a>
+    <a href="/smart-chat" class="btn btn-white" id="heroChatBtn"><i class="fa-solid fa-microphone"></i> <span data-i18n="btn_try_chat">Talk to SmartCrop Assistant</span></a>
+  </div>
+</section>
+
+<!-- Interactive Features Carousel (UTC-16) -->
+<section class="carousel-wrapper">
+  <div class="carousel-header">
+    <h2 class="carousel-title"><i class="fa-solid fa-wand-magic-sparkles"></i> <span data-i18n="carousel_title">AI Agriculture Tools</span></h2>
+    <div class="carousel-controls">
+      <button class="carousel-btn" id="carouselPrev" aria-label="Previous Slide"><i class="fa-solid fa-chevron-left"></i></button>
+      <button class="carousel-btn" id="carouselNext" aria-label="Next Slide"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+  <div class="carousel-viewport">
+    <div class="carousel-track" id="carouselTrack">
+      <a href="/crop-recommendation" class="carousel-card">
+        <div class="card-icon"><i class="fa-solid fa-wheat-awn"></i></div>
+        <div class="card-title" data-i18n="nav_crop_rec">Crop Recommendation</div>
+        <div class="card-desc" data-i18n="car_crop_desc">Random Forest & XGBoost multi-class matching using soil NPK, pH, and climate data.</div>
+      </a>
+      <a href="/disease-detection" class="carousel-card">
+        <div class="card-icon"><i class="fa-solid fa-virus"></i></div>
+        <div class="card-title" data-i18n="nav_disease">Disease Detection</div>
+        <div class="card-desc" data-i18n="car_disease_desc">Upload leaf photos for deep CNN diagnosis with transparent Grad-CAM activation heatmaps.</div>
+      </a>
+      <a href="/market-intelligence" class="carousel-card">
+        <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+        <div class="card-title" data-i18n="nav_market">Market Intelligence</div>
+        <div class="card-desc" data-i18n="car_market_desc">6-month price trends and regional mandi rankings net of transport distance.</div>
+      </a>
+      <a href="/weather" class="carousel-card">
+        <div class="card-icon"><i class="fa-solid fa-cloud-sun-rain"></i></div>
+        <div class="card-title" data-i18n="car_weather_title">Weather Forecast</div>
+        <div class="card-desc" data-i18n="car_weather_desc">District-level precipitation risk radar and 7-day agricultural forecasts.</div>
+      </a>
+      <a href="/smart-irrigation" class="carousel-card">
+        <div class="card-icon"><i class="fa-solid fa-droplet"></i></div>
+        <div class="card-title" data-i18n="nav_irrigation">Smart Irrigation</div>
+        <div class="card-desc" data-i18n="car_irrig_desc">FAO-56 Penman-Monteith crop evapotranspiration calculations and watering duration.</div>
+      </a>
+      <a href="/fertilizer-recommendation" class="carousel-card">
+        <div class="card-icon"><i class="fa-solid fa-flask"></i></div>
+        <div class="card-title" data-i18n="nav_fertilizer">Fertilizer Advice</div>
+        <div class="card-desc" data-i18n="car_fert_desc">Targeted commercial fertilizer formulations (Urea, DAP, NPK) and application timings.</div>
+      </a>
+      <a href="/crop-yield-prediction" class="carousel-card">
+        <div class="card-icon"><i class="fa-solid fa-weight-scale"></i></div>
+        <div class="card-title" data-i18n="nav_yield">Crop Yield Prediction</div>
+        <div class="card-desc" data-i18n="car_yield_desc">Gradient Boosting regression with 90% confidence intervals based on acreage and rainfall.</div>
+      </a>
+      <a href="/pest-weed-control" class="carousel-card">
+        <div class="card-icon"><i class="fa-solid fa-bug"></i></div>
+        <div class="card-title" data-i18n="nav_pest">Pest & Weed Control</div>
+        <div class="card-desc" data-i18n="car_pest_desc">CNN classification of destructive insects and weeds with integrated IPM strategies.</div>
+      </a>
+      <a href="/finance-assist" class="carousel-card">
+        <div class="card-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+        <div class="card-title" data-i18n="nav_finance">Finance & ROI Assist</div>
+        <div class="card-desc" data-i18n="car_finance_desc">Calculate total investment, gross revenue, net return, and actionable ROI financial advice.</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Direct Feature Cards Grid -->
+<section>
+  <h2 style="font-size: 1.5rem; font-weight: 700; color: var(--primary-color); margin-bottom: 16px;">
+    <i class="fa-solid fa-layer-group"></i> <span data-i18n="suites_title">All Diagnostic & Forecasting Suites</span>
+  </h2>
+  <div class="features-grid">
+    <a href="/crop-recommendation" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-seedling"></i></div>
+      <div class="card-title" data-i18n="grid_crop_title">AI Crop Recommendation</div>
+      <div class="card-desc" data-i18n="grid_crop_desc">Find the ideal crop for your specific soil chemistry and seasonal weather patterns.</div>
+    </a>
+    <a href="/disease-detection" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-stethoscope"></i></div>
+      <div class="card-title" data-i18n="grid_disease_title">AI Disease Detection</div>
+      <div class="card-desc" data-i18n="grid_disease_desc">Detect pathogens with Grad-CAM visual heatmaps and curative fungicide prescriptions.</div>
+    </a>
+    <a href="/market-intelligence" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-arrow-trend-up"></i></div>
+      <div class="card-title" data-i18n="grid_market_title">Market Price Intelligence</div>
+      <div class="card-desc" data-i18n="grid_market_desc">Anticipate commodity fluctuations and identify highest-paying APMC mandis.</div>
+    </a>
+    <a href="/weather" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-cloud-sun"></i></div>
+      <div class="card-title" data-i18n="grid_weather_title">Weather Intelligence</div>
+      <div class="card-desc" data-i18n="grid_weather_desc">Plan spraying, harvesting, and sowing with reliable 7-day weather outlooks.</div>
+    </a>
+    <a href="/smart-irrigation" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-water"></i></div>
+      <div class="card-title" data-i18n="grid_irrig_title">Smart Irrigation Schedule</div>
+      <div class="card-desc" data-i18n="grid_irrig_desc">Calculate precise irrigation duration based on soil moisture and crop coefficient Kc.</div>
+    </a>
+    <a href="/fertilizer-recommendation" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-vial"></i></div>
+      <div class="card-title" data-i18n="grid_fert_title">Fertilizer Recommendation</div>
+      <div class="card-desc" data-i18n="grid_fert_desc">Eliminate guesswork with optimal nutrient ratios and basal application rates.</div>
+    </a>
+    <a href="/crop-yield-prediction" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-calculator"></i></div>
+      <div class="card-title" data-i18n="grid_yield_title">Yield Estimation</div>
+      <div class="card-desc" data-i18n="grid_yield_desc">Forecast harvest tonnage per acre and evaluate agronomic improvement tips.</div>
+    </a>
+    <a href="/pest-weed-control" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-shield-virus"></i></div>
+      <div class="card-title" data-i18n="grid_pest_title">Pest & Weed Management</div>
+      <div class="card-desc" data-i18n="grid_pest_desc">Rapidly distinguish pest caterpillars and invasive weeds with IPM remedies.</div>
+    </a>
+    <a href="/plant-id" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-cannabis"></i></div>
+      <div class="card-title" data-i18n="grid_species_title">Plant Species Identification</div>
+      <div class="card-desc" data-i18n="grid_species_desc">Discover botanical classification, family, and description from flower and foliage images.</div>
+    </a>
+    <a href="/crop-health-monitor" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+      <div class="card-title" data-i18n="nav_health">Crop Health Monitor</div>
+      <div class="card-desc" data-i18n="grid_health_desc">Calculate Green Leaf Index (GLI) foliar vigour scores (0-100) and plant maintenance tips.</div>
+    </a>
+    <a href="/finance-assist" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-sack-dollar"></i></div>
+      <div class="card-title" data-i18n="grid_finance_title">Farm Finance & ROI</div>
+      <div class="card-desc" data-i18n="grid_finance_desc">Track expenses and project net return percentage with tailored financial counsel.</div>
+    </a>
+    <a href="/smart-chat" class="feature-grid-item">
+      <div class="card-icon"><i class="fa-solid fa-comments"></i></div>
+      <div class="card-title" data-i18n="grid_chat_title">SmartChat Assistant</div>
+      <div class="card-desc" data-i18n="grid_chat_desc">Voice-enabled 22-language conversational agent answering all farming queries.</div>
+    </a>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,98 @@
+{
+  "Pest_Aphid": {
+    "type": "Pest",
+    "name": "Aphid (Plant Louse)",
+    "scientific_name": "Aphis gossypii / Brevicoryne brassicae",
+    "description": "Small, soft-bodied pear-shaped sap-sucking insects clustering on new shoots, causing leaf curling, stunting, and secreting sticky honeydew that fosters black sooty mold.",
+    "damage_symptoms": "Curled, crinkled leaves, premature leaf drop, stunted shoot growth, sooty mold on upper leaf surfaces.",
+    "control_methods": [
+      "Chemical: Spray Imidacloprid 17.8% SL @ 0.3 ml/L or Thiamethoxam 25% WG @ 0.5 g/L water.",
+      "Biological: Conserve and release Coccinellid ladybird beetles (Cryptolaemus montrouzieri) or Chrysoperla lacewings.",
+      "Cultural: Install yellow sticky traps @ 15-20 traps/acre; apply 5% Neem Seed Kernel Extract (NSKE)."
+    ]
+  },
+  "Pest_Armyworm": {
+    "type": "Pest",
+    "name": "Fall Armyworm / Swarming Caterpillar",
+    "scientific_name": "Spodoptera frugiperda",
+    "description": "Aggressive polyphagous pest characterized by an inverted \"Y\" suture on head and square pattern of four dark spots on abdominal segment 8.",
+    "damage_symptoms": "Pinholes, windowed leaf feeding, heavy defoliation, and extensive sawdust-like frass inside the crop whorl.",
+    "control_methods": [
+      "Chemical: Apply Emamectin Benzoate 5% SG @ 0.4 g/L or Spinetoram 11.7% SC @ 0.5 ml/L directed into the whorl.",
+      "Biological: Release egg parasitoid Trichogramma pretiosum @ 50,000 eggs/acre; spray Bacillus thuringiensis (Bt) @ 2 g/L.",
+      "Cultural: Deep summer ploughing to expose pupae to predatory birds; install pheromone traps @ 5 traps/acre."
+    ]
+  },
+  "Pest_Bollworm": {
+    "type": "Pest",
+    "name": "American Bollworm / Helicoverpa",
+    "scientific_name": "Helicoverpa armigera",
+    "description": "Destructive caterpillar boring into squares, buds, flowers, and developing bolls with body positioned halfway outside.",
+    "damage_symptoms": "Flared squares, bored holes in fruits/bolls with fecal pellets, hollowed-out pods.",
+    "control_methods": [
+      "Chemical: Spray Chlorantraniliprole 18.5% SC @ 0.3 ml/L or Indoxacarb 14.5% SC @ 1 ml/L.",
+      "Biological: Foliar spray of Helicoverpa Nuclear Polyhedrosis Virus (HaNPV) @ 250 LE/acre with 0.1% teepol.",
+      "Cultural: Plant African tall marigold as a trap crop on borders; hand-pick large surviving larvae."
+    ]
+  },
+  "Pest_Whitefly": {
+    "type": "Pest",
+    "name": "Silverleaf Whitefly",
+    "scientific_name": "Bemisia tabaci",
+    "description": "Minute powdery white winged homopteran transmitting devastating Gemini viruses like Cotton Leaf Curl and Tomato Yellow Leaf Curl.",
+    "damage_symptoms": "Chlorotic leaf speckling, upward leaf cupping, severe transmission of leaf curl virus.",
+    "control_methods": [
+      "Chemical: Spray Diafenthiuron 50% WP @ 1.2 g/L or Pyriproxyfen 10% EC @ 1.5 ml/L.",
+      "Biological: Utilize fungal entomo-pathogen Beauveria bassiana @ 5 g/L.",
+      "Cultural: Erect border rows of maize or sorghum; avoid excessive nitrogen fertilizer."
+    ]
+  },
+  "Weed_Parthenium": {
+    "type": "Weed",
+    "name": "Congress Grass / Carrot Weed",
+    "scientific_name": "Parthenium hysterophorus",
+    "description": "Highly invasive allelopathic noxious weed with finely dissected leaves and small white flower heads suppressing crop germination.",
+    "damage_symptoms": "Aggressive competition for nutrients and moisture; releases partenin which causes dermatitis and livestock toxicity.",
+    "control_methods": [
+      "Chemical: Spray Glyphosate 41% SL @ 10 ml/L before flowering stage or 2,4-D Sodium Salt @ 2.5 g/L.",
+      "Biological: Release Mexican beetle (Zygogramma bicolorata) which feeds voraciously on Parthenium leaves.",
+      "Cultural: Uproot manually before flowering wearing protective gloves; replace with beneficial competitive vegetation like Cassia sericea."
+    ]
+  },
+  "Weed_Lantana": {
+    "type": "Weed",
+    "name": "Wild Sage / Lantana",
+    "scientific_name": "Lantana camara",
+    "description": "Perennial woody straggling shrub with aromatic toothed leaves and dense multi-colored flower clusters invading rangelands.",
+    "damage_symptoms": "Forms impenetrable thickets, chokes native pastures, toxic to grazing animals due to lantadenes.",
+    "control_methods": [
+      "Chemical: Stump cut application with Triclopyr + Picloram or Glyphosate foliar spray @ 15 ml/L on active regrowth.",
+      "Biological: Lantana lace bug (Teleonemia scrupulosa).",
+      "Cultural: Cut rootstock below soil surface using cut-root method and burn dried biomass."
+    ]
+  },
+  "Weed_Nutgrass": {
+    "type": "Weed",
+    "name": "Purple Nutsedge / Motha",
+    "scientific_name": "Cyperus rotundus",
+    "description": "Tough perennial sedge propagating via extensive subterranean tubers, with triangular solid stems and dark brown spikelets.",
+    "damage_symptoms": "Severely depletes soil nitrogen, competes fiercely with root crops, and forms underground rhizome mats.",
+    "control_methods": [
+      "Chemical: Apply Halosulfuron-methyl 75% WG @ 36 g/acre at 3-4 leaf stage of the weed.",
+      "Biological: Cultivate dense smother crops like Sunhemp or Cowpea.",
+      "Cultural: Repeat deep summer plowing to desiccate tubers under hot sun (solarization)."
+    ]
+  },
+  "Weed_Amaranthus": {
+    "type": "Weed",
+    "name": "Spiny Pigweed / Chaulai Weed",
+    "scientific_name": "Amaranthus spinosus",
+    "description": "Erect annual broadleaf weed bearing sharp nodal spines and prolific seed spikes competing in vegetable plots.",
+    "damage_symptoms": "Chokes vegetable seedlings, harbors alternate viral vectors, spines cause injury during manual weeding.",
+    "control_methods": [
+      "Chemical: Pre-emergence Pendimethalin 38.7% CS @ 700 ml/acre or post-emergence Metribuzin 70% WP @ 100 g/acre.",
+      "Biological: Encourage natural foliar flea beetles.",
+      "Cultural: Inter-row mechanical hoeing at early seedling stage before spine hardening."
+    ]
+  }
+}

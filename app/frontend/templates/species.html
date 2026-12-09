@@ -1,0 +1,124 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - Botanical Plant Species Identification{% endblock %}
+
+{% block content %}
+<div class="app-card">
+  <h1 class="page-title"><i class="fa-solid fa-leaf"></i> <span data-i18n="nav_species">Plant Species Identification</span></h1>
+  <p class="page-subtitle" data-i18n="species_subtitle">Identify agricultural flora, botanical species, flowering crops, and companion plants with high-accuracy convolutional neural network feature extraction.</p>
+
+  <form id="speciesForm" enctype="multipart/form-data">
+    <div class="upload-dropzone" id="speciesDropzone">
+      <i class="fa-solid fa-cloud-arrow-up" style="font-size: 2.8rem; color: var(--primary-color); margin-bottom: 12px;"></i>
+      <h3 style="margin-bottom: 6px;" data-i18n="upload_species_title">Upload Plant or Flower Photo</h3>
+      <p style="color: var(--text-muted); font-size: 0.9rem;" data-i18n="upload_hint_generic">Drag and drop plant photograph or click to browse (JPG, PNG, WEBP max 10MB)</p>
+      <input type="file" id="speciesImageInput" name="file" accept="image/jpeg,image/png,image/webp,image/jpg" style="display: none;">
+    </div>
+
+    <div class="field-error-msg" id="fileError" style="margin-bottom: 14px;" data-i18n="error_invalid_file">
+      Please select a valid image file (JPG, PNG, WEBP).
+    </div>
+
+    <!-- Image Preview (UTC-19) -->
+    <div class="preview-container" id="imagePreviewContainer">
+      <img id="speciesPreviewImg" src="" alt="Selected flora preview">
+    </div>
+
+    <button type="submit" class="btn btn-primary" id="btnIdentify" disabled>
+      <i class="fa-solid fa-magnifying-glass"></i> <span data-i18n="btn_identify_species">Identify Species</span>
+    </button>
+  </form>
+
+  <!-- Result Card (UTC-10, UTC-25) -->
+  <div class="result-card" id="resultCard">
+    <div class="result-header">
+      <div>
+        <div style="font-size: 0.88rem; color: var(--text-muted);" data-i18n="species_res_heading">Botanical Identification</div>
+        <div class="result-title" id="resCommonName">Marigold</div>
+      </div>
+      <div class="result-badge" id="resConfidence">96.4% Confidence</div>
+    </div>
+
+    <div class="result-body">
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-seedling"></i> <span data-i18n="species_res_sci">Scientific Binomial</span>:</strong>
+        <span id="resScientificName" style="font-style: italic; margin-left: 8px; font-weight: 600;">Tagetes erecta</span>
+      </div>
+
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-dna"></i> <span data-i18n="species_res_family">Family / Taxonomy</span>:</strong>
+        <span id="resFamily" class="hero-badge" style="margin-left: 8px;">Asteraceae</span>
+      </div>
+
+      <div>
+        <strong style="color: var(--primary-color);"><i class="fa-solid fa-book-open"></i> <span data-i18n="species_res_profile">Botanical & Agricultural Profile</span>:</strong>
+        <p id="resDescription" style="margin-top: 4px; color: var(--text-secondary); line-height: 1.6;"></p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts_extra %}
+<script>
+  SmartCrop.setupImageUpload(
+    'speciesImageInput',
+    'imagePreviewContainer',
+    'speciesDropzone',
+    'btnIdentify',
+    'fileError'
+  );
+
+  function renderResult(data) {
+    document.getElementById('resCommonName').textContent = data.common_name;
+    document.getElementById('resConfidence').textContent = `${(data.confidence * 100).toFixed(1)}% Confidence`;
+    document.getElementById('resScientificName').textContent = data.scientific_name;
+    document.getElementById('resFamily').textContent = data.family;
+    document.getElementById('resDescription').textContent = data.description;
+  }
+
+  // Restore saved result if any (UTC-25)
+  const saved = localStorage.getItem('smartcrop_species_res');
+  if (saved) {
+    try {
+      const data = JSON.parse(saved);
+      renderResult(data);
+      document.getElementById('resultCard').classList.add('visible');
+    } catch (e) {}
+  }
+
+  const form = document.getElementById('speciesForm');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+
+    const fileInput = document.getElementById('speciesImageInput');
+    if (!fileInput.files || fileInput.files.length === 0) return;
+
+    const formData = new FormData();
+    formData.append('file', fileInput.files[0]);
+
+    const submitBtn = document.getElementById('btnIdentify');
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>${SmartCrop.t('status_loading', 'Analyzing...')}</span>`;
+
+    try {
+      const res = await fetch('/api/plant-species', {
+        method: 'POST',
+        body: formData
+      });
+
+      if (!res.ok) throw new Error(await res.text());
+      const data = await res.json();
+
+      renderResult(data);
+      document.getElementById('resultCard').classList.add('visible');
+      localStorage.setItem('smartcrop_species_res', JSON.stringify(data));
+    } catch (err) {
+      alert("Error identifying species: " + err.message);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = `<i class="fa-solid fa-magnifying-glass"></i> <span data-i18n="btn_identify_species">${SmartCrop.t('btn_identify_species', 'Identify Species')}</span>`;
+    }
+  });
+</script>
+{% endblock %}

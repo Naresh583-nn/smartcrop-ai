@@ -1,0 +1,312 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - Multilingual Smart Chat (SmartCrop GPT){% endblock %}
+
+{% block content %}
+<div class="app-card" style="padding: 20px;">
+  <div class="chat-container">
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <i class="fa-solid fa-robot" style="font-size: 1.5rem; color: var(--accent-color);"></i>
+        <div>
+          <h2 style="font-size: 1.2rem; margin: 0; color: #ffffff;" data-i18n="nav_chat">SmartCrop AI Assistant</h2>
+          <small style="color: rgba(255, 255, 255, 0.8);" data-i18n="chat_subtitle">Offline ML Intent Classifier & KCC Q&A Corpus</small>
+        </div>
+      </div>
+      <div class="chat-controls">
+        <!-- Audio Mute/Unmute Toggle (UTC-22) -->
+        <button class="icon-btn" id="muteToggleBtn" title="Toggle Audio (Mute/Unmute)" data-i18n-title="chat_mute_title" aria-label="Toggle Audio Mute">
+          <i class="fa-solid fa-volume-high" id="muteIcon"></i>
+        </button>
+        <button class="icon-btn" id="clearChatBtn" title="Clear Conversation" data-i18n-title="chat_clear_title" aria-label="Clear Chat">
+          <i class="fa-solid fa-trash-can"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Quick Prompt Chips for One-Click Testing -->
+    <div class="chat-chips-bar">
+      <button type="button" class="hero-badge prompt-chip" style="cursor: pointer; border: none;" data-query="What is the best treatment for late blight in tomatoes?">
+        🍅 <span data-i18n="chip_blight">Tomato Late Blight</span>
+      </button>
+      <button type="button" class="hero-badge prompt-chip" style="cursor: pointer; border: none;" data-query="What is the current market price for onions?">
+        🧅 <span data-i18n="chip_onion">Onion Mandi Price</span>
+      </button>
+      <button type="button" class="hero-badge prompt-chip" style="cursor: pointer; border: none;" data-query="When should I transplant paddy rice?">
+        🌾 <span data-i18n="chip_rice">Paddy Rice Sowing</span>
+      </button>
+      <button type="button" class="hero-badge prompt-chip" style="cursor: pointer; border: none;" data-query="How to control aphids organically?">
+        🐛 <span data-i18n="chip_aphid">Organic Aphid Control</span>
+      </button>
+    </div>
+
+    <!-- Chat Messages Stream -->
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-bubble bot">
+        <strong data-i18n="chat_assistant_label">SmartCrop Assistant:</strong><br>
+        <span data-i18n="chat_welcome">Namaste! I am your multilingual SmartCrop AI assistant. You can ask me any question about crop selection, plant diseases, market prices, organic pest treatments, or fertilizer advice in 22 Indian languages or English. Type your question or tap the microphone to speak!</span>
+      </div>
+    </div>
+
+    <!-- Chat Input Bar -->
+    <form id="chatForm" class="chat-input-bar">
+      <!-- Voice Mic Button (STT) (UTC-18) -->
+      <button type="button" class="mic-btn" id="micBtn" title="Speak your question (Speech to Text)" data-i18n-title="chat_mic_title" aria-label="Speech to Text">
+        <i class="fa-solid fa-microphone" id="micIcon"></i>
+      </button>
+
+      <input type="text" id="chatInput" class="chat-input" placeholder="Type or speak your farming question..." data-i18n-placeholder="chat_placeholder" autocomplete="off" required>
+
+      <button type="submit" class="btn btn-primary" id="btnSendChat" style="width: auto; padding: 12px 20px; border-radius: var(--radius-full);">
+        <i class="fa-solid fa-paper-plane"></i>
+      </button>
+    </form>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts_extra %}
+<script>
+  let isMuted = localStorage.getItem('smartcrop_muted') === 'true';
+  const muteBtn = document.getElementById('muteToggleBtn');
+  const muteIcon = document.getElementById('muteIcon');
+  const chatMessages = document.getElementById('chatMessages');
+  const chatForm = document.getElementById('chatForm');
+  const chatInput = document.getElementById('chatInput');
+  const micBtn = document.getElementById('micBtn');
+  const micIcon = document.getElementById('micIcon');
+  const clearBtn = document.getElementById('clearChatBtn');
+
+  // 1. Mute Icon and State (UTC-22: Volume / VolumeX toggle)
+  function updateMuteUI() {
+    if (isMuted) {
+      muteIcon.className = "fa-solid fa-volume-xmark";
+      muteBtn.title = "Audio Muted (Click to Unmute)";
+    } else {
+      muteIcon.className = "fa-solid fa-volume-high";
+      muteBtn.title = "Audio Active (Click to Mute)";
+    }
+  }
+  updateMuteUI();
+
+  muteBtn.addEventListener('click', () => {
+    isMuted = !isMuted;
+    localStorage.setItem('smartcrop_muted', isMuted);
+    updateMuteUI();
+  });
+
+  // 2. Play Audio Speech (TTS)
+  function speakText(text, audioBase64 = null) {
+    if (isMuted) return;
+
+    if (audioBase64) {
+      const audio = new Audio(audioBase64);
+      audio.play().catch(e => console.log("Audio play blocked:", e));
+      return;
+    }
+
+    // Fallback to Web Speech Synthesis API
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = SmartCrop.currentLang || 'en';
+      window.speechSynthesis.speak(utterance);
+    }
+  }
+
+  // 3. Speech to Text (STT) via Web Speech API (UTC-18)
+  let recognition = null;
+  const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+  if (SpeechRecognition) {
+    recognition = new SpeechRecognition();
+    recognition.continuous = false;
+    recognition.interimResults = false;
+
+    recognition.onstart = () => {
+      micBtn.classList.add('recording');
+      micIcon.className = "fa-solid fa-stop";
+    };
+
+    recognition.onend = () => {
+      micBtn.classList.remove('recording');
+      micIcon.className = "fa-solid fa-microphone";
+    };
+
+    recognition.onresult = (event) => {
+      const transcript = event.results[0][0].transcript;
+      chatInput.value = transcript;
+      chatForm.dispatchEvent(new Event('submit'));
+    };
+
+    recognition.onerror = (e) => {
+      console.warn("Speech recognition error:", e);
+      micBtn.classList.remove('recording');
+      micIcon.className = "fa-solid fa-microphone";
+    };
+
+    micBtn.addEventListener('click', () => {
+      if (micBtn.classList.contains('recording')) {
+        recognition.stop();
+      } else {
+        recognition.lang = SmartCrop.currentLang || 'en';
+        try {
+          recognition.start();
+        } catch (e) {
+          console.error(e);
+        }
+      }
+    });
+  } else {
+    micBtn.title = "Speech-to-Text not supported in this browser";
+    micBtn.style.opacity = '0.5';
+  }
+
+  // 4. Append message to chat DOM
+  function appendMessage(sender, text, audioBase64 = null) {
+    const bubble = document.createElement('div');
+    bubble.className = `chat-bubble ${sender}`;
+
+    if (sender === 'bot') {
+      const header = document.createElement('div');
+      header.style.display = 'flex';
+      header.style.justifyContent = 'space-between';
+      header.style.alignItems = 'center';
+      header.style.marginBottom = '4px';
+
+      const label = document.createElement('strong');
+      label.textContent = SmartCrop.t('chat_assistant_label', 'SmartCrop Assistant:');
+      header.appendChild(label);
+
+      // Audio playback button
+      const playBtn = document.createElement('button');
+      playBtn.className = 'icon-btn';
+      playBtn.style.width = '26px';
+      playBtn.style.height = '26px';
+      playBtn.style.background = 'rgba(56, 102, 65, 0.12)';
+      playBtn.style.color = 'var(--primary-color)';
+      playBtn.style.cursor = 'pointer';
+      playBtn.title = 'Listen to response';
+      playBtn.innerHTML = '<i class="fa-solid fa-play" style="font-size: 0.75rem;"></i>';
+      playBtn.addEventListener('click', () => speakText(text, audioBase64));
+      header.appendChild(playBtn);
+
+      bubble.appendChild(header);
+
+      const content = document.createElement('div');
+      content.textContent = text;
+      bubble.appendChild(content);
+    } else {
+      bubble.textContent = text;
+    }
+
+    chatMessages.appendChild(bubble);
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+
+    if (sender === 'bot') {
+      speakText(text, audioBase64);
+    }
+  }
+
+  // 5. Send Chat Message
+  chatForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const query = chatInput.value.trim();
+    if (!query) return;
+
+    appendMessage('user', query);
+    chatInput.value = '';
+
+    const sendBtn = document.getElementById('btnSendChat');
+    sendBtn.disabled = true;
+
+    // Loading indicator
+    const loadingBubble = document.createElement('div');
+    loadingBubble.className = 'chat-bubble bot';
+    loadingBubble.id = 'loadingIndicator';
+    loadingBubble.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Consulting agricultural brain...';
+    chatMessages.appendChild(loadingBubble);
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+
+    try {
+      const res = await fetch('/api/smart-chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          message: query,
+          language: SmartCrop.currentLang || 'en',
+          is_voice: !isMuted
+        })
+      });
+
+      if (loadingBubble && loadingBubble.parentNode) {
+        loadingBubble.parentNode.removeChild(loadingBubble);
+      }
+
+      if (!res.ok) throw new Error(await res.text());
+      const data = await res.json();
+
+      appendMessage('bot', data.response_text, data.audio_response_base64);
+      saveChatHistory();
+    } catch (err) {
+      if (loadingBubble && loadingBubble.parentNode) {
+        loadingBubble.parentNode.removeChild(loadingBubble);
+      }
+      appendMessage('bot', "I'm having trouble retrieving that answer right now. Please check your connection.");
+    } finally {
+      sendBtn.disabled = false;
+      chatInput.focus();
+    }
+  });
+
+  // Prompt Chips click handler
+  document.querySelectorAll('.prompt-chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      chatInput.value = chip.getAttribute('data-query');
+      chatForm.dispatchEvent(new Event('submit'));
+    });
+  });
+
+  // 6. Persistence & Clear History
+  function saveChatHistory() {
+    const bubbles = Array.from(chatMessages.querySelectorAll('.chat-bubble')).map(el => {
+      return {
+        sender: el.classList.contains('user') ? 'user' : 'bot',
+        text: el.innerText
+      };
+    });
+    localStorage.setItem('smartcrop_chat_bubbles', JSON.stringify(bubbles));
+  }
+
+  function restoreChatHistory() {
+    try {
+      const saved = JSON.parse(localStorage.getItem('smartcrop_chat_bubbles'));
+      if (saved && saved.length > 0) {
+        chatMessages.innerHTML = '';
+        saved.forEach(item => {
+          if (item.sender === 'user') {
+            appendMessage('user', item.text);
+          } else {
+            const cleanText = item.text.replace('SmartCrop Assistant:\n', '');
+            appendMessage('bot', cleanText);
+          }
+        });
+      }
+    } catch (e) {}
+  }
+
+  restoreChatHistory();
+
+  clearBtn.addEventListener('click', () => {
+    if (confirm(SmartCrop.t('chat_clear_confirm', 'Clear current conversation?'))) {
+      localStorage.removeItem('smartcrop_chat_bubbles');
+      chatMessages.innerHTML = `
+        <div class="chat-bubble bot">
+          <strong data-i18n="chat_assistant_label">${SmartCrop.t('chat_assistant_label', 'SmartCrop Assistant:')}</strong><br>
+          <span data-i18n="chat_cleared_msg">${SmartCrop.t('chat_cleared_msg', 'Conversation cleared. How can I assist you with your crops today?')}</span>
+        </div>
+      `;
+    }
+  });
+</script>
+{% endblock %}

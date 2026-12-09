@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block title %}SmartCrop AI - Data Export Center{% endblock %}
+
+{% block content %}
+<div class="app-card">
+  <h1 class="page-title"><i class="fa-solid fa-download"></i> <span data-i18n="nav_export">Data Export Center</span></h1>
+  <p class="page-subtitle" data-i18n="export_subtitle">Export your diagnostic session history, crop recommendation records, pathology logs, and smart chat inquiries into standardized JSON formats for farm management software or agronomist review.</p>
+
+  <!-- Empty State Alert Banner (UTC-20) -->
+  <div class="alert-banner" id="emptyExportNotice" style="display: none;">
+    <i class="fa-solid fa-circle-info" style="margin-right: 8px; font-size: 1.1rem;"></i>
+    <strong data-i18n="export_empty_title">No Farm Records Found:</strong> <span data-i18n="empty_export_results">Your diagnostic and chat records are currently empty.</span>
+  </div>
+
+  <div class="form-grid-2" style="margin-top: 20px;">
+    <!-- Chat Export Card -->
+    <div style="background: var(--surface-color); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-sm);">
+      <div>
+        <div style="font-size: 2.2rem; color: var(--primary-color); margin-bottom: 12px;">
+          <i class="fa-solid fa-comments"></i>
+        </div>
+        <h3 style="font-size: 1.25rem; margin-bottom: 8px;" data-i18n="export_chat_title">KCC Smart Chat History</h3>
+        <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.5; margin-bottom: 16px;" data-i18n="export_chat_desc">
+          Download full conversation transcript including farmer queries, AI recommendations, predicted intents, detected languages, and timestamps in smartcrop_chat_history.json.
+        </p>
+      </div>
+      <div>
+        <button type="button" class="btn btn-primary" id="exportChatBtn" style="width: 100%;">
+          <i class="fa-solid fa-file-arrow-down"></i> <span data-i18n="btn_download_chat">Download Chat History (JSON)</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Diagnostic Results Export Card -->
+    <div style="background: var(--surface-color); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 24px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: var(--shadow-sm);">
+      <div>
+        <div style="font-size: 2.2rem; color: var(--primary-color); margin-bottom: 12px;">
+          <i class="fa-solid fa-database"></i>
+        </div>
+        <h3 style="font-size: 1.25rem; margin-bottom: 8px;" data-i18n="export_feat_title">Feature Diagnostic Results</h3>
+        <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.5; margin-bottom: 16px;" data-i18n="export_feat_desc">
+          Download all recorded machine learning predictions, soil NPK analysis, disease Grad-CAM diagnosis metadata, and farm finance summaries in smartcrop_feature_results.json.
+        </p>
+      </div>
+      <div>
+        <button type="button" class="btn btn-primary" id="exportFeaturesBtn" style="width: 100%;">
+          <i class="fa-solid fa-file-arrow-down"></i> <span data-i18n="btn_download_features">Download Feature Results (JSON)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
