@@ -221,6 +221,10 @@ def _build_knowledge_base(bundle: Dict[str, Any]) -> None:
         })
 
     # 4. Pest & weed knowledge (8 pests/weeds)
+    generic_pw = {
+        "pest", "weed", "american", "silverleaf", "wild", "purple", "spiny",
+        "fall", "swarming", "congress", "carrot", "grass", "plant", "louse",
+    }
     for pw_key, info in _load_json_model_file("pest_weed_lookup.json").items():
         name = info.get("name", pw_key.replace("_", " "))
         sci = info.get("scientific_name", "")
@@ -228,7 +232,11 @@ def _build_knowledge_base(bundle: Dict[str, Any]) -> None:
         controls = " ".join(info.get("control_methods", [])[:2])
         resp = f"{name} ({sci}) — {symptoms} Control: {controls}"
         raw_kw = f"{pw_key.replace('_', ' ')} {name}".lower()
-        key_words = {_normalize_token(w) for w in re.findall(r"[a-z0-9]+", raw_kw) if len(w) > 2}
+        key_words = {
+            _normalize_token(w)
+            for w in re.findall(r"[a-z0-9]+", raw_kw)
+            if len(w) > 2 and w not in generic_pw
+        }
         search_q = f"pest weed insect control {raw_kw} {sci} {symptoms} {controls}"
         entries.append({
             "intent": "pest_control",
@@ -340,6 +348,10 @@ def _resolve_intent(query_en: str, ml_intent: str) -> str:
         return "irrigation_advice"
     if any(k in q for k in ("when to plant", "when should i plant", "when to sow", "transplant", "sowing", "planting season")):
         return "crop_calendar"
+    if any(k in q for k in ("flower", "botanical", "scientific name", "species")) or (
+        tokens & {"marigold", "rose", "sunflower", "daisy", "tulip", "dandelion", "lotus", "jasmine", "hibiscus", "lavender"}
+    ):
+        return "general_farming"
     return ml_intent
 
 
@@ -451,7 +463,7 @@ def _retrieve_from_kb(query_en: str, resolved_intent: str) -> Optional[str]:
             coverage = overlap_count / max(1, len(kw))
             entity_bonus = 0.12 * overlap_count + 0.15 * coverage
 
-        intent_bonus = 0.10 if entry["intent"] == resolved_intent else 0.0
+        intent_bonus = 0.25 if entry["intent"] == resolved_intent else 0.0
         score = base_sim + entity_bonus + intent_bonus
 
         if score > best_score:
